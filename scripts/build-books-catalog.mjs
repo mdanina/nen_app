@@ -3,7 +3,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { classifyCatalogBook } from "./books/fiction-classifier.mjs";
 import { fixGeneratedAuthorCases } from "./books/russian-morphology.mjs";
-import { buildBookRecommendation, isGeneratedRecommendation } from "./books/book-recommendation.mjs";
+import { buildBookRecommendation, formatAgeRange, isGeneratedRecommendation } from "./books/book-recommendation.mjs";
 import { assignPublicSlugs } from "./books/public-slug.mjs";
 import { normalizeTypography } from "./books/typography.mjs";
 
@@ -416,13 +416,173 @@ const additionalThemeRules = [
   ["динозавры", /динозавр/iu],
 ];
 
+const GENUINE_ANIMAL_RE = /(животн|собак|собачк|кошк|кот\b|кота\b|коту\b|котом\b|коте\b|котят|котён|котен|звер[ьяейю]|медвед|лис[ауые]|лисё|волк|заяц|зайц|мышь|мышк|мышон|ёж\b|ежик|ёжик|лошад|конь\b|коня\b|пони\b|вороб|ворон\b|голуб|сова\b|совы\b|совят|совён|утк[ауие]|утён|утен|гус[ьяе]|пингвин|тигр|лев\b|льв[ауые]|слон|жираф|обезьян|кролик|белк[ауие]|бельч|бобр|бобёр|хомяк|рыб[ауые]|кит\b|кита\b|дельфин|акул|черепах|лягуш|динозавр|дракон|коров|свин[ьяи]|порос|коз[ауыел]|овц|баран|петух|куриц|цыпл|щен[окя]|крокодил|бегемот|носорог|пантер|ягуар|пёс\b|пса\b|псу\b|барсук|выдр|енот|сурк|хорьк|суслик|змей|змея|паук|жук\b|жука|пчел|пчёл|бабочк|мурав|гусениц|улитк|осьминог|морж|тюлен|олень|лось|кабан|кенгуру|коал|панд|фламинго|попугай|канарейк|снегир|синиц|аист|журавл|лебед|чайк|орёл|орел|сокол|ястреб|крот\b|крота|кротик|питомц|питомец|зоопарк|ветеринар|ферм|верблюд|цикад|светляч|ящериц|хамелеон|игуан|жаб[ауые]|квак\b|финдус|петсон|груффало|шмяк|винни-пух|котофей)/iu;
+
+function sanitizeThemes(book, themes) {
+  let out = themes;
+  // Убираем ложный авто-тег «животные» у подростковых и взрослых книг, где в названии/описании нет животных
+  if (Number(book.ageMin) >= 10 && out.includes("животные")) {
+    const txt = `${book.title || ""} ${book.shortDescription || ""} ${book.fullDescription || ""}`;
+    if (!GENUINE_ANIMAL_RE.test(txt)) {
+      const filtered = out.filter((t) => t !== "животные");
+      if (filtered.length > 0) out = filtered;
+    }
+  }
+  return out;
+}
+
+const EDITORIAL_DESCRIPTION_OVERRIDES = new Map([
+  [
+    "curated-samokat-priklyucheniya-kamo-priklyucheniya-kamo2",
+    "Камо — парижский подросток с удивительным талантом влипать в невероятные истории, а его лучший друг и рассказчик всегда оказывается рядом. В книгу Даниэля Пеннака вошли две повести — о споре, заставившем Камо выучить английский за три месяца, и о таинственной переписке, которая меняет его жизнь. Тёплая, остроумная проза о дружбе, школе и взрослении.",
+  ],
+  [
+    "curated-nen-collection-shtora-nyanyushki-lagton-virdzhiniya-vulf",
+    "Единственная детская сказка Вирджинии Вулф с иллюстрациями Ивана Сергеева. Шила нянюшка Лагтон штору, да так устала, что уснула — и тут вышитые на ткани звери ожили, синяя ткань превратилась в небо, а вся штора поросла травой. Короткая поэтичная история для чтения вслух и рассматривания деталей.",
+  ],
+  [
+    "curated-eksmo-prizrak-na-cherdake-vypusk-2-prizrak-na-cherdake-u-n-itd954217",
+    "Старинный сырой особняк, стоящий глубоко в лесу, кажется совсем недружелюбным, но именно здесь Кристине предстоит пожить какое-то время. Вскоре девочка обнаруживает, что в доме она не одна: на чердаке обитает призрак, который пытается раскрыть ей давнюю тайну. Атмосферная мистическая повесть с загадкой.",
+  ],
+  [
+    "curated-eksmo-edinorog-na-kuhne-3-moya-mamochka-feya-kniga-3-u-n-itd947162",
+    "У Эллы необычная семья: её мама — настоящая фея, у которой есть современная волшебная палочка — Магопульт. Но иногда магия выходит из-под контроля, особенно когда появляется волшебное приложение «Автозаклинание», умеющее читать мысли — в том числе мысли маленького братика Олли, который ещё даже говорить не умеет.",
+  ],
+  [
+    "curated-melik-pashaev-odnazhdy-v-letniy-polden-odnazhdy-v-letny-polden",
+    "Сборник добрых историй Ника Баттерворта о парковом стороже Вилли и его друзьях-зверятах. В книгу вошли три рассказа: «Однажды в летний полдень», «Лабиринт» и «На всех парусах».",
+  ],
+  [
+    "curated-clever-sinyaya-kniga-skazok-nosov-mihail",
+    "Сборник коротких сказок с крупным шрифтом, ударениями и делением слов на слоги — для детей, которые уже знают буквы и учатся складывать их в слоги и слова. На каждом развороте одна сказка на 2–3 минуты чтения, а в начале и конце книги есть подсказки для родителей.",
+  ],
+  [
+    "curated-samokat-lu-tosklivil-lu-toskvil",
+    "«Лу! Тоскливиль» — второй том французской серии комиксов Жюльена Неля о двенадцатилетней Лу и её маме. Летом им предстоит провести несколько недель у бабушки в тихой деревне Тоскливиль без мобильной связи, но скучать не придётся: героев ждут новые знакомства, нелепые приключения и летние открытия.",
+  ],
+]);
+
+const AGE_RANGE_OVERRIDES = new Map([
+  ["curated-clever-kotenok-shmyak-prazdnichnye-istorii-skotton-rob", [3, 6]],
+  ["curated-clever-malenkiy-musorovoz-malysh-musorovoz-idet-v-shkolu-vesova-yuliya", [2, 5]],
+  ["curated-melik-pashaev-oslik-oslik-oslik-oslik", [2, 6]],
+  ["curated-melik-pashaev-ah-eta-prekrasnaya-ulitsa-ah-eta-prekrasnaya-ulitsa", [3, 7]],
+  ["curated-nen-collection-shtora-nyanyushki-lagton-virdzhiniya-vulf", [4, 8]],
+  ["curated-nen-collection-chto-nuzhno-malenkoy-koshke-natalya-shaloshvili", [2, 5]],
+  ["curated-nen-collection-vernye-druzya-mariam-kordes", [3, 6]],
+  ["curated-nen-collection-spat-kak-tigr-masha-lukashkina", [2, 5]],
+  ["curated-nen-collection-moya-sestrenka-olkozavra-dina-gerbek", [3, 6]],
+  ["curated-nen-collection-kak-flip-zatopil-ves-mir-adam-stouer", [3, 6]],
+  ["curated-nen-collection-idi-poigray-s-tem-malchikom-klementina-bove", [3, 6]],
+  ["curated-nen-collection-ya-idu-iskat-v-sankt-peterburge-svetlana-shahverdova", [4, 8]],
+  ["curated-nen-collection-chelovetkin-dzhuliya-donaldson", [3, 6]],
+  ["curated-nen-collection-martyn-i-barsik-masha-rupasova", [3, 7]],
+  ["curated-nen-collection-kto-uteshit-knyutta-tuve-yansson", [4, 8]],
+  ["curated-nen-collection-molli-i-shtormovoe-more-doyl-malahiya", [4, 8]],
+  ["curated-nen-collection-myshonok-kotoryy-tam-anastasiya-kovalenkova", [3, 7]],
+  ["curated-nen-collection-stihi-mashi-rupasovoy-masha-rupasova", [3, 7]],
+  ["curated-nen-collection-semeynyy-albom-tirannozavra-toni-mayk-benton", [5, 9]],
+  ["curated-nen-collection-odin-za-vseh-i-vse-za-odnogo-brigit-veninger", [3, 6]],
+]);
+
+const HTML_ENTITY_MAP = {
+  nbsp: " ",
+  laquo: "«",
+  raquo: "»",
+  mdash: "—",
+  ndash: "–",
+  hellip: "…",
+  quot: "\"",
+  amp: "&",
+  lt: "<",
+  gt: ">",
+  rarr: "",
+  larr: "",
+  rsquo: "’",
+  lsquo: "‘",
+  ldquo: "«",
+  rdquo: "»",
+  bull: "•",
+  bdquo: "„",
+  acute: "",
+  euml: "ë",
+  iacute: "í",
+};
+
+function sanitizeDescription(raw, book) {
+  if (EDITORIAL_DESCRIPTION_OVERRIDES.has(book.id)) {
+    return EDITORIAL_DESCRIPTION_OVERRIDES.get(book.id);
+  }
+  if (!raw || typeof raw !== "string") return raw;
+  let text = raw
+    .replace(/\r\n?/g, "\n")
+    .replace(/&([a-z]+);/gi, (full, name) => (name.toLowerCase() in HTML_ENTITY_MAP ? HTML_ENTITY_MAP[name.toLowerCase()] : full))
+    .replace(/&#(\d+);/g, (_, code) => {
+      const n = Number(code);
+      return n === 160 ? " " : (Number.isFinite(n) && n >= 32 && n < 65535 ? String.fromCharCode(n) : "");
+    })
+    .replace(/<\/?[a-z][^>]*>/gi, "");
+
+  // Убираем шапку серии «Классика Самоката» с внешней ссылкой
+  text = text.replace(/^Что такое классика\?[\s\S]*?klassikasamokata\.tilda\.ws\/?\s*/iu, "");
+  // Убираем маркетинговые блоки «5 причин купить...», «Почему решили издать книгу», «О трилогии... мы выпустили», «Подробнее о книге...»
+  const cutPatterns = [
+    /\n\s*5\s+причин\s+купить[\s\S]*$/iu,
+    /\n\s*Почему\s+решили\s+издать\s+книгу[\s\S]*$/iu,
+    /\n\s*О\s+трилогии[\s\S]*$/iu,
+    /\n\s*Подробнее\s+о\s+книге\s+читайте[\s\S]*$/iu,
+  ];
+  for (const re of cutPatterns) {
+    const candidate = text.replace(re, "").trim();
+    if (candidate.length >= 80) text = candidate;
+  }
+
+  return text
+    .replace(/[ \t]+\n/g, "\n")
+    .replace(/\n{3,}/g, "\n\n")
+    .replace(/[ \t]{2,}/g, " ")
+    .trim();
+}
+
+function sanitizeAgeRange(book) {
+  if (AGE_RANGE_OVERRIDES.has(book.id)) {
+    const [ageMin, ageMax] = AGE_RANGE_OVERRIDES.get(book.id);
+    return { ageMin, ageMax };
+  }
+  return { ageMin: book.ageMin, ageMax: book.ageMax };
+}
+
+function sanitizePagesAndLength(book, ageMax) {
+  let pages = book.pages;
+  const wasBogusMif3726 = pages === 3726;
+  // Отбрасываем артефакты парсинга: 3726 (массовый сбой импорта МИФ), номера выпусков (<10) и годы (1900–2030)
+  if (typeof pages === "number" && (pages === 3726 || pages < 10 || (pages >= 1900 && pages <= 2030))) {
+    pages = undefined;
+  }
+  let lengthCategory = book.lengthCategory;
+  let lengthLabel = book.lengthLabel;
+  if (wasBogusMif3726 && lengthCategory === "long" && ageMax <= 7) {
+    lengthCategory = ageMax <= 4 ? "very-short" : "short";
+    if (lengthLabel === "длинное чтение" || lengthLabel === "длинная книга") lengthLabel = undefined;
+  }
+  if (typeof pages === "number" && pages > 0) {
+    if (pages > 250) lengthCategory = "long";
+    else if (pages > 90 && (lengthCategory === "short" || lengthCategory === "very-short")) lengthCategory = "medium";
+  }
+  if (lengthLabel === "на один вечер" && (lengthCategory === "medium" || lengthCategory === "long" || (typeof pages === "number" && pages > 120))) {
+    lengthLabel = undefined;
+  }
+  return { pages, lengthCategory, lengthLabel };
+}
+
 function enrichedThemes(book) {
   const evidence = [book.title, book.shortDescription, book.fullDescription].filter(Boolean).join(" ");
   const normalizedExisting = (book.themes ?? []).map((theme) => theme === "детективы" ? "детектив" : theme);
-  return compact([
+  const merged = compact([
     ...normalizedExisting,
     ...additionalThemeRules.filter(([, pattern]) => pattern.test(evidence)).map(([theme]) => theme),
   ]);
+  return sanitizeThemes(book, merged);
 }
 
 function fictionOnlyGenres(book) {
@@ -439,14 +599,24 @@ function fictionOnlyGenres(book) {
 const keptBooks = candidateBooks
   .filter((book) => isNenCollectionBook(book) || classifyCatalogBook(book).decision === "keep")
   .map((book) => {
+    const { ageMin, ageMax } = sanitizeAgeRange(book);
+    const { pages, lengthCategory: cleanLengthCategory, lengthLabel: cleanLengthLabel } = sanitizePagesAndLength(book, ageMax);
+    const cleanShort = sanitizeDescription(fixGeneratedAuthorCases(book.shortDescription, book.author), book);
+    const cleanFull = book.fullDescription ? sanitizeDescription(fixGeneratedAuthorCases(book.fullDescription, book.author), book) : undefined;
     const normalized = {
       ...book,
       title: normalizeTypography(book.title),
+      ageMin,
+      ageMax,
+      ageLabel: formatAgeRange(ageMin, ageMax),
+      pages,
+      lengthCategory: cleanLengthCategory,
+      lengthLabel: cleanLengthLabel,
       genres: isNenCollectionBook(book) ? compact(book.genres) : fictionOnlyGenres(book),
-      themes: enrichedThemes(book),
+      themes: enrichedThemes({ ...book, ageMin, ageMax, shortDescription: cleanShort, fullDescription: cleanFull }),
       publisher: normalizePublisher(book.publisher),
-      shortDescription: fixGeneratedAuthorCases(book.shortDescription, book.author),
-      fullDescription: fixGeneratedAuthorCases(book.fullDescription, book.author),
+      shortDescription: cleanShort,
+      fullDescription: cleanFull,
     };
     return {
       ...normalized,
@@ -544,15 +714,86 @@ function indexRecord(book) {
   return record;
 }
 
+function computeSimilarEntries(source, catalog, indexById, limit = 4) {
+  const explicit = new Set(source.similarBookIds ?? []);
+  const top = [];
+  for (const book of catalog) {
+    if (book.id === source.id || book.status !== "published") continue;
+    let score = explicit.has(book.id) ? 1000 : 0;
+    const reasons = [];
+    const ageOverlap = Math.max(0, Math.min(source.ageMax, book.ageMax) - Math.max(source.ageMin, book.ageMin) + 1);
+    if (ageOverlap) { score += ageOverlap * 4; reasons.push("похожий возраст"); }
+    const themes = book.themes.filter((v) => source.themes.includes(v));
+    if (themes.length) { score += themes.length * 8; reasons.push(`общие темы: ${themes.slice(0, 2).join(", ")}`); }
+    const genres = book.genres.filter((v) => source.genres.includes(v));
+    if (genres.length) { score += genres.length * 5; reasons.push("похожий жанр"); }
+    const moods = book.moods.filter((v) => source.moods.includes(v));
+    if (moods.length) { score += moods.length * 3; reasons.push("близкое настроение"); }
+    if (book.readingMode === source.readingMode || book.readingMode === "both") { score += 5; reasons.push("тот же формат чтения"); }
+    if (book.lengthCategory && book.lengthCategory === source.lengthCategory) score += 3;
+    if (score <= 0) continue;
+    if (top.length < limit) {
+      top.push({ book, score, reasons });
+      top.sort((a, b) => b.score - a.score || a.book.title.localeCompare(b.book.title, "ru"));
+    } else if (score > top[top.length - 1].score || (score === top[top.length - 1].score && book.title.localeCompare(top[top.length - 1].book.title, "ru") < 0)) {
+      top[top.length - 1] = { book, score, reasons };
+      top.sort((a, b) => b.score - a.score || a.book.title.localeCompare(b.book.title, "ru"));
+    }
+  }
+  return top.map(({ book, score, reasons }) => ({ book: indexById.get(book.id), score, reasons }));
+}
+
+async function readCollectionsMeta() {
+  const tsPath = resolve(root, "apps/books/src/data/collections.ts");
+  const src = await readFile(tsPath, "utf8");
+  const start = src.indexOf("export const collections");
+  const eq = src.indexOf("=", start);
+  const arrSrc = src.slice(eq + 1).trim().replace(/;\s*$/, "");
+  return new Function(`return (${arrSrc});`)();
+}
+
 async function writeRuntimeCatalog(catalog) {
   await rm(runtimeCatalogDir, { recursive: true, force: true });
   await mkdir(resolve(runtimeCatalogDir, "books"), { recursive: true });
+  await mkdir(resolve(runtimeCatalogDir, "collections"), { recursive: true });
+
   const index = catalog.map(indexRecord);
+  const indexById = new Map(index.map((rec) => [rec.id, rec]));
   await writeFile(resolve(runtimeCatalogDir, "catalog-index.json"), JSON.stringify(index), "utf8");
-  // Запись пишется по одному файлу на книгу: страница книги грузит только свою.
-  await Promise.all(catalog.map((book) => writeFile(resolve(runtimeCatalogDir, "books", `${book.slug}.json`), JSON.stringify(book), "utf8")));
+
+  // Карточка каждой книги (~4–5 КБ) включает 4 предрасчитанные похожие книги,
+  // поэтому страница /knigi/kniga/<slug>/ не скачивает 4 МБ catalog-index.json.
+  await Promise.all(catalog.map((book) => {
+    const similarBooks = computeSimilarEntries(book, catalog, indexById, 4);
+    return writeFile(
+      resolve(runtimeCatalogDir, "books", `${book.slug}.json`),
+      JSON.stringify({ ...book, similarBooks }),
+      "utf8"
+    );
+  }));
+
+  // Отдельный лёгкий файл на каждую подборку (~10–15 КБ) и главную (~15 КБ) —
+  // их используют и React без скачивания всего каталога, и PHP для метатегов/SSR.
+  const collectionsMeta = await readCollectionsMeta();
+  await Promise.all(collectionsMeta.map((col) => {
+    const items = col.bookIds.map((id) => indexById.get(id)).filter(Boolean);
+    return writeFile(
+      resolve(runtimeCatalogDir, "collections", `${col.slug}.json`),
+      JSON.stringify({ ...col, items }),
+      "utf8"
+    );
+  }));
+
+  const featured = catalog.filter((b) => b.featured).slice(0, 4);
+  const homeBooks = (featured.length ? featured : catalog.slice(0, 4)).map((b) => indexById.get(b.id)).filter(Boolean);
+  await writeFile(
+    resolve(runtimeCatalogDir, "home.json"),
+    JSON.stringify({ totalBooks: catalog.length, featuredBooks: homeBooks, collections: collectionsMeta }),
+    "utf8"
+  );
+
   const indexBytes = Buffer.byteLength(JSON.stringify(index));
-  console.log(`Каталог для загрузки в браузере: индекс ${(indexBytes / 1048576).toFixed(2)} МБ, карточек ${catalog.length}`);
+  console.log(`Каталог для загрузки в браузере: индекс ${(indexBytes / 1048576).toFixed(2)} МБ, карточек ${catalog.length}, подборок ${collectionsMeta.length}`);
 }
 
 for (const [label, key] of [["id", (book) => book.id], ["slug", (book) => book.slug], ["ISBN", (book) => book.isbn13], ["название и автор", (book) => `${normalized(book.title)}|${normalized(book.author)}`]]) {

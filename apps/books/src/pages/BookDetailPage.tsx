@@ -1,10 +1,11 @@
 import { useEffect, useState } from "react";
-import { EmptyState } from "@nen/ui";
+import { EmptyState, SkeletonGrid } from "@nen/ui";
 import { bookPath, collectionPath, ROUTES } from "../app/routes";
 import { BookCard } from "../components/BookCard";
 import { BookCover } from "../components/BookCover";
 import { BookShareButton } from "../components/BookShareButton";
 import { AppLink } from "../components/Link";
+import { NenServicesCrossLinks } from "../components/NenServicesCrossLinks";
 import { booksRepository } from "../data/booksRepository";
 import { collections } from "../data/collections";
 import { getPublicOfficialAgeRating } from "../domain/books/ageRating";
@@ -24,23 +25,31 @@ const difficultyLabels = { easy: "простой", medium: "средний", adv
 
 export function BookDetailPage({ slug, books, favorites, toggleFavorite, navigate }: { slug: string; books: Book[]; favorites: string[]; toggleFavorite: (id: string) => void; navigate: (path: string) => void }) {
   const indexed = books.find((item) => item.slug === slug);
-  // Индекс списка несёт выдержку описания; полный текст и выходные данные догружаем.
+  // Карточка книги (~5 КБ) загружается напрямую по слагу без скачивания всего каталога.
   const [detailed, setDetailed] = useState<Book | null>(null);
+  const [loading, setLoading] = useState(!indexed);
   useEffect(() => {
     let current = true;
     setDetailed(null);
-    booksRepository.getBySlug(slug).then((value) => { if (current) setDetailed(value); });
+    setLoading(!indexed);
+    booksRepository.getBySlug(slug)
+      .then((value) => { if (current) { setDetailed(value); setLoading(false); } })
+      .catch(() => { if (current) setLoading(false); });
     return () => { current = false; };
-  }, [slug]);
+  }, [slug, indexed]);
 
   const book = detailed ?? indexed;
   useSeo(
-    book ? bookTitleTag(book) : "Книга не найдена — НЭН",
+    book ? bookTitleTag(book) : (loading ? "Загрузка книги — НЭН" : "Книга не найдена — НЭН"),
     book ? bookDescriptionTag(book) : "Книга не найдена.",
     book ? bookPath(book.slug) : ROUTES.catalog,
-    !book,
+    !loading && !book,
     book ? "book" : "website",
   );
+
+  if (loading && !book) {
+    return <section className="page"><SkeletonGrid /></section>;
+  }
 
   if (!book) {
     return <section className="page">
@@ -50,7 +59,7 @@ export function BookDetailPage({ slug, books, favorites, toggleFavorite, navigat
     </section>;
   }
 
-  const similar = getSimilarBooks(book, books, 4);
+  const similar = book.similarBooks?.length ? book.similarBooks : (books.length ? getSimilarBooks(book, books, 4) : []);
   const included = collections.filter((collection) => collection.bookIds.includes(book.id));
   const officialAgeRating = getPublicOfficialAgeRating(book);
   // У 1735 книг из 2500 полное описание дословно повторяет короткое: без этой
@@ -70,10 +79,12 @@ export function BookDetailPage({ slug, books, favorites, toggleFavorite, navigat
         <div className="detail-cover">
           <BookCover book={book} large />
           {book.cover?.attribution && <p className="cover-attribution">{book.cover.attribution}</p>}
-          <button className={`save-large${isFavorite ? " active" : ""}`} onClick={() => toggleFavorite(book.id)} aria-pressed={isFavorite}>
-            {isFavorite ? "В избранном" : "Сохранить в избранное"}
-          </button>
-          <BookShareButton slug={book.slug} title={book.title} />
+          <div className="detail-actions">
+            <button className={`save-large${isFavorite ? " active" : ""}`} onClick={() => toggleFavorite(book.id)} aria-pressed={isFavorite}>
+              {isFavorite ? "В избранном" : "Сохранить в избранное"}
+            </button>
+            <BookShareButton slug={book.slug} title={book.title} />
+          </div>
         </div>
         <div>
           <p className="eyebrow">Возрастная рекомендация НЭН · {book.ageLabel}</p>
@@ -100,9 +111,9 @@ export function BookDetailPage({ slug, books, favorites, toggleFavorite, navigat
     <section className="detail-info">
       {description && <div><h2>О книге</h2><p>{description}</p></div>}
       <div className="detail-sidebar">
-        {book.themes.length > 0 && <Fact title="Темы" values={book.themes} />}
-        {book.genres.length > 0 && <Fact title="Жанры" values={book.genres} />}
-        {book.moods.length > 0 && <Fact title="Настроение" values={book.moods} />}
+        {book.themes.length > 0 && <Fact title="Темы" values={book.themes} filterKey="themes" navigate={navigate} />}
+        {book.genres.length > 0 && <Fact title="Жанры" values={book.genres} filterKey="genres" navigate={navigate} />}
+        {book.moods.length > 0 && <Fact title="Настроение" values={book.moods} filterKey="moods" navigate={navigate} />}
         {(book.publisher || book.publicationYear || book.seriesName || book.translator) && <div>
           <h3>Издание</h3>
           {book.publisher && <p>{book.publisher}</p>}
@@ -143,12 +154,20 @@ export function BookDetailPage({ slug, books, favorites, toggleFavorite, navigat
         ))}
       </div>
     </section>}
+
+    <NenServicesCrossLinks ageMin={book.ageMin} ageMax={book.ageMax} />
   </>;
 }
 
-function Fact({ title, values }: { title: string; values: string[] }) {
+function Fact({ title, values, filterKey, navigate }: { title: string; values: string[]; filterKey?: "themes" | "genres" | "moods"; navigate?: (path: string) => void }) {
   return <div>
     <h3>{title}</h3>
-    <div className="tag-row">{values.map((value) => <span key={value}>{value}</span>)}</div>
+    <div className="tag-row">
+      {values.map((value) => (
+        filterKey && navigate
+          ? <AppLink key={value} href={`${ROUTES.catalog}?${filterKey}=${encodeURIComponent(value)}`} navigate={navigate}>{value}</AppLink>
+          : <span key={value}>{value}</span>
+      ))}
+    </div>
   </div>;
 }

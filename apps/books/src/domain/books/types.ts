@@ -72,6 +72,7 @@ export interface Book {
   sensitiveTopics: string[];
   sensitiveTopicsReviewed?: boolean;
   similarBookIds?: string[];
+  similarBooks?: Array<{ book: Book; score: number; reasons: string[] }>;
   officialAgeRating?: string;
   officialAgeRatingSource?: string;
   nenRating?: number;

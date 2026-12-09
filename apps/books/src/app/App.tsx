@@ -21,7 +21,16 @@ export function App() {
   const [books, setBooks] = useState<Book[] | null>(null);
   const { favorites, toggle } = useFavorites();
 
-  useEffect(() => { booksRepository.getAll().then(setBooks).catch(() => setBooks([])); }, []);
+  const needsFullCatalog = route === ROUTES.catalog || route === ROUTES.recommend || route === ROUTES.favorites;
+
+  useEffect(() => {
+    if (!needsFullCatalog || books !== null) return;
+    let active = true;
+    booksRepository.getAll()
+      .then((loaded) => { if (active) setBooks(loaded); })
+      .catch(() => { if (active) setBooks([]); });
+    return () => { active = false; };
+  }, [needsFullCatalog, books]);
   useEffect(() => {
     const pop = () => setRoute(currentRoute());
     window.addEventListener("popstate", pop);
@@ -34,14 +43,14 @@ export function App() {
     setRoute(toRoute(href(path)));
   };
 
-  if (!books) {
+  if (needsFullCatalog && !books) {
     return <div className="knigi">
       <Header navigate={navigate} favoriteCount={favorites.length} route={route} />
       <div className="page"><SkeletonGrid /></div>
     </div>;
   }
 
-  const common = { books, favorites, toggleFavorite: toggle, navigate };
+  const common = { books: books ?? [], favorites, toggleFavorite: toggle, navigate };
   const bookSlug = route.startsWith(`${ROUTES.book}/`) ? decodeURIComponent(route.slice(ROUTES.book.length + 1)) : null;
   const collectionSlug = route.startsWith(`${ROUTES.collections}/`) ? decodeURIComponent(route.slice(ROUTES.collections.length + 1)) : null;
 

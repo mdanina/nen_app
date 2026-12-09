@@ -86,25 +86,26 @@ export function BookShareButton({ slug, title }: { slug: string; title: string }
       <button
         className="book-share__trigger"
         type="button"
-        aria-haspopup="menu"
-        aria-expanded={open}
-        aria-controls={menuId}
-        onClick={() => setOpen((value) => !value)}
+        aria-haspopup={canShare ? "menu" : undefined}
+        aria-expanded={canShare ? open : undefined}
+        aria-controls={canShare ? menuId : undefined}
+        onClick={() => {
+          if (canShare) setOpen((value) => !value);
+          else void copyLink();
+        }}
       >
         Поделиться
       </button>
-      {open && (
+      {canShare && open && (
         <div className="book-share__menu" id={menuId} role="menu">
           <button ref={firstActionRef} type="button" role="menuitem" onClick={() => void copyLink()}>
             <span aria-hidden="true">📋</span>
             Скопировать ссылку
           </button>
-          {canShare && (
-            <button type="button" role="menuitem" onClick={() => void shareLink()}>
-              <span aria-hidden="true">↗️</span>
-              Поделиться…
-            </button>
-          )}
+          <button type="button" role="menuitem" onClick={() => void shareLink()}>
+            <span aria-hidden="true">↗️</span>
+            Поделиться…
+          </button>
         </div>
       )}
       {toast && <div className="book-share__toast" role="status" aria-live="polite">{toast}</div>}

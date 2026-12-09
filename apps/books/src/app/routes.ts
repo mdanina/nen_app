@@ -34,15 +34,18 @@ function normalizeBase(base: string) {
  * ссылке. Файлы сборки (data, covers, assets) слэшем не дополняются.
  */
 export function href(route: string) {
-  const path = route.startsWith("/") ? route : `/${route}`;
-  if (path === "/") return `${BASE_PATH}/`;
+  const [rawPath, query] = route.split("?");
+  const path = rawPath.startsWith("/") ? rawPath : `/${rawPath}`;
+  const suffix = query ? `?${query}` : "";
+  if (path === "/") return `${BASE_PATH}/${suffix}`;
   const isFile = /\.[a-z0-9]+$/iu.test(path);
-  return `${BASE_PATH}${path}${isFile ? "" : "/"}`;
+  return `${BASE_PATH}${path}${isFile ? "" : "/"}${suffix}`;
 }
 
 /** Адрес в браузере → внутренний маршрут. Префикс сайта и устаревшие пути снимаются. */
 export function toRoute(pathname: string) {
-  const withoutBase = BASE_PATH && pathname.startsWith(BASE_PATH) ? pathname.slice(BASE_PATH.length) : pathname;
+  const cleanPathname = pathname.split("?")[0].split("#")[0];
+  const withoutBase = BASE_PATH && cleanPathname.startsWith(BASE_PATH) ? cleanPathname.slice(BASE_PATH.length) : cleanPathname;
   const trimmed = withoutBase.replace(/\/+$/u, "") || "/";
   const path = trimmed.startsWith("/") ? trimmed : `/${trimmed}`;
   for (const [legacy, actual] of LEGACY_PREFIXES) {
