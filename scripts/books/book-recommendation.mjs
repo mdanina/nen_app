@@ -1,5 +1,6 @@
 const genreObjects = new Map([
   ["сказка", "сказки"],
+  ["народная сказка", "народные сказки"],
   ["реалистическая проза", "реалистическую прозу"],
   ["семейная история", "семейные истории"],
   ["приключения", "приключенческие книги"],
@@ -128,6 +129,32 @@ function readingPhrase(mode) {
   return "самостоятельного или совместного чтения";
 }
 
+export function formatAgeRange(ageMin, ageMax) {
+  const min = Number(ageMin);
+  const max = Number(ageMax);
+  const unit = (n) => {
+    const mod10 = n % 10;
+    const mod100 = n % 100;
+    if (mod10 === 1 && mod100 !== 11) return "год";
+    if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) return "года";
+    return "лет";
+  };
+  if (min === max) return `${min} ${unit(min)}`;
+  return `${min}–${max} ${unit(max)}`;
+}
+
+export function formatAgeGenitive(ageMin, ageMax) {
+  const min = Number(ageMin);
+  const max = Number(ageMax);
+  const unit = (n) => (n % 10 === 1 && n % 100 !== 11 ? "года" : "лет");
+  if (min === max) return `${min} ${unit(min)}`;
+  return `${min}–${max} ${unit(max)}`;
+}
+
+function aboutPrep(phrase = "") {
+  return /^[аиоуэ]/iu.test(String(phrase).trim()) ? `об ${phrase}` : `о ${phrase}`;
+}
+
 export function isGeneratedRecommendation(value = "") {
   return /^(?:Подойдёт читателям \d+–\d+ лет, которым (?:интересна тема|нравятся)|Подходит детям \d+–\d+ лет|Помогает поговорить с ребёнком о таких темах|Подходит детям \d+–\d+ лет для совместного знакомства)/u.test(value);
 }
@@ -137,17 +164,19 @@ export function buildBookRecommendation(book, { force = false } = {}) {
     return book.whyRecommended.trim();
   }
 
-  const age = `${book.ageMin}–${book.ageMax} лет`;
+  const age = formatAgeGenitive(book.ageMin, book.ageMax);
+  const readerWord = Number(book.ageMin) >= 12 ? "подросток" : "ребёнок";
   const genreObject = list((book.genres ?? []).slice(0, 2).map((value) => genreObjects.get(value) ?? value));
   const genreLabel = list((book.genres ?? []).slice(0, 2));
   const themesPrep = list((book.themes ?? []).slice(0, 3).map((value) => themePrepositional.get(value) ?? value));
   const themesGen = list((book.themes ?? []).slice(0, 3).map((value) => themeGenitive.get(value) ?? value));
   const reading = readingPhrase(book.readingMode);
+  const about = aboutPrep(themesPrep);
 
   const variants = [
     `Подойдёт читателям ${age}, которые любят ${genreObject}. В книге затрагиваются темы ${themesGen}.`,
-    `Для читателей ${age} это ${genreLabel} о ${themesPrep}. Книгу можно выбрать для ${reading}.`,
-    `Если ребёнок любит ${genreObject} и сюжеты о ${themesPrep}, книга подойдёт ему в возрасте ${age}. Она подходит для ${reading}.`,
+    `Для читателей ${age} это ${genreLabel} ${about}. Книгу можно выбрать для ${reading}.`,
+    `Если ${readerWord} любит ${genreObject} и сюжеты ${about}, книга подойдёт в возрасте ${age}. Она подходит для ${reading}.`,
   ];
   return variants[hash(book.id) % variants.length];
 }
