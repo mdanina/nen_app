@@ -5,6 +5,7 @@ import { BookCard } from "../components/BookCard";
 import { BookCover } from "../components/BookCover";
 import { BookShareButton } from "../components/BookShareButton";
 import { AppLink } from "../components/Link";
+import { NenServicesCrossLinks } from "../components/NenServicesCrossLinks";
 import { booksRepository } from "../data/booksRepository";
 import { collections } from "../data/collections";
 import { getPublicOfficialAgeRating } from "../domain/books/ageRating";
@@ -110,9 +111,9 @@ export function BookDetailPage({ slug, books, favorites, toggleFavorite, navigat
     <section className="detail-info">
       {description && <div><h2>О книге</h2><p>{description}</p></div>}
       <div className="detail-sidebar">
-        {book.themes.length > 0 && <Fact title="Темы" values={book.themes} />}
-        {book.genres.length > 0 && <Fact title="Жанры" values={book.genres} />}
-        {book.moods.length > 0 && <Fact title="Настроение" values={book.moods} />}
+        {book.themes.length > 0 && <Fact title="Темы" values={book.themes} filterKey="themes" navigate={navigate} />}
+        {book.genres.length > 0 && <Fact title="Жанры" values={book.genres} filterKey="genres" navigate={navigate} />}
+        {book.moods.length > 0 && <Fact title="Настроение" values={book.moods} filterKey="moods" navigate={navigate} />}
         {(book.publisher || book.publicationYear || book.seriesName || book.translator) && <div>
           <h3>Издание</h3>
           {book.publisher && <p>{book.publisher}</p>}
@@ -153,12 +154,20 @@ export function BookDetailPage({ slug, books, favorites, toggleFavorite, navigat
         ))}
       </div>
     </section>}
+
+    <NenServicesCrossLinks ageMin={book.ageMin} ageMax={book.ageMax} />
   </>;
 }
 
-function Fact({ title, values }: { title: string; values: string[] }) {
+function Fact({ title, values, filterKey, navigate }: { title: string; values: string[]; filterKey?: "themes" | "genres" | "moods"; navigate?: (path: string) => void }) {
   return <div>
     <h3>{title}</h3>
-    <div className="tag-row">{values.map((value) => <span key={value}>{value}</span>)}</div>
+    <div className="tag-row">
+      {values.map((value) => (
+        filterKey && navigate
+          ? <AppLink key={value} href={`${ROUTES.catalog}?${filterKey}=${encodeURIComponent(value)}`} navigate={navigate}>{value}</AppLink>
+          : <span key={value}>{value}</span>
+      ))}
+    </div>
   </div>;
 }

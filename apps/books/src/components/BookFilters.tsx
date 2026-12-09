@@ -1,15 +1,28 @@
+import { useState } from "react";
 import { Icon } from "@nen/ui";
 import type { Book, BookFilters as Filters, Difficulty, LengthCategory, ReadingMode } from "../domain/books/types";
 
 const reading: Array<[ReadingMode, string]> = [["independent","Самостоятельно"],["together","Читаем вместе"],["both","Подойдёт и для самостоятельного, и для совместного чтения"]];
 const lengths: Array<[LengthCategory, string]> = [["very-short","Короткая история"],["short","На один вечер"],["medium","На несколько вечеров"],["long","Длинное чтение"]];
 const difficulties: Array<[Difficulty, string]> = [["easy","Простой язык"],["medium","Средний"],["advanced","Сложный"]];
-const uniq = (values: string[]) => [...new Set(values)].sort((a,b) => a.localeCompare(b,"ru"));
+const byPopularity = (values: string[]) => {
+  const counts = new Map<string, number>();
+  for (const v of values) counts.set(v, (counts.get(v) ?? 0) + 1);
+  return [...counts.entries()]
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "ru"))
+    .map(([value]) => value);
+};
 
 export function BookFilters({ books, filters, update, clear, close }: { books: Book[]; filters: Filters; update: (next: Filters) => void; clear: () => void; close?: () => void }) {
   const toggle = <T extends string>(key: "themes"|"genres"|"publishers"|"moods"|"lengths", value: T) => { const current = filters[key] as string[]; update({ ...filters, [key]: current.includes(value) ? current.filter((item) => item !== value) : [...current, value] }); };
-  const themes = uniq(books.flatMap((book) => book.themes)); const genres = uniq(books.flatMap((book) => book.genres)); const publisherCounts = new Map<string,number>(); books.forEach((book) => { if (book.publisher) publisherCounts.set(book.publisher,(publisherCounts.get(book.publisher)??0)+1); }); const publishers = uniq([...publisherCounts].filter(([,count]) => count>=3).map(([publisher]) => publisher)); const moodCounts = new Map<string, number>(); books.forEach((book) => book.moods.forEach((mood) => moodCounts.set(mood, (moodCounts.get(mood) ?? 0) + 1)));
-  const moods = uniq([...moodCounts].filter(([, count]) => count >= 3).map(([mood]) => mood));
+  const themes = byPopularity(books.flatMap((book) => book.themes));
+  const genres = byPopularity(books.flatMap((book) => book.genres));
+  const publisherCounts = new Map<string,number>();
+  books.forEach((book) => { if (book.publisher) publisherCounts.set(book.publisher,(publisherCounts.get(book.publisher)??0)+1); });
+  const publishers = [...publisherCounts.entries()].filter(([,count]) => count>=3).sort((a,b) => b[1]-a[1] || a[0].localeCompare(b[0],"ru")).map(([publisher]) => publisher);
+  const moodCounts = new Map<string, number>();
+  books.forEach((book) => book.moods.forEach((mood) => moodCounts.set(mood, (moodCounts.get(mood) ?? 0) + 1)));
+  const moods = [...moodCounts.entries()].filter(([, count]) => count >= 3).sort((a,b) => b[1]-a[1] || a[0].localeCompare(b[0],"ru")).map(([mood]) => mood);
   const booksWithMood = books.filter((book) => book.moods.length).length;
   return <div className="filter-panel"><div className="filter-panel__head"><div><small>Фильтры применяются сразу</small><h2>Фильтры</h2></div>{close && <button className="icon-button" onClick={close} aria-label="Закрыть фильтры"><Icon name="close" /></button>}</div>
     <fieldset><legend>Возраст ребёнка</legend><div className="chip-scroll"><button className={filters.age === null ? "selected" : ""} aria-pressed={filters.age === null} onClick={() => update({ ...filters, age: null })}>Любой</button>{Array.from({ length: 13 },(_,i) => i+2).map((age) => <button key={age} className={filters.age === age ? "selected" : ""} aria-pressed={filters.age === age} onClick={() => update({ ...filters, age })}>{age}</button>)}</div></fieldset>
@@ -23,6 +36,19 @@ export function BookFilters({ books, filters, update, clear, close }: { books: B
 }
 
 function ChipGroup<T extends string>({ title, options, selected, toggle, limit, help }: { title: string; options: Array<readonly [T,string]>; selected: T[]; toggle: (value:T) => void; limit?: number; help?: string }) {
-  const visible = limit ? options.slice(0,limit) : options;
-  return <fieldset><legend>{title}</legend><div className="chips">{visible.map(([value,label]) => <button key={value} className={selected.includes(value) ? "selected" : ""} aria-pressed={selected.includes(value)} onClick={() => toggle(value)}>{label}</button>)}</div>{limit && options.length > limit && <small className="field-help">Другие варианты можно найти через поиск.</small>}{help && <small className="field-help">{help}</small>}</fieldset>;
+  const [expanded, setExpanded] = useState(false);
+  const visible = limit && !expanded
+    ? options.filter(([value], index) => index < limit || selected.includes(value))
+    : options;
+  const hiddenCount = options.length - visible.length;
+  return <fieldset>
+    <legend>{title}</legend>
+    <div className="chips">{visible.map(([value,label]) => <button key={value} className={selected.includes(value) ? "selected" : ""} aria-pressed={selected.includes(value)} onClick={() => toggle(value)}>{label}</button>)}</div>
+    {limit && options.length > limit && (
+      <button type="button" className="text-button filter-expand" onClick={() => setExpanded((value) => !value)}>
+        {expanded ? "Свернуть" : `Показать все (+${hiddenCount})`}
+      </button>
+    )}
+    {help && <small className="field-help">{help}</small>}
+  </fieldset>;
 }

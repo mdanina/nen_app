@@ -431,14 +431,140 @@ function sanitizeThemes(book, themes) {
   return out;
 }
 
-function sanitizePagesAndLength(book) {
+const EDITORIAL_DESCRIPTION_OVERRIDES = new Map([
+  [
+    "curated-samokat-priklyucheniya-kamo-priklyucheniya-kamo2",
+    "Камо — парижский подросток с удивительным талантом влипать в невероятные истории, а его лучший друг и рассказчик всегда оказывается рядом. В книгу Даниэля Пеннака вошли две повести — о споре, заставившем Камо выучить английский за три месяца, и о таинственной переписке, которая меняет его жизнь. Тёплая, остроумная проза о дружбе, школе и взрослении.",
+  ],
+  [
+    "curated-nen-collection-shtora-nyanyushki-lagton-virdzhiniya-vulf",
+    "Единственная детская сказка Вирджинии Вулф с иллюстрациями Ивана Сергеева. Шила нянюшка Лагтон штору, да так устала, что уснула — и тут вышитые на ткани звери ожили, синяя ткань превратилась в небо, а вся штора поросла травой. Короткая поэтичная история для чтения вслух и рассматривания деталей.",
+  ],
+  [
+    "curated-eksmo-prizrak-na-cherdake-vypusk-2-prizrak-na-cherdake-u-n-itd954217",
+    "Старинный сырой особняк, стоящий глубоко в лесу, кажется совсем недружелюбным, но именно здесь Кристине предстоит пожить какое-то время. Вскоре девочка обнаруживает, что в доме она не одна: на чердаке обитает призрак, который пытается раскрыть ей давнюю тайну. Атмосферная мистическая повесть с загадкой.",
+  ],
+  [
+    "curated-eksmo-edinorog-na-kuhne-3-moya-mamochka-feya-kniga-3-u-n-itd947162",
+    "У Эллы необычная семья: её мама — настоящая фея, у которой есть современная волшебная палочка — Магопульт. Но иногда магия выходит из-под контроля, особенно когда появляется волшебное приложение «Автозаклинание», умеющее читать мысли — в том числе мысли маленького братика Олли, который ещё даже говорить не умеет.",
+  ],
+  [
+    "curated-melik-pashaev-odnazhdy-v-letniy-polden-odnazhdy-v-letny-polden",
+    "Сборник добрых историй Ника Баттерворта о парковом стороже Вилли и его друзьях-зверятах. В книгу вошли три рассказа: «Однажды в летний полдень», «Лабиринт» и «На всех парусах».",
+  ],
+  [
+    "curated-clever-sinyaya-kniga-skazok-nosov-mihail",
+    "Сборник коротких сказок с крупным шрифтом, ударениями и делением слов на слоги — для детей, которые уже знают буквы и учатся складывать их в слоги и слова. На каждом развороте одна сказка на 2–3 минуты чтения, а в начале и конце книги есть подсказки для родителей.",
+  ],
+  [
+    "curated-samokat-lu-tosklivil-lu-toskvil",
+    "«Лу! Тоскливиль» — второй том французской серии комиксов Жюльена Неля о двенадцатилетней Лу и её маме. Летом им предстоит провести несколько недель у бабушки в тихой деревне Тоскливиль без мобильной связи, но скучать не придётся: героев ждут новые знакомства, нелепые приключения и летние открытия.",
+  ],
+]);
+
+const AGE_RANGE_OVERRIDES = new Map([
+  ["curated-clever-kotenok-shmyak-prazdnichnye-istorii-skotton-rob", [3, 6]],
+  ["curated-clever-malenkiy-musorovoz-malysh-musorovoz-idet-v-shkolu-vesova-yuliya", [2, 5]],
+  ["curated-melik-pashaev-oslik-oslik-oslik-oslik", [2, 6]],
+  ["curated-melik-pashaev-ah-eta-prekrasnaya-ulitsa-ah-eta-prekrasnaya-ulitsa", [3, 7]],
+  ["curated-nen-collection-shtora-nyanyushki-lagton-virdzhiniya-vulf", [4, 8]],
+  ["curated-nen-collection-chto-nuzhno-malenkoy-koshke-natalya-shaloshvili", [2, 5]],
+  ["curated-nen-collection-vernye-druzya-mariam-kordes", [3, 6]],
+  ["curated-nen-collection-spat-kak-tigr-masha-lukashkina", [2, 5]],
+  ["curated-nen-collection-moya-sestrenka-olkozavra-dina-gerbek", [3, 6]],
+  ["curated-nen-collection-kak-flip-zatopil-ves-mir-adam-stouer", [3, 6]],
+  ["curated-nen-collection-idi-poigray-s-tem-malchikom-klementina-bove", [3, 6]],
+  ["curated-nen-collection-ya-idu-iskat-v-sankt-peterburge-svetlana-shahverdova", [4, 8]],
+  ["curated-nen-collection-chelovetkin-dzhuliya-donaldson", [3, 6]],
+  ["curated-nen-collection-martyn-i-barsik-masha-rupasova", [3, 7]],
+  ["curated-nen-collection-kto-uteshit-knyutta-tuve-yansson", [4, 8]],
+  ["curated-nen-collection-molli-i-shtormovoe-more-doyl-malahiya", [4, 8]],
+  ["curated-nen-collection-myshonok-kotoryy-tam-anastasiya-kovalenkova", [3, 7]],
+  ["curated-nen-collection-stihi-mashi-rupasovoy-masha-rupasova", [3, 7]],
+  ["curated-nen-collection-semeynyy-albom-tirannozavra-toni-mayk-benton", [5, 9]],
+  ["curated-nen-collection-odin-za-vseh-i-vse-za-odnogo-brigit-veninger", [3, 6]],
+]);
+
+const HTML_ENTITY_MAP = {
+  nbsp: " ",
+  laquo: "«",
+  raquo: "»",
+  mdash: "—",
+  ndash: "–",
+  hellip: "…",
+  quot: "\"",
+  amp: "&",
+  lt: "<",
+  gt: ">",
+  rarr: "",
+  larr: "",
+  rsquo: "’",
+  lsquo: "‘",
+  ldquo: "«",
+  rdquo: "»",
+  bull: "•",
+  bdquo: "„",
+  acute: "",
+  euml: "ë",
+  iacute: "í",
+};
+
+function sanitizeDescription(raw, book) {
+  if (EDITORIAL_DESCRIPTION_OVERRIDES.has(book.id)) {
+    return EDITORIAL_DESCRIPTION_OVERRIDES.get(book.id);
+  }
+  if (!raw || typeof raw !== "string") return raw;
+  let text = raw
+    .replace(/\r\n?/g, "\n")
+    .replace(/&([a-z]+);/gi, (full, name) => (name.toLowerCase() in HTML_ENTITY_MAP ? HTML_ENTITY_MAP[name.toLowerCase()] : full))
+    .replace(/&#(\d+);/g, (_, code) => {
+      const n = Number(code);
+      return n === 160 ? " " : (Number.isFinite(n) && n >= 32 && n < 65535 ? String.fromCharCode(n) : "");
+    })
+    .replace(/<\/?[a-z][^>]*>/gi, "");
+
+  // Убираем шапку серии «Классика Самоката» с внешней ссылкой
+  text = text.replace(/^Что такое классика\?[\s\S]*?klassikasamokata\.tilda\.ws\/?\s*/iu, "");
+  // Убираем маркетинговые блоки «5 причин купить...», «Почему решили издать книгу», «О трилогии... мы выпустили», «Подробнее о книге...»
+  const cutPatterns = [
+    /\n\s*5\s+причин\s+купить[\s\S]*$/iu,
+    /\n\s*Почему\s+решили\s+издать\s+книгу[\s\S]*$/iu,
+    /\n\s*О\s+трилогии[\s\S]*$/iu,
+    /\n\s*Подробнее\s+о\s+книге\s+читайте[\s\S]*$/iu,
+  ];
+  for (const re of cutPatterns) {
+    const candidate = text.replace(re, "").trim();
+    if (candidate.length >= 80) text = candidate;
+  }
+
+  return text
+    .replace(/[ \t]+\n/g, "\n")
+    .replace(/\n{3,}/g, "\n\n")
+    .replace(/[ \t]{2,}/g, " ")
+    .trim();
+}
+
+function sanitizeAgeRange(book) {
+  if (AGE_RANGE_OVERRIDES.has(book.id)) {
+    const [ageMin, ageMax] = AGE_RANGE_OVERRIDES.get(book.id);
+    return { ageMin, ageMax };
+  }
+  return { ageMin: book.ageMin, ageMax: book.ageMax };
+}
+
+function sanitizePagesAndLength(book, ageMax) {
   let pages = book.pages;
-  // Отбрасываем год издания, ошибочно попавший в поле pages (например 2019, 2020)
-  if (typeof pages === "number" && pages >= 1900 && pages <= 2030) {
+  const wasBogusMif3726 = pages === 3726;
+  // Отбрасываем артефакты парсинга: 3726 (массовый сбой импорта МИФ), номера выпусков (<10) и годы (1900–2030)
+  if (typeof pages === "number" && (pages === 3726 || pages < 10 || (pages >= 1900 && pages <= 2030))) {
     pages = undefined;
   }
   let lengthCategory = book.lengthCategory;
   let lengthLabel = book.lengthLabel;
+  if (wasBogusMif3726 && lengthCategory === "long" && ageMax <= 7) {
+    lengthCategory = ageMax <= 4 ? "very-short" : "short";
+    if (lengthLabel === "длинное чтение" || lengthLabel === "длинная книга") lengthLabel = undefined;
+  }
   if (typeof pages === "number" && pages > 0) {
     if (pages > 250) lengthCategory = "long";
     else if (pages > 90 && (lengthCategory === "short" || lengthCategory === "very-short")) lengthCategory = "medium";
@@ -473,19 +599,24 @@ function fictionOnlyGenres(book) {
 const keptBooks = candidateBooks
   .filter((book) => isNenCollectionBook(book) || classifyCatalogBook(book).decision === "keep")
   .map((book) => {
-    const { pages, lengthCategory: cleanLengthCategory, lengthLabel: cleanLengthLabel } = sanitizePagesAndLength(book);
+    const { ageMin, ageMax } = sanitizeAgeRange(book);
+    const { pages, lengthCategory: cleanLengthCategory, lengthLabel: cleanLengthLabel } = sanitizePagesAndLength(book, ageMax);
+    const cleanShort = sanitizeDescription(fixGeneratedAuthorCases(book.shortDescription, book.author), book);
+    const cleanFull = book.fullDescription ? sanitizeDescription(fixGeneratedAuthorCases(book.fullDescription, book.author), book) : undefined;
     const normalized = {
       ...book,
       title: normalizeTypography(book.title),
-      ageLabel: formatAgeRange(book.ageMin, book.ageMax),
+      ageMin,
+      ageMax,
+      ageLabel: formatAgeRange(ageMin, ageMax),
       pages,
       lengthCategory: cleanLengthCategory,
       lengthLabel: cleanLengthLabel,
       genres: isNenCollectionBook(book) ? compact(book.genres) : fictionOnlyGenres(book),
-      themes: enrichedThemes(book),
+      themes: enrichedThemes({ ...book, ageMin, ageMax, shortDescription: cleanShort, fullDescription: cleanFull }),
       publisher: normalizePublisher(book.publisher),
-      shortDescription: fixGeneratedAuthorCases(book.shortDescription, book.author),
-      fullDescription: fixGeneratedAuthorCases(book.fullDescription, book.author),
+      shortDescription: cleanShort,
+      fullDescription: cleanFull,
     };
     return {
       ...normalized,
