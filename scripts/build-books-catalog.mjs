@@ -552,11 +552,58 @@ function sanitizeAgeRange(book) {
   return { ageMin: book.ageMin, ageMax: book.ageMax };
 }
 
+const FEATURED_BOOK_IDS = new Set([
+  "nen-011", // Груффало (3–6 лет)
+  "nen-014", // Вафельное сердце (8–12 лет)
+  "nen-016", // Пакс (10–14 лет)
+  "curated-nen-collection-devyatnadtsat-minut-dzhodi-pikolt", // Девятнадцать минут (14–17 лет)
+]);
+
+const AUTHOR_TYPO_MAP = new Map([
+  ["Виталий Бянки", "Виталий Бианки"],
+  ["Ерик Булатов", "Эрик Булатов"],
+  ["Едуард Успенский", "Эдуард Успенский"],
+]);
+
+function normalizeAuthor(author) {
+  if (!author || typeof author !== "string") return author;
+  return author
+    .split(";")
+    .map((part) => {
+      const trimmed = part.trim();
+      return AUTHOR_TYPO_MAP.get(trimmed) ?? trimmed;
+    })
+    .join("; ");
+}
+
+const BEDTIME_CUE_RE = /(перед сном|спокойной ночи|на ночь|засып[а-яё]*|колыбельн|пижамн|сонн[а-яё]*\s+сказ)/iu;
+
+function enrichMoodsAndBedtime(book, genres, ageMax, text) {
+  const isBedtimeCue = ageMax <= 9 && BEDTIME_CUE_RE.test(text);
+  const suitableForBedtime = Boolean(book.suitableForBedtime || isBedtimeCue);
+  const existingMoods = compact(book.moods).filter((m) => allowed.moods.has(m));
+  if (existingMoods.length > 0) {
+    return { moods: existingMoods, suitableForBedtime };
+  }
+  const derived = [];
+  if (genres.includes("юмор")) derived.push("смешное");
+  if (genres.includes("детектив")) derived.push("таинственное");
+  if (genres.includes("приключения") || genres.includes("фэнтези") || genres.includes("научная фантастика")) derived.push("захватывающее");
+  if (genres.includes("семейная история")) derived.push("трогательное");
+  if (genres.includes("историческая проза") || genres.includes("биография") || genres.includes("научно-популярная литература")) derived.push("познавательное");
+  if (suitableForBedtime) {
+    derived.push("уютное", "спокойное");
+  } else if (derived.length === 0 && (genres.includes("сказка") || genres.includes("поэзия")) && ageMax <= 7) {
+    derived.push("уютное");
+  }
+  return { moods: compact(derived).filter((m) => allowed.moods.has(m)), suitableForBedtime };
+}
+
 function sanitizePagesAndLength(book, ageMax) {
   let pages = book.pages;
   const wasBogusMif3726 = pages === 3726;
-  // Отбрасываем артефакты парсинга: 3726 (массовый сбой импорта МИФ), номера выпусков (<10) и годы (1900–2030)
-  if (typeof pages === "number" && (pages === 3726 || pages < 10 || (pages >= 1900 && pages <= 2030))) {
+  // Отбрасываем артефакты парсинга: 3726 (массовый сбой импорта МИФ), номера выпусков (<10), годы (1900–2030) и >1000 стр.
+  if (typeof pages === "number" && (pages > 1000 || pages < 10)) {
     pages = undefined;
   }
   let lengthCategory = book.lengthCategory;
@@ -599,12 +646,21 @@ function fictionOnlyGenres(book) {
 const keptBooks = candidateBooks
   .filter((book) => isNenCollectionBook(book) || classifyCatalogBook(book).decision === "keep")
   .map((book) => {
+    const cleanAuthor = normalizeAuthor(book.author);
     const { ageMin, ageMax } = sanitizeAgeRange(book);
     const { pages, lengthCategory: cleanLengthCategory, lengthLabel: cleanLengthLabel } = sanitizePagesAndLength(book, ageMax);
-    const cleanShort = sanitizeDescription(fixGeneratedAuthorCases(book.shortDescription, book.author), book);
-    const cleanFull = book.fullDescription ? sanitizeDescription(fixGeneratedAuthorCases(book.fullDescription, book.author), book) : undefined;
+    const cleanShort = sanitizeDescription(fixGeneratedAuthorCases(book.shortDescription, cleanAuthor), book);
+    const cleanFull = book.fullDescription ? sanitizeDescription(fixGeneratedAuthorCases(book.fullDescription, cleanAuthor), book) : undefined;
+    const cleanGenres = isNenCollectionBook(book) ? compact(book.genres) : fictionOnlyGenres(book);
+    const { moods: cleanMoods, suitableForBedtime: cleanBedtime } = enrichMoodsAndBedtime(
+      book,
+      cleanGenres,
+      ageMax,
+      `${book.title || ""} ${cleanShort || ""}`,
+    );
     const normalized = {
       ...book,
+      author: cleanAuthor,
       title: normalizeTypography(book.title),
       ageMin,
       ageMax,
@@ -612,8 +668,11 @@ const keptBooks = candidateBooks
       pages,
       lengthCategory: cleanLengthCategory,
       lengthLabel: cleanLengthLabel,
-      genres: isNenCollectionBook(book) ? compact(book.genres) : fictionOnlyGenres(book),
+      genres: cleanGenres,
       themes: enrichedThemes({ ...book, ageMin, ageMax, shortDescription: cleanShort, fullDescription: cleanFull }),
+      moods: cleanMoods,
+      suitableForBedtime: cleanBedtime,
+      featured: FEATURED_BOOK_IDS.has(book.id) ? true : (book.featured || undefined),
       publisher: normalizePublisher(book.publisher),
       shortDescription: cleanShort,
       fullDescription: cleanFull,
@@ -683,7 +742,7 @@ const INDEX_FIELDS = [
   "ageMin", "ageMax", "ageLabel", "readingMode", "genres", "themes", "moods",
   "suitableForBedtime", "languageDifficulty", "lengthCategory", "lengthLabel", "pages",
   "estimatedReadingMinutes", "publisher", "isbn13", "seriesName", "classicOrModern",
-  "similarBookIds", "status",
+  "similarBookIds", "featured", "status",
 ];
 // Валидатор проверяет право на показ обложки и на индексе тоже, поэтому
 // подтверждающие поля (источник, сопоставление произведения) едут вместе с ней.

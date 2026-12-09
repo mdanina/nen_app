@@ -197,5 +197,259 @@ export const collections: BookCollection[] = [
       ageLabel: "6–12 лет",
       updatedAt: "2026-07-25",
       sourceUrl: "https://n-e-n.ru/sohraniai-svobody-v-golove/"
+    },
+    {
+      slug: "knigi-dlya-detey-2-3-let",
+      title: "Книги для детей 2–3 лет",
+      description: "Короткие ритмичные истории и книжки-картинки для малышей: простые сюжеты, крупные иллюстрации и знакомые повседневные ситуации.",
+      introduction: "В два-три года детям важны повторы, ритм и картинки, которые хочется разглядывать вместе со взрослым. Собрали книги, которые выдерживают десятки перечитываний.",
+      bookIds: [
+        "nen-001",
+        "nen-051",
+        "nen-052",
+        "nen-053",
+        "nen-bv2-001",
+        "nen-bv2-004",
+        "nen-bv2-021",
+        "nen-bv2-029",
+        "ol-ol24260394w",
+        "curated-melik-pashaev-spokoynoy-nochi-karlhen-spokoynoy-nochi-karlhen"
+      ],
+      ageLabel: "2–3 года",
+      updatedAt: "2026-12-09"
+    },
+    {
+      slug: "knigi-dlya-detey-4-5-let",
+      title: "Книги для детей 4–5 лет",
+      description: "Любимые сказки и книжки-картинки для дошкольников: от Груффало и Петсона с Финдусом до Элмера, Шмяка и детектива Самсона.",
+      introduction: "В 4–5 лет ребёнок уже следит за интригой, смеётся над нелепыми ситуациями и примеряет на себя характеры героев. Эти книги хорошо читать вслух и обсуждать по ходу.",
+      bookIds: [
+        "nen-005",
+        "nen-011",
+        "nen-012",
+        "nen-054",
+        "nen-059",
+        "nen-061",
+        "nen-bv2-005",
+        "nen-bv2-023",
+        "nen-bv2-024",
+        "nen-bv2-025",
+        "nen-bv2-027",
+        "nen-bv2-030"
+      ],
+      ageLabel: "4–5 лет",
+      updatedAt: "2026-12-09"
+    },
+    {
+      slug: "knigi-dlya-detey-6-7-let",
+      title: "Книги для детей 6–7 лет",
+      description: "Истории для старших дошкольников и первоклассников: короткие главы, живой юмор и сюжеты, которые подходят и для чтения вслух, и для первых самостоятельных книг.",
+      introduction: "В 6–7 лет многие дети переходят от книжек-картинок к первым повестям. В подборке книги с ясными героями и ритмом, который не утомляет начинающего читателя.",
+      bookIds: [
+        "nen-003",
+        "nen-006",
+        "nen-013",
+        "nen-019",
+        "nen-020",
+        "nen-060",
+        "nen-bv2-006",
+        "nen-bv2-007",
+        "nen-bv2-009",
+        "nen-bv2-036",
+        "nen-bv2-037",
+        "nen-bv2-049"
+      ],
+      ageLabel: "6–7 лет",
+      updatedAt: "2026-12-09"
+    },
+    {
+      slug: "knigi-dlya-detey-8-10-let",
+      title: "Книги для детей 8–10 лет",
+      description: "Повести и сказочные истории для младших школьников о дружбе, приключениях, семье и первых самостоятельных решениях.",
+      introduction: "Здесь собраны проверенные временем и современные книги для читателей 8–10 лет — от смешных историй Марии Парр и Астрид Линдгрен до трогательных повестей Кейт ДиКамилло и Анджелы Нанетти.",
+      bookIds: [
+        "nen-007",
+        "nen-008",
+        "nen-014",
+        "nen-015",
+        "nen-018",
+        "nen-024",
+        "nen-063",
+        "nen-bv2-016",
+        "nen-bv2-051",
+        "nen-bv2-062",
+        "nen-bv2-064",
+        "nen-bv2-065"
+      ],
+      ageLabel: "8–10 лет",
+      updatedAt: "2026-12-09"
+    },
+    {
+      slug: "knigi-dlya-detey-10-12-let",
+      title: "Книги для детей 10–12 лет",
+      description: "Захватывающие романы, фэнтези и честные повести о взрослении, школе, дружбе и выборе своего пути для пред-подростков.",
+      introduction: "В 10–12 лет читателям уже тесно в детских сказках, но ещё не всегда близки взрослые романы. В этой подборке — сильные книги переходного возраста без нравоучений.",
+      bookIds: [
+        "nen-016",
+        "nen-017",
+        "nen-021",
+        "nen-022",
+        "nen-023",
+        "nen-057",
+        "nen-064",
+        "nen-bv2-013",
+        "nen-bv2-085",
+        "nen-bv2-087",
+        "nen-bv2-088",
+        "nen-bv2-089"
+      ],
+      ageLabel: "10–12 лет",
+      updatedAt: "2026-12-09"
+    },
+    {
+      slug: "knigi-pered-snom",
+      title: "Книги для чтения перед сном",
+      description: "Тихие, ритмичные истории и сонные сказки для вечернего ритуала: помогают ребёнку замедлиться и спокойно уснуть.",
+      introduction: "В этой подборке нет резких поворотов и тревожных конфликтов — только короткие вечерние истории, колыбельные интонации и понятные малышам ритуалы отхода ко сну.",
+      bookIds: [
+        "nen-052",
+        "nen-053",
+        "nen-054",
+        "nen-bv2-029",
+        "curated-melik-pashaev-spokoynoy-nochi-karlhen-spokoynoy-nochi-karlhen",
+        "curated-alpina-deti-ya-razuchilas-spat-book-ya-razuchilas-spat",
+        "curated-alpina-deti-skazki-na-noch-dlya-selesty-book-skazki-na-noch-dlya-selesty",
+        "curated-clever-spokoynoy-nochi-shmyak-skotton-rob",
+        "curated-clever-pizhamnye-istorii-zasypay-malysh-raffaella",
+        "curated-clever-skazka-na-noch-chto-delayut-mama-i-papa-kogda-ya-splyu-voytsehovskiy-boris"
+      ],
+      ageLabel: "2–6 лет",
+      updatedAt: "2026-12-09"
+    },
+    {
+      slug: "knigi-pro-detskiy-sad",
+      title: "Книги про детский сад и адаптацию",
+      description: "Добрые истории о первых днях в группе, расставании с родителями, новых друзьях и привыкании к режиму детского сада.",
+      introduction: "Книги про садик помогают заранее проиграть незнакомые ситуации: как проходит день без мамы, кто такие воспитатели и почему вечером родители обязательно возвращаются.",
+      bookIds: [
+        "curated-kompasgid-detskiy-sad-vosmaya-gruppa-2-e-izd-detskij-sad-vosmaya-gruppa-avt-viktoriya-lederman-id-kompasgid-2021-g-72-st",
+        "curated-archipelag-detskiy-sad-na-kolesikah-zulya-stadnik",
+        "curated-clever-knizhki-kartinki-slonenok-idet-v-detskiy-sad-simbirskaya-yuliya",
+        "curated-clever-ya-rastu-vmeste-s-maksom-maks-idet-v-detskiy-sad-tilman-kristian",
+        "curated-clever-knizhki-kartinki-detskiy-sad-dlya-zveryat-vesova-yuliya",
+        "curated-mif-malenkiy-teo-idet-v-detskiy-sad-korni-v-detskom-sadu",
+        "curated-clever-bolshaya-skazochnaya-seriya-skazki-pro-detskiy-sad-spravlyaemsya-s-kaprizami-i-isterikoy-uleva-elena",
+        "curated-clever-knizhki-kartinki-myagkaya-oblozhka-ne-boysya-drakosha-shults-byanka"
+      ],
+      ageLabel: "2–6 лет",
+      updatedAt: "2026-12-09"
+    },
+    {
+      slug: "knigi-pro-shkolu-i-druzhbu",
+      title: "Книги про школу и дружбу",
+      description: "Школьные повести о дружбе, конфликтах в классе, первых победах и ощущении, что ты не один — от классики до современной прозы.",
+      introduction: "В этих книгах школа показана без лакировки: с контрольными, неловкими ситуациями, смешными выходками и настоящей поддержкой между друзьями.",
+      bookIds: [
+        "nen-017",
+        "nen-018",
+        "nen-021",
+        "nen-023",
+        "nen-bv2-013",
+        "nen-bv2-014",
+        "nen-bv2-050",
+        "nen-bv2-051",
+        "nen-bv2-087",
+        "nen-bv2-107",
+        "nen-bv2-122",
+        "nen-bv2-142"
+      ],
+      ageLabel: "7–14 лет",
+      updatedAt: "2026-12-09"
+    },
+    {
+      slug: "smeshnye-knigi-dlya-detey",
+      title: "Смешные книги для детей",
+      description: "Озорные и остроумные истории, над которыми смеются и дети, и взрослые: от Денискиных рассказов и Пеппи до Финдуса и Паддингтона.",
+      introduction: "Юмор — самый короткий путь к любви к чтению. В подборке книги с живыми диалогами, нелепыми приключениями и героями, у которых всё вечно идёт не по плану.",
+      bookIds: [
+        "nen-bv2-005",
+        "nen-bv2-007",
+        "nen-bv2-008",
+        "nen-bv2-036",
+        "nen-bv2-037",
+        "nen-bv2-050",
+        "nen-bv2-051",
+        "nen-bv2-057",
+        "nen-bv2-058",
+        "nen-bv2-063",
+        "nen-bv2-071",
+        "nen-bv2-073"
+      ],
+      ageLabel: "5–11 лет",
+      updatedAt: "2026-12-09"
+    },
+    {
+      slug: "detektivy-dlya-detey",
+      title: "Детективы для детей",
+      description: "Книги с расследованиями, пропажами, тайнами и хитроумными уликами — для юных сыщиков от 6 до 13 лет.",
+      introduction: "Детские детективы держат внимание с первой главы и учат замечать детали. В подборке есть и книжки-виммельбухи с загадками, и полноценные детективные повести.",
+      bookIds: [
+        "nen-058",
+        "nen-059",
+        "nen-060",
+        "nen-063",
+        "nen-064",
+        "curated-samokat-ochen-ochen-osobennyy-detektiv-ochen-ochen-osobennyy-detektiv",
+        "curated-samokat-riko-oskar-i-razbitoe-serdtse-riko-oskar-i-razbitoe-serdtse",
+        "curated-alpina-deti-magnoliya-u-raskryvaet-tayny-poteryannyh-noskov-book-magnoliya-u",
+        "curated-kompasgid-detektiv-fletcher-kn-1-delo-durno-pahnet-2-e-izd-detektiv-fletcher-kn-1-delo-durno-pahnet-2-e-izd",
+        "curated-whitecrow-zagadki-detektiva-schuki-zagadki-detektiva-shhuki"
+      ],
+      ageLabel: "6–13 лет",
+      updatedAt: "2026-12-09"
+    },
+    {
+      slug: "knigi-pro-zhivotnyh",
+      title: "Книги про животных для детей",
+      description: "Сказки и повести, в которых главные герои — коты, лисы, медвежата, собаки и другие звери с настоящими характерами.",
+      introduction: "Истории про животных нравятся почти всем детям — через них проще говорить о дружбе, заботе, смелости и привязанности. Собрали книги от малышовых сказок до повестей для младших подростков.",
+      bookIds: [
+        "nen-004",
+        "nen-005",
+        "nen-006",
+        "nen-011",
+        "nen-012",
+        "nen-013",
+        "nen-016",
+        "nen-059",
+        "nen-060",
+        "nen-bv2-005",
+        "nen-bv2-006",
+        "nen-bv2-007"
+      ],
+      ageLabel: "3–10 лет",
+      updatedAt: "2026-12-09"
+    },
+    {
+      slug: "knigi-dlya-teh-kto-ne-lyubit-chitat",
+      title: "Книги для детей, которые не любят читать",
+      description: "Динамичные, смешные и не слишком длинные книги с короткими главами и быстрым сюжетом — чтобы ребёнок втянулся без уговоров.",
+      introduction: "Если ребёнок откладывает толстые тома на первой странице, лучше начинать с детективов, приключений и остроумных историй с высоким темпом. Эти книги легко читать по одной главе в день.",
+      bookIds: [
+        "nen-058",
+        "nen-060",
+        "nen-063",
+        "nen-019",
+        "nen-013",
+        "nen-bv2-054",
+        "nen-bv2-066",
+        "nen-bv2-069",
+        "nen-bv2-127",
+        "ol-ol55524w",
+        "ol-ol19973701w",
+        "ol-ol667419w"
+      ],
+      ageLabel: "6–12 лет",
+      updatedAt: "2026-12-09"
     }
   ];
