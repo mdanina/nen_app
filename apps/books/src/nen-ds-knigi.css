@@ -230,36 +230,46 @@ body:has(.knigi) .site-header.rd-shell .icon-btn {
   margin: 0 auto !important;
   padding: 6px var(--side, 80px) 12px !important;
   display: flex !important;
+  flex-wrap: wrap !important;
   align-items: center !important;
+  gap: 8px 12px !important;
+}
+.knigi .service-nav__brand {
+  box-sizing: border-box;
+  order: 1;
+  flex: none !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  min-height: 34px !important;
+  padding: 6px 14px !important;
+  border-radius: 10px !important;
+  background: #E7DCEE !important;
+  color: #5336A3 !important;
+  font-family: 'Fira Sans', system-ui, sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  line-height: 20px !important;
+  letter-spacing: 0.02em;
+  text-decoration: none !important;
+  transition: background .15s, color .15s;
+}
+.knigi .service-nav__brand:hover {
+  background: #CDB7EB !important;
+  color: #2A2141 !important;
 }
 .knigi .service-nav__links {
+  order: 2;
   display: flex !important;
   align-items: center !important;
   gap: 6px !important;
   overflow-x: auto !important;
   scrollbar-width: none !important;
-  width: 100% !important;
+  flex: 1 1 0% !important;
+  min-width: 0 !important;
+  width: auto !important;
   margin-left: 0 !important;
 }
 .knigi .service-nav__links::-webkit-scrollbar { display: none; }
-.knigi .service-nav__links::before {
-  content: "Книги";
-  box-sizing: border-box;
-  flex: none;
-  display: inline-flex;
-  align-items: center;
-  min-height: 34px;
-  padding: 6px 14px;
-  margin-right: 6px;
-  border-radius: 10px;
-  background: #E7DCEE;
-  color: #5336A3;
-  font-family: 'Fira Sans', system-ui, sans-serif;
-  font-size: 14px;
-  font-weight: 700;
-  line-height: 20px;
-  letter-spacing: 0.02em;
-}
 .knigi .service-nav__links a {
   box-sizing: border-box;
   flex: none !important;
@@ -280,17 +290,78 @@ body:has(.knigi) .site-header.rd-shell .icon-btn {
 .knigi .service-nav__links a:hover { background: #E7DCEE !important; color: #5336A3 !important; }
 .knigi .service-nav__links a.active,
 .knigi .service-nav__links a[aria-current="page"] { background: #6A70D7 !important; color: #FFFFFF !important; font-weight: 600 !important; }
-@media (max-width: 1024px) {
-  .knigi .service-nav__links {
-    padding-right: 28px !important;
-    -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 28px), transparent 100%);
-    mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 28px), transparent 100%);
-  }
+.knigi .service-nav__more {
+  display: none !important;
+  order: 3;
+  flex: none !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 4px !important;
+  box-sizing: border-box;
+  min-height: 34px !important;
+  padding: 6px 10px !important;
+  border-radius: 10px !important;
+  background: #E7DCEE !important;
+  color: #5336A3 !important;
+  border: 1px solid #CDB7EB !important;
+  font-family: 'Onest', system-ui, sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  line-height: 18px !important;
+  white-space: nowrap !important;
+  cursor: pointer;
+}
+.knigi .service-nav__more:hover,
+.knigi .service-nav__more[aria-expanded="true"] {
+  background: #CDB7EB !important;
+  color: #211934 !important;
+}
+.knigi .service-nav.has-overflow .service-nav__more,
+.knigi .service-nav.is-open .service-nav__more {
+  display: inline-flex !important;
+}
+.knigi .service-nav.has-overflow:not(.is-open) .service-nav__links {
+  padding-right: 22px !important;
+  -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 22px), transparent 100%);
+  mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 22px), transparent 100%);
+}
+.knigi .service-nav.is-open .service-nav__more {
+  order: 2;
+  margin-left: auto !important;
+}
+.knigi .service-nav.is-open .service-nav__links {
+  order: 3;
+  flex: 1 0 100% !important;
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 6px !important;
+  padding: 10px 0 4px !important;
+  margin-top: 2px;
+  border-top: 1px solid #E2D4F0;
+  overflow: visible !important;
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+.knigi .service-nav.is-open .service-nav__links a {
+  justify-content: flex-start !important;
+  white-space: normal !important;
+  line-height: 1.25 !important;
+  background: #FFFFFF !important;
+  border: 1px solid #CDB7EB !important;
+  padding: 8px 10px !important;
+  min-height: 40px !important;
+}
+.knigi .service-nav.is-open .service-nav__links a.active,
+.knigi .service-nav.is-open .service-nav__links a[aria-current="page"] {
+  background: #6A70D7 !important;
+  border-color: #6A70D7 !important;
+  color: #FFFFFF !important;
 }
 @media (max-width: 767px) {
-  .knigi .service-nav__inner { padding: 6px var(--side, 20px) 8px !important; }
-  .knigi .service-nav__links::before { font-size: 13px; padding: 6px 10px; min-height: 40px; margin-right: 4px; }
+  .knigi .service-nav__inner { padding: 6px var(--side, 20px) 8px !important; gap: 6px 8px !important; }
+  .knigi .service-nav__brand { font-size: 13px !important; padding: 6px 10px !important; min-height: 40px !important; }
   .knigi .service-nav__links a { font-size: 13px !important; padding: 6px 10px !important; min-height: 40px !important; }
+  .knigi .service-nav__more { font-size: 12.5px !important; padding: 6px 10px !important; min-height: 40px !important; }
 }
 
 /* Кнопки, шторка фильтров, поиск, карточки и типографика */

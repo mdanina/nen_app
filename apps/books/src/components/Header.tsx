@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ROUTES } from "../app/routes";
 import { AppLink } from "./Link";
 
@@ -49,14 +49,56 @@ function useHiddenAtPageBottom() {
 
 export function Header({ navigate, favoriteCount, route }: { navigate: (path: string) => void; favoriteCount: number; route: string }) {
   const hiddenAtBottom = useHiddenAtPageBottom();
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [hasOverflow, setHasOverflow] = useState(false);
+  const navRef = useRef<HTMLElement | null>(null);
+  const linksRef = useRef<HTMLDivElement | null>(null);
   const isActive = (target: string) => route === target
     || route.startsWith(`${target}/`)
     || (target === ROUTES.catalog && route.startsWith(`${ROUTES.book}/`));
 
+  useEffect(() => {
+    setMenuOpen(false);
+  }, [route]);
+
+  useEffect(() => {
+    const check = () => {
+      const el = linksRef.current;
+      if (!el || menuOpen) return;
+      setHasOverflow(el.scrollWidth > el.clientWidth + 6);
+    };
+    check();
+    window.addEventListener("resize", check, { passive: true });
+    return () => window.removeEventListener("resize", check);
+  }, [menuOpen, favoriteCount]);
+
+  useEffect(() => {
+    if (!menuOpen) return;
+    const onDocClick = (e: MouseEvent) => {
+      if (navRef.current && !navRef.current.contains(e.target as Node)) setMenuOpen(false);
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setMenuOpen(false);
+    };
+    document.addEventListener("click", onDocClick);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("click", onDocClick);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [menuOpen]);
+
   return <>
-    <nav className="service-nav" aria-label="Разделы сервиса «Что почитать с детьми»">
+    <nav
+      ref={navRef}
+      className={`service-nav${hasOverflow ? " has-overflow" : ""}${menuOpen ? " is-open" : ""}`}
+      aria-label="Разделы сервиса «Что почитать с детьми»"
+    >
       <div className="service-nav__inner">
-        <div className="service-nav__links">
+        <AppLink href={ROUTES.home} navigate={navigate} className="service-nav__brand">
+          Книги
+        </AppLink>
+        <div ref={linksRef} id="knigi-service-links" className="service-nav__links">
           {LINKS.map(([target, label]) => (
             <AppLink key={target} href={target} navigate={navigate} className={isActive(target) ? "active" : ""}>
               {label}
@@ -64,6 +106,15 @@ export function Header({ navigate, favoriteCount, route }: { navigate: (path: st
             </AppLink>
           ))}
         </div>
+        <button
+          type="button"
+          className="service-nav__more"
+          aria-expanded={menuOpen}
+          aria-controls="knigi-service-links"
+          onClick={() => setMenuOpen(o => !o)}
+        >
+          Все ({LINKS.length}) <span aria-hidden="true">{menuOpen ? "▴" : "▾"}</span>
+        </button>
       </div>
     </nav>
     <nav className={`service-tabbar${hiddenAtBottom ? " is-hidden" : ""}`} aria-label="Разделы сервиса">
