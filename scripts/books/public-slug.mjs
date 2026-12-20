@@ -9,10 +9,11 @@ const RUSSIAN_LATIN = {
   щ: "sch", ъ: "", ы: "y", ь: "", э: "e", ю: "yu", я: "ya",
 };
 
-// Маршруты приложения: книга с таким слагом перекрыла бы страницу раздела.
+// Маршруты приложения и SEO-хабов: книга с таким слагом перекрыла бы страницу раздела.
 export const RESERVED_SLUGS = new Set([
   "katalog", "kniga", "knigi", "podborki", "podbor", "izbrannoe",
-  "index", "sitemap", "robots", "assets", "brand", "data", "404",
+  "vozrast", "zhanr", "tema", "avtor", "seriya", "karta", "stranica",
+  "index", "sitemap", "robots", "assets", "brand", "data", "covers", "404",
 ]);
 
 const MAX_LENGTH = 72;
@@ -45,14 +46,30 @@ export function buildPublicSlug(book) {
   return base || trim(slugify(book.author)) || String(book.id);
 }
 
-// Детерминированное разрешение совпадений: сначала фамилия автора, затем номер.
-// Порядок обхода задан идентификатором, поэтому пересборка каталога даёт тот же результат.
-export function assignPublicSlugs(books) {
+/**
+ * Детерминированное назначение публичных слагов.
+ * Если передана карта preferredSlugs (id -> уже проиндексированный чистый слаг),
+ * книга с чистым старым слагом, совпадающим с её новым base-слагом, закрепляет его
+ * за собой первой — это не даёт очищенным дублям/префиксам сдвинуть старые URL.
+ */
+export function assignPublicSlugs(books, preferredSlugs = new Map()) {
   const ordered = [...books].sort((left, right) => String(left.id).localeCompare(String(right.id)));
   const taken = new Set(RESERVED_SLUGS);
   const assigned = new Map();
 
+  // Первый проход: сохраняем существующие чистые слаги без сдвигов.
   for (const book of ordered) {
+    const base = buildPublicSlug(book);
+    const prev = preferredSlugs.get(book.id);
+    if (prev && prev === base && !taken.has(prev)) {
+      taken.add(prev);
+      assigned.set(book.id, prev);
+    }
+  }
+
+  // Второй проход: назначаем слаги остальным книгам (очищенным и коллизиям).
+  for (const book of ordered) {
+    if (assigned.has(book.id)) continue;
     const base = buildPublicSlug(book);
     let slug = base;
     if (taken.has(slug)) {

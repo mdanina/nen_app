@@ -6,6 +6,13 @@ import { fixGeneratedAuthorCases } from "./books/russian-morphology.mjs";
 import { buildBookRecommendation, formatAgeRange, isGeneratedRecommendation } from "./books/book-recommendation.mjs";
 import { assignPublicSlugs } from "./books/public-slug.mjs";
 import { normalizeTypography } from "./books/typography.mjs";
+import {
+  cleanBookTitleAndSeries,
+  deduplicateWorks,
+  isThinBook,
+  normalizeAuthorName,
+} from "./books/catalog-hygiene.mjs";
+import { writeSeoHubsAndPages } from "./books/build-seo-hubs.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const legacyPath = resolve(root, "data/source/catalog-full.json");
@@ -26,6 +33,8 @@ const targetPath = resolve(root, "data/generated/books.json");
 const fictionExcludedReportPath = resolve(root, "data/reports/fiction-catalog-excluded.json");
 const fictionAmbiguousReportPath = resolve(root, "data/reports/ambiguous-review.json");
 const slugRenameReportPath = resolve(root, "data/reports/public-slug-rename.json");
+const workDedupReportPath = resolve(root, "data/reports/work-deduplication.json");
+const legacyBookSlugsPath = resolve(root, "data/source/legacy-book-slugs.json");
 // Статика приложения: Vite копирует public/ в dist как есть.
 const runtimeCatalogDir = resolve(root, "apps/books/public/data");
 const coverCacheManifestPath = resolve(root, "data/generated/cover-cache.json");
@@ -643,10 +652,14 @@ function fictionOnlyGenres(book) {
   return reviewedFictionGenreOverrides.get(book.id) ?? [];
 }
 
-const keptBooks = candidateBooks
+const keptBooksRaw = candidateBooks
   .filter((book) => isNenCollectionBook(book) || classifyCatalogBook(book).decision === "keep")
   .map((book) => {
-    const cleanAuthor = normalizeAuthor(book.author);
+    const cleanAuthor = normalizeAuthorName(normalizeAuthor(book.author));
+    const { title: cleanedTitle, seriesName: cleanedSeries } = cleanBookTitleAndSeries({
+      ...book,
+      title: normalizeTypography(book.title),
+    });
     const { ageMin, ageMax } = sanitizeAgeRange(book);
     const { pages, lengthCategory: cleanLengthCategory, lengthLabel: cleanLengthLabel } = sanitizePagesAndLength(book, ageMax);
     const cleanShort = sanitizeDescription(fixGeneratedAuthorCases(book.shortDescription, cleanAuthor), book);
@@ -656,12 +669,13 @@ const keptBooks = candidateBooks
       book,
       cleanGenres,
       ageMax,
-      `${book.title || ""} ${cleanShort || ""}`,
+      `${cleanedTitle || ""} ${cleanShort || ""}`,
     );
     const normalized = {
       ...book,
       author: cleanAuthor,
-      title: normalizeTypography(book.title),
+      title: cleanedTitle,
+      seriesName: cleanedSeries,
       ageMin,
       ageMax,
       ageLabel: formatAgeRange(ageMin, ageMax),
@@ -669,7 +683,7 @@ const keptBooks = candidateBooks
       lengthCategory: cleanLengthCategory,
       lengthLabel: cleanLengthLabel,
       genres: cleanGenres,
-      themes: enrichedThemes({ ...book, ageMin, ageMax, shortDescription: cleanShort, fullDescription: cleanFull }),
+      themes: enrichedThemes({ ...book, title: cleanedTitle, ageMin, ageMax, shortDescription: cleanShort, fullDescription: cleanFull }),
       moods: cleanMoods,
       suitableForBedtime: cleanBedtime,
       featured: FEATURED_BOOK_IDS.has(book.id) ? true : (book.featured || undefined),
@@ -679,7 +693,7 @@ const keptBooks = candidateBooks
     };
     return {
       ...normalized,
-      whyRecommended: buildBookRecommendation(normalized, { force: true }),
+      whyRecommended: buildBookRecommendation(normalized, { force: false }),
     };
   });
 
@@ -693,23 +707,72 @@ async function readJsonOrEmpty(path) {
   }
 }
 
-const publicSlugs = assignPublicSlugs(keptBooks);
+const collectionsMetaEarly = await readCollectionsMeta();
+const collectionBookIds = new Set(collectionsMetaEarly.flatMap((c) => c.bookIds));
+const coverCache = await readJsonOrEmpty(coverCacheManifestPath);
+const legacySlugsObj = await readJsonOrEmpty(legacyBookSlugsPath);
+const legacySlugsById = new Map(Object.entries(legacySlugsObj));
+
+// Схлопываем дубли изданий одного произведения до назначения публичных слагов.
+const {
+  books: keptBooks,
+  collapsedMap,
+  report: dedupReport,
+} = deduplicateWorks(keptBooksRaw, {
+  featuredIds: FEATURED_BOOK_IDS,
+  collectionBookIds,
+  coverCache,
+});
+
+// Перепривязываем similarBookIds, если ссылка указывала на схлопнутый дубль.
+const keptIdSet = new Set(keptBooks.map((b) => b.id));
+for (const book of keptBooks) {
+  if (Array.isArray(book.similarBookIds) && book.similarBookIds.length) {
+    book.similarBookIds = compact(
+      book.similarBookIds
+        .map((id) => collapsedMap.get(id) ?? id)
+        .filter((id) => id !== book.id && keptIdSet.has(id)),
+    );
+  }
+}
+
+const publicSlugs = assignPublicSlugs(keptBooks, legacySlugsById);
 const renamedSlugs = keptBooks
   .filter((book) => publicSlugs.get(book.id) !== book.slug)
   .map((book) => ({ id: book.id, title: book.title, from: book.slug, to: publicSlugs.get(book.id) }));
 
 // Обложки, уже скачанные в кеш (scripts/books/cache-covers.mjs), отдаются с домена НЭН.
 // Чего в кеше нет — остаётся ссылкой на сайт издательства, каталог не ломается.
-const coverCache = await readJsonOrEmpty(coverCacheManifestPath);
 const books = keptBooks.map((book) => {
   const cached = book.cover?.url ? coverCache[book.cover.url] : undefined;
-  return {
+  const thin = isThinBook(book, collectionBookIds);
+  const enriched = {
     ...book,
     slug: publicSlugs.get(book.id),
     cover: book.cover && cached ? { ...book.cover, cachedPath: `/covers/${cached.file}` } : book.cover,
   };
+  if (thin) enriched.noIndex = true;
+  else delete enriched.noIndex;
+  return enriched;
 });
 const cachedCovers = books.filter((book) => book.cover?.cachedPath).length;
+const thinNoIndexCount = books.filter((book) => book.noIndex).length;
+
+// Собираем 301-редиректы: старые слаги переименованных книг + слаги схлопнутых дублей.
+const activeSlugSet = new Set(books.map((b) => b.slug));
+const canonicalSlugById = new Map(books.map((b) => [b.id, b.slug]));
+const redirectsMap = {};
+for (const [legacyId, oldSlug] of legacySlugsById.entries()) {
+  if (!oldSlug || activeSlugSet.has(oldSlug)) continue;
+  const targetId = collapsedMap.get(legacyId) ?? legacyId;
+  const targetSlug = canonicalSlugById.get(targetId);
+  if (targetSlug && targetSlug !== oldSlug) {
+    redirectsMap[oldSlug] = targetSlug;
+  }
+}
+const sortedRedirects = Object.fromEntries(
+  Object.entries(redirectsMap).sort(([a], [b]) => a.localeCompare(b)),
+);
 
 const refreshedRecommendations = books.filter((book) => {
   const original = candidateBooks.find((candidate) => candidate.id === book.id)?.whyRecommended ?? "";
@@ -819,27 +882,41 @@ async function writeRuntimeCatalog(catalog) {
   const index = catalog.map(indexRecord);
   const indexById = new Map(index.map((rec) => [rec.id, rec]));
   await writeFile(resolve(runtimeCatalogDir, "catalog-index.json"), JSON.stringify(index), "utf8");
+  await writeFile(resolve(runtimeCatalogDir, "redirects.json"), `${JSON.stringify(sortedRedirects, null, 2)}\n`, "utf8");
 
-  // Карточка каждой книги (~4–5 КБ) включает 4 предрасчитанные похожие книги,
-  // поэтому страница /knigi/kniga/<slug>/ не скачивает 4 МБ catalog-index.json.
+  const collectionsMeta = collectionsMetaEarly.map((col) => ({
+    ...col,
+    bookIds: compact(col.bookIds.map((id) => collapsedMap.get(id) ?? id)),
+  }));
+
+  // SEO-хабы, пагинация каталога и алфавитная карта (/knigi/karta/).
+  const { hubsIndex, resolveBookEnrichment } = await writeSeoHubsAndPages({
+    catalog,
+    runtimeCatalogDir,
+    collectionsMeta,
+    indexById,
+  });
+
+  // Карточка каждой книги (~5–7 КБ) включает похожие книги, ссылки на SEO-хабы,
+  // подборки и мини-FAQ, чтобы PHP SSR и React рендерили богатую карточку без XHR.
   await Promise.all(catalog.map((book) => {
     const similarBooks = computeSimilarEntries(book, catalog, indexById, 4);
+    const { hubLinks, collections: bookCollections, faq } = resolveBookEnrichment(book);
     return writeFile(
       resolve(runtimeCatalogDir, "books", `${book.slug}.json`),
-      JSON.stringify({ ...book, similarBooks }),
-      "utf8"
+      JSON.stringify({ ...book, similarBooks, hubLinks, collections: bookCollections, faq }),
+      "utf8",
     );
   }));
 
-  // Отдельный лёгкий файл на каждую подборку (~10–15 КБ) и главную (~15 КБ) —
+  // Отдельный лёгкий файл на каждую подборку (~10–15 КБ) и главную (~20 КБ) —
   // их используют и React без скачивания всего каталога, и PHP для метатегов/SSR.
-  const collectionsMeta = await readCollectionsMeta();
   await Promise.all(collectionsMeta.map((col) => {
     const items = col.bookIds.map((id) => indexById.get(id)).filter(Boolean);
     return writeFile(
       resolve(runtimeCatalogDir, "collections", `${col.slug}.json`),
       JSON.stringify({ ...col, items }),
-      "utf8"
+      "utf8",
     );
   }));
 
@@ -847,12 +924,25 @@ async function writeRuntimeCatalog(catalog) {
   const homeBooks = (featured.length ? featured : catalog.slice(0, 4)).map((b) => indexById.get(b.id)).filter(Boolean);
   await writeFile(
     resolve(runtimeCatalogDir, "home.json"),
-    JSON.stringify({ totalBooks: catalog.length, featuredBooks: homeBooks, collections: collectionsMeta }),
-    "utf8"
+    JSON.stringify({
+      totalBooks: catalog.length,
+      featuredBooks: homeBooks,
+      collections: collectionsMeta,
+      hubs: {
+        ages: hubsIndex.ages,
+        genres: hubsIndex.genres,
+        themes: hubsIndex.themes.slice(0, 18),
+        authors: hubsIndex.authors.slice(0, 12),
+        series: hubsIndex.series.slice(0, 10),
+        catalog: hubsIndex.catalog,
+        karta: hubsIndex.karta,
+      },
+    }),
+    "utf8",
   );
 
   const indexBytes = Buffer.byteLength(JSON.stringify(index));
-  console.log(`Каталог для загрузки в браузере: индекс ${(indexBytes / 1048576).toFixed(2)} МБ, карточек ${catalog.length}, подборок ${collectionsMeta.length}`);
+  console.log(`Каталог для загрузки в браузере: индекс ${(indexBytes / 1048576).toFixed(2)} МБ, карточек ${catalog.length}, подборок ${collectionsMeta.length}, 301-редиректов ${Object.keys(sortedRedirects).length}`);
 }
 
 for (const [label, key] of [["id", (book) => book.id], ["slug", (book) => book.slug], ["ISBN", (book) => book.isbn13], ["название и автор", (book) => `${normalized(book.title)}|${normalized(book.author)}`]]) {
@@ -870,10 +960,11 @@ await mkdir(dirname(fictionExcludedReportPath), { recursive: true });
 await Promise.all([
   writeFile(targetPath, `${JSON.stringify(books, null, 2)}\n`, "utf8"),
   writeFile(slugRenameReportPath, `${JSON.stringify(renamedSlugs, null, 2)}\n`, "utf8"),
+  writeFile(workDedupReportPath, `${JSON.stringify({ collapsedCount: collapsedMap.size, groups: dedupReport }, null, 2)}\n`, "utf8"),
   writeFile(fictionExcludedReportPath, `${JSON.stringify(fictionExcluded.map(classificationReportRecord), null, 2)}\n`, "utf8"),
   writeFile(fictionAmbiguousReportPath, `${JSON.stringify(fictionAmbiguous.map(classificationReportRecord), null, 2)}\n`, "utf8"),
 ]);
-console.log(`Сформировано книг: ${books.length} (кандидатов ${candidateBooks.length}; исключено ранее ${excludedImportedIds.size}, по типу издания ${fictionExcluded.length}, на ручной проверке ${fictionAmbiguous.length})`);
+console.log(`Сформировано книг: ${books.length} (кандидатов ${candidateBooks.length}; исключено ранее ${excludedImportedIds.size}, по типу издания ${fictionExcluded.length}, на ручной проверке ${fictionAmbiguous.length}, схлопнуто дублей изданий ${collapsedMap.size}, noIndex-заглушек ${thinNoIndexCount})`);
 console.log(`Обновлено автоматически сформированных рекомендаций: ${refreshedRecommendations.length}`);
 console.log(`Публичных слагов пересобрано: ${renamedSlugs.length}`);
 console.log(`Обложек из кеша НЭН: ${cachedCovers} из ${books.length}`);

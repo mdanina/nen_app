@@ -1,7 +1,8 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { BookCard } from "../components/BookCard";
 import type { Book, BookFilters, ReadingMode } from "../domain/books/types";
 import { emptyFilters, searchBooks } from "../domain/books/filters";
+import { reachKnigiGoal } from "../domain/books/metrika";
 import { useSeo } from "../hooks/useSeo";
 import { ROUTES } from "../app/routes";
 import { plural, pluralForm, RECOMMENDATIONS } from "../domain/books/plural";
@@ -29,6 +30,20 @@ export function RecommendPage({ books, favorites, toggleFavorite, navigate }: { 
   const [situation, setSituation] = useState("");
   const [theme, setTheme] = useState("");
   const [step, setStep] = useState(1);
+  const startedRef = useRef(false);
+
+  useEffect(() => {
+    if (!startedRef.current) {
+      startedRef.current = true;
+      reachKnigiGoal("knigi_podbor_start");
+    }
+  }, []);
+
+  useEffect(() => {
+    if (step === 4) {
+      reachKnigiGoal("knigi_podbor_result", { age, reading, theme: theme || undefined, situation: situation || undefined });
+    }
+  }, [step, age, reading, theme, situation]);
 
   const themes = useMemo(() => {
     const counts = new Map<string, number>();

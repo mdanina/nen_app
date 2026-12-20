@@ -1,4 +1,5 @@
 import { useEffect, useId, useRef, useState } from "react";
+import { reachKnigiGoal } from "../domain/books/metrika";
 import {
   canUseNativeShare,
   copyTextWithFallback,
@@ -67,6 +68,7 @@ export function BookShareButton({ slug, title }: { slug: string; title: string }
       clipboardWrite: navigator.clipboard?.writeText ? (text) => navigator.clipboard.writeText(text) : undefined,
       legacyCopy,
     });
+    if (copied) reachKnigiGoal("knigi_share", { slug, method: "copy" });
     showToast(copied ? "Ссылка скопирована" : "Не удалось скопировать ссылку");
   };
 
@@ -74,6 +76,7 @@ export function BookShareButton({ slug, title }: { slug: string; title: string }
     if (!canShare || !capabilities.share) return;
     try {
       await capabilities.share(shareData);
+      reachKnigiGoal("knigi_share", { slug, method: "native" });
       setOpen(false);
     } catch (error) {
       if (error instanceof DOMException && error.name === "AbortError") return;

@@ -1,17 +1,5 @@
 [
   {
-    "id": "nen-001",
-    "title": "Колобок",
-    "from": "kolobok",
-    "to": "kolobok-skazka"
-  },
-  {
-    "id": "nen-017",
-    "title": "Джейн, лиса и я",
-    "from": "dzheyn-lisa-i-ya",
-    "to": "dzheyn-lisa-i-ya-britt"
-  },
-  {
     "id": "nen-bv2-012",
     "title": "Голос",
     "from": "golos",
@@ -22,12 +10,6 @@
     "title": "Дающий",
     "from": "dayushchiy",
     "to": "dayuschiy"
-  },
-  {
-    "id": "nen-bv2-097",
-    "title": "Маленький принц",
-    "from": "malenkiy-prints",
-    "to": "malenkiy-prints-sent-ekzyuperi"
   },
   {
     "id": "ol-ol13727592w",
@@ -246,12 +228,6 @@
     "to": "drug-detstva"
   },
   {
-    "id": "ol-ol13727593w",
-    "title": "Ёжик в тумане",
-    "from": "ezhik-v-tumane-ol13727593w",
-    "to": "ezhik-v-tumane"
-  },
-  {
     "id": "ol-ol29238560w",
     "title": "Про козленка, который умел считать до 10",
     "from": "pro-kozlenka-kotoryi-umel-schitat-do-10-ol29238560w",
@@ -402,12 +378,6 @@
     "to": "a-ty-postaraysya"
   },
   {
-    "id": "ol-ol20004004w",
-    "title": "Сказки",
-    "from": "skazki-ol20004004w",
-    "to": "skazki-ushinskiy"
-  },
-  {
     "id": "ol-ol19952225w",
     "title": "Сказки про малышей",
     "from": "skazki-pro-malyshei-ol19952225w",
@@ -549,19 +519,13 @@
     "id": "ol-ol42201958w",
     "title": "Ёжик в тумане",
     "from": "ezhik-v-tumane-ol42201958w",
-    "to": "ezhik-v-tumane-norshteyn"
+    "to": "ezhik-v-tumane"
   },
   {
     "id": "ol-ol19978370w",
     "title": "Все сказочные истории в одной книге",
     "from": "vse-skazochnye-istorii-v-odnoi-knige-ol19978370w",
     "to": "vse-skazochnye-istorii-v-odnoy-knige"
-  },
-  {
-    "id": "ol-ol19734610w",
-    "title": "Заюшкина избушка",
-    "from": "zaiushkina-izbushka-ol19734610w",
-    "to": "zayushkina-izbushka-kotyatova"
   },
   {
     "id": "ol-ol1306140w",
@@ -580,12 +544,6 @@
     "title": "Прогулки по детскому Петербургу",
     "from": "progulki-po-detskomu-peterburgu-ol19978791w",
     "to": "progulki-po-detskomu-peterburgu"
-  },
-  {
-    "id": "ol-ol62648w",
-    "title": "Белеет парус одинокий",
-    "from": "beleet-parus-odinokii-ol62648w",
-    "to": "beleet-parus-odinokiy-kataev"
   },
   {
     "id": "ol-ol19978384w",
@@ -652,12 +610,6 @@
     "title": "Стихи и сказки",
     "from": "stikhi-i-skazki-ol27956799w",
     "to": "stihi-i-skazki-marshak"
-  },
-  {
-    "id": "ol-ol19734609w",
-    "title": "Волк и козлята",
-    "from": "volk-i-kozliata-ol19734609w",
-    "to": "volk-i-kozlyata"
   },
   {
     "id": "ol-ol11483415w",
@@ -867,7 +819,7 @@
     "id": "ol-ol20030854w",
     "title": "Волк и козлята",
     "from": "volk-i-kozliata-ol20030854w",
-    "to": "volk-i-kozlyata-afanasev"
+    "to": "volk-i-kozlyata"
   },
   {
     "id": "ol-ol2577056w",
@@ -952,12 +904,6 @@
     "title": "Сказки о Ёжике и Медвежонке",
     "from": "skazki-o-ezhike-i-medvezhonke-ol19931589w",
     "to": "skazki-o-ezhike-i-medvezhonke"
-  },
-  {
-    "id": "ol-ol19734608w",
-    "title": "Три медведя",
-    "from": "tri-medvedia-ol19734608w",
-    "to": "tri-medvedya-kotyatova"
   },
   {
     "id": "ol-ol10339221w",
@@ -1164,12 +1110,6 @@
     "to": "vezhlivye-slova"
   },
   {
-    "id": "ol-ol10339227w",
-    "title": "Три поросёнка",
-    "from": "tri-porosenka-ol10339227w",
-    "to": "tri-porosenka-mihalkov"
-  },
-  {
     "id": "ol-ol39493108w",
     "title": "История про Мишу, Даню и бумажного змея",
     "from": "istoriia-pro-mishu-daniu-i-bumazhnogo-zmeia-ol39493108w",
@@ -1188,22 +1128,10 @@
     "to": "martin-ne-plachet"
   },
   {
-    "id": "ol-ol20015192w",
-    "title": "Три поросенка",
-    "from": "tri-porosenka-ol20015192w",
-    "to": "tri-porosenka-smirnova"
-  },
-  {
     "id": "ol-ol27683207w",
     "title": "Моя улица",
     "from": "moia-ulitsa-ol27683207w",
     "to": "moya-ulitsa"
-  },
-  {
-    "id": "ol-ol13714296w",
-    "title": "Петя и Потап",
-    "from": "petia-i-potap-ol13714296w",
-    "to": "petya-i-potap-chizhikov"
   },
   {
     "id": "ol-ol11225343w",
@@ -1276,12 +1204,6 @@
     "title": "Не буду просить прощения",
     "from": "ne-budu-prosit-proshcheniia-ol21270454w",
     "to": "ne-budu-prosit-proscheniya"
-  },
-  {
-    "id": "ol-ol28758462w",
-    "title": "Три поросёнка",
-    "from": "tri-porosenka-ol28758462w",
-    "to": "tri-porosenka-bulatov"
   },
   {
     "id": "ol-ol13713537w",
@@ -3330,12 +3252,6 @@
     "to": "belyy-aist-poslanets-neba-chernyy-aist-lesnoy-otshelnik"
   },
   {
-    "id": "curated-whitecrow-dzheyn-lisa-i-ya-jane-lisa-i-ya",
-    "title": "Джейн, лиса и я",
-    "from": "whitecrow-dzheyn-lisa-i-ya-jane-lisa-i-ya",
-    "to": "dzheyn-lisa-i-ya"
-  },
-  {
     "id": "curated-whitecrow-schastlivyy-neudachnik-schastlivyj-neudachnik",
     "title": "Счастливый неудачник",
     "from": "whitecrow-schastlivyy-neudachnik-schastlivyj-neudachnik",
@@ -3397,9 +3313,9 @@
   },
   {
     "id": "curated-whitecrow-kak-gitler-ukral-rozovogo-krolika-2-e-izdanie-pink-rabbit",
-    "title": "Как Гитлер украл розового кролика, 2-е издание",
+    "title": "Как Гитлер украл розового кролика,",
     "from": "whitecrow-kak-gitler-ukral-rozovogo-krolika-2-e-izdanie-pink-rabbit",
-    "to": "kak-gitler-ukral-rozovogo-krolika-2-e-izdanie"
+    "to": "kak-gitler-ukral-rozovogo-krolika"
   },
   {
     "id": "curated-whitecrow-chto-my-prazdnuem-8-marta-8marta",
@@ -3655,15 +3571,15 @@
   },
   {
     "id": "curated-kompasgid-bolshaya-malenkaya-devochka-kniga-2-istorii-7-12-2-e-izd-bolshaya-malenkaya-devochka-kniga-2-istorii-7-12-avt",
-    "title": "Большая маленькая девочка. Книга 2 (истории 7-12) (2-е изд.)",
+    "title": "Большая маленькая девочка. Книга 2 (истории 7-12)",
     "from": "kompasgid-bolshaya-malenkaya-devochka-kniga-2-istorii-7-12-2-e-izd-bolshaya-malenkaya-devochka-kniga-2-istorii-7-12-avt",
-    "to": "bolshaya-malenkaya-devochka-kniga-2-istorii-7-12-2-e-izd"
+    "to": "bolshaya-malenkaya-devochka-kniga-2-istorii-7-12"
   },
   {
     "id": "curated-kompasgid-kak-poymat-tishinu-i-drugie-istorii-pro-ulku-2-e-izd-kak-pojmat-tishinu-i-drugie-istorii-pro-ulku-avt-evgeniya",
-    "title": "Как поймать тишину и другие истории про Ульку (2-е изд.)",
+    "title": "Как поймать тишину и другие истории про Ульку",
     "from": "kompasgid-kak-poymat-tishinu-i-drugie-istorii-pro-ulku-2-e-izd-kak-pojmat-tishinu-i-drugie-istorii-pro-ulku-avt-evgeniya",
-    "to": "kak-poymat-tishinu-i-drugie-istorii-pro-ulku-2-e-izd"
+    "to": "kak-poymat-tishinu-i-drugie-istorii-pro-ulku"
   },
   {
     "id": "curated-kompasgid-lichnoe-delo-saveliya-puzikova-lichnoe-delo-saveliya-puzikova-avt-anna-zenkova-id-kompasgid-2022",
@@ -3673,9 +3589,9 @@
   },
   {
     "id": "curated-kompasgid-bolshaya-malenkaya-devochka-kniga-1-istorii-1-6-2-e-izd-bolshaya-malenkaya-devochka-kniga-1-istorii-1-6",
-    "title": "Большая маленькая девочка. Книга 1 (истории 1-6) (2-е изд.)",
+    "title": "Большая маленькая девочка. Книга 1 (истории 1-6)",
     "from": "kompasgid-bolshaya-malenkaya-devochka-kniga-1-istorii-1-6-2-e-izd-bolshaya-malenkaya-devochka-kniga-1-istorii-1-6",
-    "to": "bolshaya-malenkaya-devochka-kniga-1-istorii-1-6-2-e-izd"
+    "to": "bolshaya-malenkaya-devochka-kniga-1-istorii-1-6"
   },
   {
     "id": "curated-kompasgid-malchik-i-devochka-iz-spichechnoy-korobki-malchik-i-devochka-iz-spichechnoj-korobki-avt-erih-kestner-id-kompas",
@@ -3703,9 +3619,9 @@
   },
   {
     "id": "curated-kompasgid-okolo-muzyki-i-drugie-rasskazy-2-e-izd-okolo-muzyki-i-drugie-rasskazy",
-    "title": "Около музыки и другие рассказы (2-е изд.)",
+    "title": "Около музыки и другие рассказы",
     "from": "kompasgid-okolo-muzyki-i-drugie-rasskazy-2-e-izd-okolo-muzyki-i-drugie-rasskazy",
-    "to": "okolo-muzyki-i-drugie-rasskazy-2-e-izd"
+    "to": "okolo-muzyki-i-drugie-rasskazy"
   },
   {
     "id": "curated-kompasgid-udar-skorpiona-udar-skorpiona-zenkova-anna-id-kompasgid-2021-g-392-str-isbn-978-5-00083-743-6",
@@ -3775,9 +3691,9 @@
   },
   {
     "id": "curated-kompasgid-norman-2-e-izd-norman-2-e-izd-avt-kamel-benauda-id-tinbuk-2021-g-320-s-norman-avt-kamel-benauda-id-tinbuk-2021",
-    "title": "Норман (2-е изд.)",
+    "title": "Норман",
     "from": "kompasgid-norman-2-e-izd-norman-2-e-izd-avt-kamel-benauda-id-tinbuk-2021-g-320-s-norman-avt-kamel-benauda-id-tinbuk-2021",
-    "to": "norman-2-e-izd"
+    "to": "norman"
   },
   {
     "id": "curated-kompasgid-oduvanchiki-dlya-mamy-rasskazy-pro-liku-i-mityu-oduvanchiki-dlya-mamy-rasskazy-pro-liku-i-mityu-avt-natalya-ev",
@@ -3961,15 +3877,15 @@
   },
   {
     "id": "curated-kompasgid-gorod-solntsa-v-2-tomah-tom-2-myagkaya-oblozhka-gorod-solntsa-v-2-tomah-tom-2-978-5-00083-874-7-avt-rudashevsk",
-    "title": "Город Солнца в 2 томах. Том 2 (мягкая обложка)",
+    "title": "Город Солнца в 2 томах. Том 2",
     "from": "kompasgid-gorod-solntsa-v-2-tomah-tom-2-myagkaya-oblozhka-gorod-solntsa-v-2-tomah-tom-2-978-5-00083-874-7-avt-rudashevsk",
-    "to": "gorod-solntsa-v-2-tomah-tom-2-myagkaya-oblozhka"
+    "to": "gorod-solntsa-v-2-tomah-tom-2"
   },
   {
     "id": "curated-kompasgid-gorod-solntsa-v-2-tomah-tom-1-myagkaya-oblozhka-gorod-solntsa-v-2-tomah-tom-1-978-5-00083-873-0-avt-rudashevsk",
-    "title": "Город Солнца в 2 томах. Том 1 (мягкая обложка)",
+    "title": "Город Солнца в 2 томах. Том 1",
     "from": "kompasgid-gorod-solntsa-v-2-tomah-tom-1-myagkaya-oblozhka-gorod-solntsa-v-2-tomah-tom-1-978-5-00083-873-0-avt-rudashevsk",
-    "to": "gorod-solntsa-v-2-tomah-tom-1-myagkaya-oblozhka"
+    "to": "gorod-solntsa-v-2-tomah-tom-1"
   },
   {
     "id": "curated-kompasgid-inktober-mesyats-peremen-inktober-mesyats-peremen-avt-elena-boroda-978-5-00083-872-3-160-s-id-kompasgid",
@@ -3979,9 +3895,9 @@
   },
   {
     "id": "curated-kompasgid-moi-druzya-prizraki-2-e-izd-moi-druzya-prizraki-avt-anna-manso-978-5-907514-72-0-104-s-id-tinbuk",
-    "title": "Мои друзья — призраки 2-е изд.",
+    "title": "Мои друзья — призраки",
     "from": "kompasgid-moi-druzya-prizraki-2-e-izd-moi-druzya-prizraki-avt-anna-manso-978-5-907514-72-0-104-s-id-tinbuk",
-    "to": "moi-druzya-prizraki-2-e-izd"
+    "to": "moi-druzya-prizraki"
   },
   {
     "id": "curated-kompasgid-ya-nikomu-ne-skazhu-ya-nikomu-ne-skazhu-avt-svetlana-ponomaryova-nina-kinyova-isbn-isbn-978-5-907514-57-7-168",
@@ -3991,9 +3907,9 @@
   },
   {
     "id": "curated-kompasgid-belyy-golub-chernyy-slon-2-e-izd-belyj-golub-chyornyj-slon-eva-nemesh-978-5-00083-860-0-id-kompasgid-2023",
-    "title": "Белый голубь, чёрный слон (2-е изд.)",
+    "title": "Белый голубь, чёрный слон",
     "from": "kompasgid-belyy-golub-chernyy-slon-2-e-izd-belyj-golub-chyornyj-slon-eva-nemesh-978-5-00083-860-0-id-kompasgid-2023",
-    "to": "belyy-golub-chernyy-slon-2-e-izd"
+    "to": "belyy-golub-chernyy-slon"
   },
   {
     "id": "curated-kompasgid-za-gorizontom-dve-povesti-za-gorizontom-dve-povesti-isbn-978-5-907514-56-0-id-tinbuk-2023",
@@ -4003,21 +3919,21 @@
   },
   {
     "id": "curated-kompasgid-verhom-na-kote-2-e-izd-verhom-na-kote-978-5-00083-851-8-hvorost-a-yu-id-kompasgid-2023",
-    "title": "Верхом на коте (2-е изд.)",
+    "title": "Верхом на коте",
     "from": "kompasgid-verhom-na-kote-2-e-izd-verhom-na-kote-978-5-00083-851-8-hvorost-a-yu-id-kompasgid-2023",
-    "to": "verhom-na-kote-2-e-izd"
+    "to": "verhom-na-kote"
   },
   {
     "id": "curated-kompasgid-gorod-solntsa-kniga-4-serdtse-mgly-2-e-izd-gorod-solntsa-kniga-4-serdtse-mgly-2-e-izd",
-    "title": "Город Солнца. Книга 4. Сердце мглы (2-е изд.)",
+    "title": "Город Солнца. Книга 4. Сердце мглы",
     "from": "kompasgid-gorod-solntsa-kniga-4-serdtse-mgly-2-e-izd-gorod-solntsa-kniga-4-serdtse-mgly-2-e-izd",
-    "to": "gorod-solntsa-kniga-4-serdtse-mgly-2-e-izd"
+    "to": "gorod-solntsa-kniga-4-serdtse-mgly"
   },
   {
     "id": "curated-kompasgid-gorod-solntsa-kniga-3-golos-krovi-2-e-izd-gorod-solntsa-kniga-3-golos-krovi-2-e-izd",
-    "title": "Город Солнца. Книга 3. Голос крови (2-е изд.)",
+    "title": "Город Солнца. Книга 3. Голос крови",
     "from": "kompasgid-gorod-solntsa-kniga-3-golos-krovi-2-e-izd-gorod-solntsa-kniga-3-golos-krovi-2-e-izd",
-    "to": "gorod-solntsa-kniga-3-golos-krovi-2-e-izd"
+    "to": "gorod-solntsa-kniga-3-golos-krovi"
   },
   {
     "id": "curated-kompasgid-omut-omut",
@@ -4063,33 +3979,33 @@
   },
   {
     "id": "curated-kompasgid-rassledovaniya-v-shkole-2-e-izd-rassledovaniya-v-shkole",
-    "title": "Расследования в школе (2-е изд)",
+    "title": "Расследования в школе",
     "from": "kompasgid-rassledovaniya-v-shkole-2-e-izd-rassledovaniya-v-shkole",
-    "to": "rassledovaniya-v-shkole-2-e-izd"
+    "to": "rassledovaniya-v-shkole"
   },
   {
     "id": "curated-kompasgid-svetlik-tuchkin-i-puzyr-zhelaniy-3-e-izd-svetlik-tuchkin-i-puzyr-zhelanij-2-e-izd",
-    "title": "Светлик Тучкин и Пузырь желаний (3-е изд.)",
+    "title": "Светлик Тучкин и Пузырь желаний",
     "from": "kompasgid-svetlik-tuchkin-i-puzyr-zhelaniy-3-e-izd-svetlik-tuchkin-i-puzyr-zhelanij-2-e-izd",
-    "to": "svetlik-tuchkin-i-puzyr-zhelaniy-3-e-izd"
+    "to": "svetlik-tuchkin-i-puzyr-zhelaniy"
   },
   {
     "id": "curated-kompasgid-svetlik-tuchkin-i-ukradennye-kanikuly-3-e-izd-svetlik-tuchkin-i-ukradennye-kanikuly-2-e-izd",
-    "title": "Светлик Тучкин и украденные каникулы (3-е изд.)",
+    "title": "Светлик Тучкин и украденные каникулы",
     "from": "kompasgid-svetlik-tuchkin-i-ukradennye-kanikuly-3-e-izd-svetlik-tuchkin-i-ukradennye-kanikuly-2-e-izd",
-    "to": "svetlik-tuchkin-i-ukradennye-kanikuly-3-e-izd"
+    "to": "svetlik-tuchkin-i-ukradennye-kanikuly"
   },
   {
     "id": "curated-kompasgid-zametki-goshi-kunitsyna-uchenika-4-a-klassa-2-e-izd-zametki-goshi-kunitsyna-uchenika-4-a-klassa-2-e-izd-avt-so",
-    "title": "Заметки Гоши Куницына, ученика 4 «А» класса (2-е изд.)",
+    "title": "Заметки Гоши Куницына, ученика 4 «А» класса",
     "from": "kompasgid-zametki-goshi-kunitsyna-uchenika-4-a-klassa-2-e-izd-zametki-goshi-kunitsyna-uchenika-4-a-klassa-2-e-izd-avt-so",
-    "to": "zametki-goshi-kunitsyna-uchenika-4-a-klassa-2-e-izd"
+    "to": "zametki-goshi-kunitsyna-uchenika-4-a-klassa"
   },
   {
     "id": "curated-kompasgid-raznotsvetnyy-sneg-3-e-izd-raznotsvetnyj-sneg-2-e-izd-avt-nataliya-volkova-160-s-id-kompasgid-2022-g-978-5-000",
-    "title": "Разноцветный снег (3-е изд.)",
+    "title": "Разноцветный снег",
     "from": "kompasgid-raznotsvetnyy-sneg-3-e-izd-raznotsvetnyj-sneg-2-e-izd-avt-nataliya-volkova-160-s-id-kompasgid-2022-g-978-5-000",
-    "to": "raznotsvetnyy-sneg-3-e-izd"
+    "to": "raznotsvetnyy-sneg"
   },
   {
     "id": "curated-kompasgid-ulichnye-lyudi-ulichnye-lyudi-avt-irina-kravtsova-albina-shajhutdinova-978-5-907514-06-5-104-s-tinbuk",
@@ -4123,15 +4039,15 @@
   },
   {
     "id": "curated-kompasgid-propavshaya-bukva-9-e-izd-propavshaya-bukva-8-e-izd",
-    "title": "Пропавшая буква (9-е изд.)",
+    "title": "Пропавшая буква",
     "from": "kompasgid-propavshaya-bukva-9-e-izd-propavshaya-bukva-8-e-izd",
-    "to": "propavshaya-bukva-9-e-izd"
+    "to": "propavshaya-bukva"
   },
   {
     "id": "curated-kompasgid-udivitelnaya-devochka-3-e-izd-udivitelnaya-devochka-avt-lederman-v-id-kompasgid",
-    "title": "Удивительная девочка (3-е изд.)",
+    "title": "Удивительная девочка",
     "from": "kompasgid-udivitelnaya-devochka-3-e-izd-udivitelnaya-devochka-avt-lederman-v-id-kompasgid",
-    "to": "udivitelnaya-devochka-3-e-izd"
+    "to": "udivitelnaya-devochka"
   },
   {
     "id": "curated-kompasgid-tayna-lidii-tajna-lidii",
@@ -4141,9 +4057,9 @@
   },
   {
     "id": "curated-kompasgid-k-doske-poydet-vasilkin-7-e-izd-k-doske-pojdet-vasilkin",
-    "title": "К доске пойдет… Василькин! (7-е изд.)",
+    "title": "К доске пойдет… Василькин!",
     "from": "kompasgid-k-doske-poydet-vasilkin-7-e-izd-k-doske-pojdet-vasilkin",
-    "to": "k-doske-poydet-vasilkin-7-e-izd"
+    "to": "k-doske-poydet-vasilkin"
   },
   {
     "id": "curated-alpina-deti-za-rekoy-book-za-rekoy-komiks-perevertysh",
@@ -4344,12 +4260,6 @@
     "to": "samaya-lyubimaya-mama"
   },
   {
-    "id": "curated-alpina-deti-skazki-book-skazki-10-klassicheskikh-istoriy-dlya-semeynogo-chteniya",
-    "title": "Сказки",
-    "from": "alpina-deti-skazki-book-skazki-10-klassicheskikh-istoriy-dlya-semeynogo-chteniya",
-    "to": "skazki-afanasev"
-  },
-  {
     "id": "curated-alpina-deti-ledentsovaya-banda-lovit-vora-book-ledentsovaya-banda-lovit-vora",
     "title": "Леденцовая банда ловит вора",
     "from": "alpina-deti-ledentsovaya-banda-lovit-vora-book-ledentsovaya-banda-lovit-vora",
@@ -4432,12 +4342,6 @@
     "title": "Заюшкина избушка",
     "from": "alpina-deti-zayushkina-izbushka-book-zayushkina-izbushka",
     "to": "zayushkina-izbushka"
-  },
-  {
-    "id": "curated-alpina-deti-kolobok-book-kolobok",
-    "title": "Колобок",
-    "from": "alpina-deti-kolobok-book-kolobok",
-    "to": "kolobok"
   },
   {
     "id": "curated-alpina-deti-teremok-book-teremok",
@@ -4597,21 +4501,15 @@
   },
   {
     "id": "curated-kompasgid-moya-schastlivaya-zhizn-8-e-izd-moya-schastlivaya-zhizn-8-e-izd",
-    "title": "Моя счастливая жизнь (8-е изд.)",
+    "title": "Моя счастливая жизнь",
     "from": "kompasgid-moya-schastlivaya-zhizn-8-e-izd-moya-schastlivaya-zhizn-8-e-izd",
-    "to": "moya-schastlivaya-zhizn-8-e-izd"
+    "to": "moya-schastlivaya-zhizn"
   },
   {
     "id": "curated-kompasgid-detektiv-fletcher-kn-1-delo-durno-pahnet-2-e-izd-detektiv-fletcher-kn-1-delo-durno-pahnet-2-e-izd",
-    "title": "Детектив Флетчер. Кн.1. Дело дурно пахнет! (2-е изд.)",
+    "title": "Детектив Флетчер. Кн.1. Дело дурно пахнет!",
     "from": "kompasgid-detektiv-fletcher-kn-1-delo-durno-pahnet-2-e-izd-detektiv-fletcher-kn-1-delo-durno-pahnet-2-e-izd",
-    "to": "detektiv-fletcher-kn-1-delo-durno-pahnet-2-e-izd"
-  },
-  {
-    "id": "curated-kompasgid-gorod-solntsa-kniga-4-serdtse-mgly-gorod-solntsa-kniga-4-serdtse-mgly",
-    "title": "Город Солнца. Книга 4. Сердце мглы",
-    "from": "kompasgid-gorod-solntsa-kniga-4-serdtse-mgly-gorod-solntsa-kniga-4-serdtse-mgly",
-    "to": "gorod-solntsa-kniga-4-serdtse-mgly"
+    "to": "detektiv-fletcher-kn-1-delo-durno-pahnet"
   },
   {
     "id": "curated-kompasgid-vershiteli-kniga-1-posoh-velesa-s-avtografom-vershiteli-kniga-1-posoh-velesa",
@@ -4627,15 +4525,9 @@
   },
   {
     "id": "curated-kompasgid-sinorina-koritsa-3-e-izd-sinorina-koritsa-2-e-izd-avt-luidzhi-ballerini-id-kompasgid-2020-g-184-s",
-    "title": "Синьорина Корица (3-е изд.)",
+    "title": "Синьорина Корица",
     "from": "kompasgid-sinorina-koritsa-3-e-izd-sinorina-koritsa-2-e-izd-avt-luidzhi-ballerini-id-kompasgid-2020-g-184-s",
-    "to": "sinorina-koritsa-3-e-izd"
-  },
-  {
-    "id": "curated-kompasgid-tim-taler-ili-prodannyy-smeh-illyustratsii-niki-golts-2-e-izd-tim-taler-ili-prodannyj-smeh-s-illyustratsiej-ni",
-    "title": "Тим Талер, или Проданный смех (иллюстрации Ники Гольц) (2-е изд.)",
-    "from": "kompasgid-tim-taler-ili-prodannyy-smeh-illyustratsii-niki-golts-2-e-izd-tim-taler-ili-prodannyj-smeh-s-illyustratsiej-ni",
-    "to": "tim-taler-ili-prodannyy-smeh-illyustratsii-niki-golts-2-e-izd"
+    "to": "sinorina-koritsa"
   },
   {
     "id": "curated-kompasgid-istukan-roman-v-dvuh-tomah-komplekt-istukan-komplekt-iz-dvuh-knig-avt-evgenij-rudashevskij-2022-id-kompasgid",
@@ -4687,9 +4579,9 @@
   },
   {
     "id": "curated-kompasgid-lavka-koshmarov-i-uzhasnyy-yeti-2-e-izd-lavka-koshmarov-i-uzhasnyj-jeti-avt-haj-m-2022-g-id-tinbuk-56-s",
-    "title": "Лавка кошмаров и ужасный Йети (2-е изд.)",
+    "title": "Лавка кошмаров и ужасный Йети",
     "from": "kompasgid-lavka-koshmarov-i-uzhasnyy-yeti-2-e-izd-lavka-koshmarov-i-uzhasnyj-jeti-avt-haj-m-2022-g-id-tinbuk-56-s",
-    "to": "lavka-koshmarov-i-uzhasnyy-yeti-2-e-izd"
+    "to": "lavka-koshmarov-i-uzhasnyy-yeti"
   },
   {
     "id": "curated-kompasgid-nelli-blay-ledi-sensatsiya-nelli-blaj-ledi-sensatsiya-chimino-l-algotstsino-s-2022g-144s-id-tinbuk",
@@ -4699,21 +4591,21 @@
   },
   {
     "id": "curated-kompasgid-novaya-konditerskaya-sinoriny-koritsy-3-e-izd-novaya-konditerskaya-sinoriny-koritsy-2-e-izd-avt-luidzhi-baller",
-    "title": "Новая кондитерская Синьорины Корицы (3-е изд.)",
+    "title": "Новая кондитерская Синьорины Корицы",
     "from": "kompasgid-novaya-konditerskaya-sinoriny-koritsy-3-e-izd-novaya-konditerskaya-sinoriny-koritsy-2-e-izd-avt-luidzhi-baller",
-    "to": "novaya-konditerskaya-sinoriny-koritsy-3-e-izd"
+    "to": "novaya-konditerskaya-sinoriny-koritsy"
   },
   {
     "id": "curated-kompasgid-syurpriz-dlya-sinoriny-koritsy-2-e-izd-syurpriz-dlya-sinoriny-koritsy-avt-luidzhi-ballerini-id-tinbuk-2022-g-1",
-    "title": "Сюрприз для Синьорины Корицы (2-е изд.)",
+    "title": "Сюрприз для Синьорины Корицы",
     "from": "kompasgid-syurpriz-dlya-sinoriny-koritsy-2-e-izd-syurpriz-dlya-sinoriny-koritsy-avt-luidzhi-ballerini-id-tinbuk-2022-g-1",
-    "to": "syurpriz-dlya-sinoriny-koritsy-2-e-izd"
+    "to": "syurpriz-dlya-sinoriny-koritsy"
   },
   {
     "id": "curated-kompasgid-detskiy-sad-vosmaya-gruppa-2-e-izd-detskij-sad-vosmaya-gruppa-avt-viktoriya-lederman-id-kompasgid-2021-g-72-st",
-    "title": "Детский сад, восьмая группа (2-е изд.)",
+    "title": "Детский сад, восьмая группа",
     "from": "kompasgid-detskiy-sad-vosmaya-gruppa-2-e-izd-detskij-sad-vosmaya-gruppa-avt-viktoriya-lederman-id-kompasgid-2021-g-72-st",
-    "to": "detskiy-sad-vosmaya-gruppa-2-e-izd"
+    "to": "detskiy-sad-vosmaya-gruppa"
   },
   {
     "id": "curated-kompasgid-romashka-legenda-o-propavshem-pirate-romashka-legenda-o-propavshem-pirate-gaston-buaje-2021-192-str",
@@ -4729,9 +4621,9 @@
   },
   {
     "id": "curated-kompasgid-dom-p-5-e-izd-dom-p-avt-yuliya-kuznetsova-id-kompasgid-2021-isbn-978-5-00083-745-0",
-    "title": "Дом П (5-е изд.)",
+    "title": "Дом П",
     "from": "kompasgid-dom-p-5-e-izd-dom-p-avt-yuliya-kuznetsova-id-kompasgid-2021-isbn-978-5-00083-745-0",
-    "to": "dom-p-5-e-izd"
+    "to": "dom-p"
   },
   {
     "id": "curated-kompasgid-desyat-dney-do-kontsa-sveta-desyat-dnej-do-kontsa-sveta-farzhetton-manon-id-tinbuk-240-str-2021g-isbn-978-5-90",
@@ -4747,9 +4639,9 @@
   },
   {
     "id": "curated-kompasgid-drugie-volery-volonterskie-zapiski-2-e-izd-drugie-volery-volontyorskie-zapiski-a-pozharskaya-184str-2021g-isbn",
-    "title": "Другие вольеры: Волонтерские записки (2-е изд.)",
+    "title": "Другие вольеры: Волонтерские записки",
     "from": "kompasgid-drugie-volery-volonterskie-zapiski-2-e-izd-drugie-volery-volontyorskie-zapiski-a-pozharskaya-184str-2021g-isbn",
-    "to": "drugie-volery-volonterskie-zapiski-2-e-izd"
+    "to": "drugie-volery-volonterskie-zapiski"
   },
   {
     "id": "curated-kompasgid-mechtateli-brodveya-tom-2-tanets-s-fredom-asterom-mechtateli-brodveya-tom-2-tanets-s-fredom-asterom-avt-malika",
@@ -4777,9 +4669,9 @@
   },
   {
     "id": "curated-kompasgid-fonarik-lilka-2-e-izd-fonarik-lilka-avt-yuliya-kuznetsova-id-kompasgid-2020-216-s",
-    "title": "Фонарик Лилька 2-е изд.",
+    "title": "Фонарик Лилька",
     "from": "kompasgid-fonarik-lilka-2-e-izd-fonarik-lilka-avt-yuliya-kuznetsova-id-kompasgid-2020-216-s",
-    "to": "fonarik-lilka-2-e-izd"
+    "to": "fonarik-lilka"
   },
   {
     "id": "curated-melik-pashaev-druzya-dinozavriki-gigantskiy-osminog-druzya-dinozavriki-gigantskiy-osminog",
@@ -5868,12 +5760,6 @@
     "to": "skazki-o-malenkoy-mashenke"
   },
   {
-    "id": "curated-melik-pashaev-tri-medvedya-tri-medvedya-2",
-    "title": "Три медведя",
-    "from": "melik-pashaev-tri-medvedya-tri-medvedya-2",
-    "to": "tri-medvedya"
-  },
-  {
     "id": "curated-melik-pashaev-krolik-piter-hvostpomponom-medved-tom-naprolom-krolik-piter-hvostpomponom-medved-t",
     "title": "Кролик Питер Хвостпомпоном. Медведь Том Напролом",
     "from": "melik-pashaev-krolik-piter-hvostpomponom-medved-tom-naprolom-krolik-piter-hvostpomponom-medved-t",
@@ -6906,12 +6792,6 @@
     "to": "nuzhno-prosto-zarychat"
   },
   {
-    "id": "curated-clever-shmyak-uchitsya-plavat-skotton-rob",
-    "title": "Шмяк учится плавать",
-    "from": "clever-shmyak-uchitsya-plavat-skotton-rob",
-    "to": "shmyak-uchitsya-plavat"
-  },
-  {
     "id": "curated-clever-voennaya-tayna-golubaya-chashka-timur-i-ego-komanda-chuk-i-gek-m-o-gaydar-arkadiy",
     "title": "Военная тайна. Голубая чашка. Тимур и его команда. Чук и Гек м/о",
     "from": "clever-voennaya-tayna-golubaya-chashka-timur-i-ego-komanda-chuk-i-gek-m-o-gaydar-arkadiy",
@@ -6984,12 +6864,6 @@
     "to": "s-novym-godom-shmyak"
   },
   {
-    "id": "curated-clever-shmyak-i-pingviny-skotton-rob",
-    "title": "Шмяк и пингвины",
-    "from": "clever-shmyak-i-pingviny-skotton-rob",
-    "to": "shmyak-i-pingviny"
-  },
-  {
     "id": "curated-clever-kotenok-shmyak-dozhdik-dozhdik-perestan-skotton-rob",
     "title": "Котёнок Шмяк: Дождик, дождик, перестань!",
     "from": "clever-kotenok-shmyak-dozhdik-dozhdik-perestan-skotton-rob",
@@ -7026,12 +6900,6 @@
     "to": "spokoynoy-nochi-shmyak"
   },
   {
-    "id": "curated-clever-taynyy-agent-shmyak-skotton-rob",
-    "title": "Тайный агент Шмяк",
-    "from": "clever-taynyy-agent-shmyak-skotton-rob",
-    "to": "taynyy-agent-shmyak"
-  },
-  {
     "id": "curated-clever-kotenok-shmyak-i-utenok-kotoryy-ne-kryakal-skotton-rob",
     "title": "Котёнок Шмяк и утёнок, который не крякал",
     "from": "clever-kotenok-shmyak-i-utenok-kotoryy-ne-kryakal-skotton-rob",
@@ -7048,24 +6916,6 @@
     "title": "Котёнок Шмяк. Давай играть!",
     "from": "clever-kotenok-shmyak-davay-igrat-skotton-rob",
     "to": "kotenok-shmyak-davay-igrat"
-  },
-  {
-    "id": "curated-clever-shmyak-slasti-ili-napasti-skotton-rob",
-    "title": "Шмяк: сласти или напасти",
-    "from": "clever-shmyak-slasti-ili-napasti-skotton-rob",
-    "to": "shmyak-slasti-ili-napasti"
-  },
-  {
-    "id": "curated-clever-shmyak-govorit-spasibo-skotton-rob",
-    "title": "Шмяк говорит Спасибо",
-    "from": "clever-shmyak-govorit-spasibo-skotton-rob",
-    "to": "shmyak-govorit-spasibo"
-  },
-  {
-    "id": "curated-clever-s-lyubovyu-shmyak-skotton-rob",
-    "title": "С любовью, Шмяк!",
-    "from": "clever-s-lyubovyu-shmyak-skotton-rob",
-    "to": "s-lyubovyu-shmyak"
   },
   {
     "id": "curated-clever-kotenok-shmyak-i-myshki-bratishki-skotton-rob",
@@ -7140,12 +6990,6 @@
     "to": "kak-vorchlivyy-barsuk-polyubil-novyy-god"
   },
   {
-    "id": "curated-clever-s-papoy-burya-ne-strashna-brayt-pol",
-    "title": "С папой буря не страшна!",
-    "from": "clever-s-papoy-burya-ne-strashna-brayt-pol",
-    "to": "s-papoy-burya-ne-strashna"
-  },
-  {
     "id": "curated-clever-volshebnaya-kniga-dinozavrov-puteshestvie-v-yurskiy-period-galkina-anastasiya",
     "title": "Волшебная книга динозавров. Путешествие в юрский период",
     "from": "clever-volshebnaya-kniga-dinozavrov-puteshestvie-v-yurskiy-period-galkina-anastasiya",
@@ -7171,9 +7015,9 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-chur-medvedya-ne-budit-smolmen-stiv",
-    "title": "Книжки-картинки. Чур, медведя не будить!",
+    "title": "Чур, медведя не будить!",
     "from": "clever-knizhki-kartinki-chur-medvedya-ne-budit-smolmen-stiv",
-    "to": "knizhki-kartinki-chur-medvedya-ne-budit"
+    "to": "chur-medvedya-ne-budit"
   },
   {
     "id": "curated-clever-skazki-pro-emotsii-pochemu-mne-strashno-uleva-elena",
@@ -7213,9 +7057,9 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-lyubvi-hvatit-na-dvoih-chapmen-dzheyn",
-    "title": "Книжки-картинки. Любви хватит на двоих",
+    "title": "Любви хватит на двоих",
     "from": "clever-knizhki-kartinki-lyubvi-hvatit-na-dvoih-chapmen-dzheyn",
-    "to": "knizhki-kartinki-lyubvi-hvatit-na-dvoih"
+    "to": "lyubvi-hvatit-na-dvoih"
   },
   {
     "id": "curated-clever-chik-i-briki-knizhki-kartonki-luzhitsa-sheffler-aksel",
@@ -7236,16 +7080,10 @@
     "to": "kotenok-shmyak-mamin-pomoschnik"
   },
   {
-    "id": "curated-clever-knizhki-kartinki-temnoy-temnoy-nochyu-batler-m-kristina",
-    "title": "Книжки-картинки. Тёмной, тёмной ночью",
-    "from": "clever-knizhki-kartinki-temnoy-temnoy-nochyu-batler-m-kristina",
-    "to": "knizhki-kartinki-temnoy-temnoy-nochyu"
-  },
-  {
     "id": "curated-clever-knizhki-kartinki-luchshiy-podarok-na-svete-dzhons-stella-dzh",
-    "title": "Книжки-картинки. Лучший подарок на свете",
+    "title": "Лучший подарок на свете",
     "from": "clever-knizhki-kartinki-luchshiy-podarok-na-svete-dzhons-stella-dzh",
-    "to": "knizhki-kartinki-luchshiy-podarok-na-svete"
+    "to": "luchshiy-podarok-na-svete"
   },
   {
     "id": "curated-clever-kotenok-shmyak-malenkiy-pochtalon-skotton-rob",
@@ -7278,12 +7116,6 @@
     "to": "kotenok-shmyak-shkolnyy-spektakl"
   },
   {
-    "id": "curated-clever-kotenok-shmyak-prezident-skotton-rob",
-    "title": "Котёнок Шмяк — президент",
-    "from": "clever-kotenok-shmyak-prezident-skotton-rob",
-    "to": "kotenok-shmyak-prezident"
-  },
-  {
     "id": "curated-clever-kotenok-shmyak-i-bibliotechnaya-knizhka-skotton-rob",
     "title": "Котенок Шмяк и библиотечная книжка",
     "from": "clever-kotenok-shmyak-i-bibliotechnaya-knizhka-skotton-rob",
@@ -7308,12 +7140,6 @@
     "to": "kotenok-shmyak-i-zagadochnoe-zernyshko"
   },
   {
-    "id": "curated-clever-spi-drakosha-bayu-bay-shults-byanka",
-    "title": "Спи, дракоша, баю-бай!",
-    "from": "clever-spi-drakosha-bayu-bay-shults-byanka",
-    "to": "spi-drakosha-bayu-bay"
-  },
-  {
     "id": "curated-clever-chik-i-briki-knizhki-kartonki-strashnoe-chudovische-sheffler-aksel",
     "title": "Чик и Брики. Книжки-картонки. Страшное чудовище",
     "from": "clever-chik-i-briki-knizhki-kartonki-strashnoe-chudovische-sheffler-aksel",
@@ -7333,15 +7159,9 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-ya-lyublyu-tebya-vsem-serdtsem-chapmen-dzheyn",
-    "title": "Книжки-картинки. Я люблю тебя всем сердцем",
+    "title": "Я люблю тебя всем сердцем",
     "from": "clever-knizhki-kartinki-ya-lyublyu-tebya-vsem-serdtsem-chapmen-dzheyn",
-    "to": "knizhki-kartinki-ya-lyublyu-tebya-vsem-serdtsem"
-  },
-  {
-    "id": "curated-clever-zaychonok-hochet-domoy-begeli-elizabet",
-    "title": "Зайчонок хочет домой",
-    "from": "clever-zaychonok-hochet-domoy-begeli-elizabet",
-    "to": "zaychonok-hochet-domoy"
+    "to": "ya-lyublyu-tebya-vsem-serdtsem"
   },
   {
     "id": "curated-clever-podarok-na-novyy-god-elkins-dzh",
@@ -7368,12 +7188,6 @@
     "to": "31-novogodnyaya-istoriya"
   },
   {
-    "id": "curated-clever-kroshka-vendi-i-dom-na-dereve-richardson-stiv",
-    "title": "Крошка Венди и дом на дереве",
-    "from": "clever-kroshka-vendi-i-dom-na-dereve-richardson-stiv",
-    "to": "kroshka-vendi-i-dom-na-dereve"
-  },
-  {
     "id": "curated-clever-samyy-snezhnyy-novyy-god-chapmen-dzheyn",
     "title": "Самый снежный Новый год",
     "from": "clever-samyy-snezhnyy-novyy-god-chapmen-dzheyn",
@@ -7381,39 +7195,21 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-s-papoy-burya-ne-strashna-brayt-pol",
-    "title": "Книжки-картинки (мягкая обложка). С папой буря не страшна!",
+    "title": "С папой буря не страшна!",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-s-papoy-burya-ne-strashna-brayt-pol",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-s-papoy-burya-ne-strashna"
-  },
-  {
-    "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-ya-lyublyu-tebya-vsem-serdtsem-chapmen-dzheyn",
-    "title": "Книжки-картинки (мягкая обложка). Я люблю тебя всем сердцем",
-    "from": "clever-knizhki-kartinki-myagkaya-oblozhka-ya-lyublyu-tebya-vsem-serdtsem-chapmen-dzheyn",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-ya-lyublyu-tebya-vsem-serdtsem"
-  },
-  {
-    "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-lyubvi-hvatit-na-dvoih-chapmen-dzheyn",
-    "title": "Книжки-картинки (мягкая обложка). Любви хватит на двоих",
-    "from": "clever-knizhki-kartinki-myagkaya-oblozhka-lyubvi-hvatit-na-dvoih-chapmen-dzheyn",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-lyubvi-hvatit-na-dvoih"
-  },
-  {
-    "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-kotenok-shmyak-idet-k-doktoru-skotton-rob",
-    "title": "Книжки-картинки (мягкая обложка). Котенок Шмяк идет к доктору",
-    "from": "clever-knizhki-kartinki-myagkaya-oblozhka-kotenok-shmyak-idet-k-doktoru-skotton-rob",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-kotenok-shmyak-idet-k-doktoru"
+    "to": "s-papoy-burya-ne-strashna"
   },
   {
     "id": "curated-clever-knizhki-kartinki-kto-ukral-novyy-god-batler-m-kristina",
-    "title": "Книжки-картинки. Кто украл Новый год?",
+    "title": "Кто украл Новый год?",
     "from": "clever-knizhki-kartinki-kto-ukral-novyy-god-batler-m-kristina",
-    "to": "knizhki-kartinki-kto-ukral-novyy-god"
+    "to": "kto-ukral-novyy-god"
   },
   {
     "id": "curated-clever-knizhki-kartinki-ezhik-i-snezhnaya-zima-uleva-elena",
-    "title": "Книжки-картинки. Ёжик и снежная зима",
+    "title": "Ёжик и снежная зима",
     "from": "clever-knizhki-kartinki-ezhik-i-snezhnaya-zima-uleva-elena",
-    "to": "knizhki-kartinki-ezhik-i-snezhnaya-zima"
+    "to": "ezhik-i-snezhnaya-zima"
   },
   {
     "id": "curated-clever-kotenok-shmyak-i-lunnyy-kot-skotton-rob",
@@ -7429,9 +7225,9 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-noch-pered-rozhdestvom-richardson-stiv",
-    "title": "Книжки-картинки. Ночь перед Рождеством",
+    "title": "Ночь перед Рождеством",
     "from": "clever-knizhki-kartinki-noch-pered-rozhdestvom-richardson-stiv",
-    "to": "knizhki-kartinki-noch-pered-rozhdestvom"
+    "to": "noch-pered-rozhdestvom"
   },
   {
     "id": "curated-clever-zolotaya-bibliotechka-malysha-zaychik-ischet-dom-braun-margaret-uayz",
@@ -7441,21 +7237,21 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-temnoy-temnoy-nochyu-batler-m-kristina",
-    "title": "Книжки-картинки (мягкая обложка). Тёмной, тёмной ночью...",
+    "title": "Тёмной, тёмной ночью...",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-temnoy-temnoy-nochyu-batler-m-kristina",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-temnoy-temnoy-nochyu"
+    "to": "temnoy-temnoy-nochyu"
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-ne-obnimayte-menya-chapmen-dzheyn",
-    "title": "Книжки-картинки (мягкая обложка). Не обнимайте меня!",
+    "title": "Не обнимайте меня!",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-ne-obnimayte-menya-chapmen-dzheyn",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-ne-obnimayte-menya"
+    "to": "ne-obnimayte-menya"
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-kroshka-vendi-i-dom-na-dereve-richardson-stiv",
-    "title": "Книжки-картинки (мягкая обложка). Крошка Венди и дом на дереве",
+    "title": "Крошка Венди и дом на дереве",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-kroshka-vendi-i-dom-na-dereve-richardson-stiv",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-kroshka-vendi-i-dom-na-dereve"
+    "to": "kroshka-vendi-i-dom-na-dereve"
   },
   {
     "id": "curated-clever-lotti-i-otto-istoriya-dlya-malchishek-i-devchonok-ulmen-fernandes-kollen",
@@ -7488,52 +7284,40 @@
     "to": "kniga-perevertysh-horoshiy-den-plohoy-den"
   },
   {
-    "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-kotenok-shmyak-skotton-rob",
-    "title": "Книжки-картинки (мягкая обложка). Котенок Шмяк",
-    "from": "clever-knizhki-kartinki-myagkaya-oblozhka-kotenok-shmyak-skotton-rob",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-kotenok-shmyak"
-  },
-  {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-shmyak-govorit-spasibo-skotton-rob",
-    "title": "Книжки-картинки (мягкая обложка). Шмяк говорит спасибо",
+    "title": "Шмяк говорит спасибо",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-shmyak-govorit-spasibo-skotton-rob",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-shmyak-govorit-spasibo"
+    "to": "shmyak-govorit-spasibo"
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-s-lyubovyu-shmyak-skotton-rob",
-    "title": "Книжки-картинки (мягкая обложка). С любовью, Шмяк!",
+    "title": "С любовью, Шмяк!",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-s-lyubovyu-shmyak-skotton-rob",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-s-lyubovyu-shmyak"
+    "to": "s-lyubovyu-shmyak"
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-taynyy-agent-shmyak-skotton-rob",
-    "title": "Книжки-картинки (мягкая обложка). Тайный агент Шмяк",
+    "title": "Тайный агент Шмяк",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-taynyy-agent-shmyak-skotton-rob",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-taynyy-agent-shmyak"
+    "to": "taynyy-agent-shmyak"
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-spi-drakosha-bayu-bay-shults-byanka",
-    "title": "Книжки-картинки (мягкая обложка). Спи, Дракоша, баю-бай!",
+    "title": "Спи, Дракоша, баю-бай!",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-spi-drakosha-bayu-bay-shults-byanka",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-spi-drakosha-bayu-bay"
+    "to": "spi-drakosha-bayu-bay"
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-vse-lyubyat-drakoshu-shults-byanka",
-    "title": "Книжки-картинки (мягкая обложка). Все любят Дракошу!",
+    "title": "Все любят Дракошу!",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-vse-lyubyat-drakoshu-shults-byanka",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-vse-lyubyat-drakoshu"
+    "to": "vse-lyubyat-drakoshu"
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-ne-boysya-drakosha-shults-byanka",
-    "title": "Книжки-картинки (мягкая обложка). Не бойся, Дракоша!",
+    "title": "Не бойся, Дракоша!",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-ne-boysya-drakosha-shults-byanka",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-ne-boysya-drakosha"
-  },
-  {
-    "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-chur-medvedya-ne-budit-smolmen-stiv",
-    "title": "Книжки-картинки (мягкая обложка). Чур, медведя не будить!",
-    "from": "clever-knizhki-kartinki-myagkaya-oblozhka-chur-medvedya-ne-budit-smolmen-stiv",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-chur-medvedya-ne-budit"
+    "to": "ne-boysya-drakosha"
   },
   {
     "id": "curated-clever-ezhulka-ili-kak-my-podruzhilis-kastilo-loren",
@@ -7603,27 +7387,27 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-shmyak-i-rybki-skotton-rob",
-    "title": "Книжки-картинки (мягкая обложка). Шмяк и рыбки",
+    "title": "Шмяк и рыбки",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-shmyak-i-rybki-skotton-rob",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-shmyak-i-rybki"
+    "to": "shmyak-i-rybki"
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-shmyak-i-pingviny-skotton-rob",
-    "title": "Книжки-картинки (мягкая обложка). Шмяк и пингвины",
+    "title": "Шмяк и пингвины",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-shmyak-i-pingviny-skotton-rob",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-shmyak-i-pingviny"
+    "to": "shmyak-i-pingviny"
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-shmyak-uchitsya-plavat-skotton-rob",
-    "title": "Книжки-картинки (мягкая обложка). Шмяк учится плавать",
+    "title": "Шмяк учится плавать",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-shmyak-uchitsya-plavat-skotton-rob",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-shmyak-uchitsya-plavat"
+    "to": "shmyak-uchitsya-plavat"
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-shmyak-slasti-ili-napasti-skotton-rob",
-    "title": "Книжки-картинки (мягкая обложка). Шмяк: сласти или напасти",
+    "title": "Шмяк: сласти или напасти",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-shmyak-slasti-ili-napasti-skotton-rob",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-shmyak-slasti-ili-napasti"
+    "to": "shmyak-slasti-ili-napasti"
   },
   {
     "id": "curated-clever-kotenok-shmyak-i-syrnik-bolshaya-kniga-istoriy-o-druzhbe-5-knig-v-odnoy-skotton-rob",
@@ -7650,34 +7434,28 @@
     "to": "dobro-pozhalovat-v-lesnuyu-shkolu-luchshie-druzya-nyuhom-klyanus"
   },
   {
-    "id": "curated-clever-ya-lyublyu-tebya-malysh-tri-istorii-chapmen-dzheyn",
-    "title": "Я люблю тебя, малыш! Три истории",
-    "from": "clever-ya-lyublyu-tebya-malysh-tri-istorii-chapmen-dzheyn",
-    "to": "ya-lyublyu-tebya-malysh-tri-istorii"
-  },
-  {
     "id": "curated-clever-knizhki-kartinki-lapy-proch-ot-meda-chapmen-dzheyn",
-    "title": "Книжки-картинки. Лапы прочь от мёда!",
+    "title": "Лапы прочь от мёда!",
     "from": "clever-knizhki-kartinki-lapy-proch-ot-meda-chapmen-dzheyn",
-    "to": "knizhki-kartinki-lapy-proch-ot-meda"
+    "to": "lapy-proch-ot-meda"
   },
   {
     "id": "curated-clever-knizhki-kartinki-chudesa-pod-novyy-god-pauell-tak-modi",
-    "title": "Книжки-картинки. Чудеса под Новый год",
+    "title": "Чудеса под Новый год",
     "from": "clever-knizhki-kartinki-chudesa-pod-novyy-god-pauell-tak-modi",
-    "to": "knizhki-kartinki-chudesa-pod-novyy-god"
+    "to": "chudesa-pod-novyy-god"
   },
   {
     "id": "curated-clever-clever-chtenie-podarok-deda-moroza-uleva-elena",
-    "title": "CLEVER-чтение. Подарок Деда Мороза",
+    "title": "Подарок Деда Мороза",
     "from": "clever-clever-chtenie-podarok-deda-moroza-uleva-elena",
-    "to": "clever-chtenie-podarok-deda-moroza"
+    "to": "podarok-deda-moroza"
   },
   {
     "id": "curated-clever-knizhki-kartinki-samyy-chudesnyy-podarok-na-svete-sperring-mark",
-    "title": "Книжки-картинки. Самый чудесный подарок на свете",
+    "title": "Самый чудесный подарок на свете",
     "from": "clever-knizhki-kartinki-samyy-chudesnyy-podarok-na-svete-sperring-mark",
-    "to": "knizhki-kartinki-samyy-chudesnyy-podarok-na-svete"
+    "to": "samyy-chudesnyy-podarok-na-svete"
   },
   {
     "id": "curated-clever-veselye-stihi-skoraya-pomosch-uleva-elena",
@@ -7693,81 +7471,45 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-hochu-byt-tigrom-feldman-elena",
-    "title": "Книжки-картинки. Хочу быть тигром",
+    "title": "Хочу быть тигром",
     "from": "clever-knizhki-kartinki-hochu-byt-tigrom-feldman-elena",
-    "to": "knizhki-kartinki-hochu-byt-tigrom"
-  },
-  {
-    "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-samyy-snezhnyy-novyy-god-chapmen-dzheyn",
-    "title": "Книжки-картинки (мягкая обложка). Самый снежный Новый год!",
-    "from": "clever-knizhki-kartinki-myagkaya-oblozhka-samyy-snezhnyy-novyy-god-chapmen-dzheyn",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-samyy-snezhnyy-novyy-god"
+    "to": "hochu-byt-tigrom"
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-zaychonok-hochet-domoy-begeli-elizabet",
-    "title": "Книжки-картинки (мягкая обложка). Зайчонок хочет домой",
+    "title": "Зайчонок хочет домой",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-zaychonok-hochet-domoy-begeli-elizabet",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-zaychonok-hochet-domoy"
-  },
-  {
-    "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-hochu-byt-kak-ty-chapmen-dzheyn",
-    "title": "Книжки-картинки (мягкая обложка). Хочу быть как ты!",
-    "from": "clever-knizhki-kartinki-myagkaya-oblozhka-hochu-byt-kak-ty-chapmen-dzheyn",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-hochu-byt-kak-ty"
-  },
-  {
-    "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-a-novyy-god-skoro-chapmen-dzheyn",
-    "title": "Книжки-картинки (мягкая обложка). А Новый год скоро?",
-    "from": "clever-knizhki-kartinki-myagkaya-oblozhka-a-novyy-god-skoro-chapmen-dzheyn",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-a-novyy-god-skoro"
-  },
-  {
-    "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-kak-vorchlivyy-barsuk-polyubil-novyy-god-brayt-pol",
-    "title": "Книжки-картинки (мягкая обложка). Как ворчливый барсук полюбил Новый год",
-    "from": "clever-knizhki-kartinki-myagkaya-oblozhka-kak-vorchlivyy-barsuk-polyubil-novyy-god-brayt-pol",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-kak-vorchlivyy-barsuk-polyubil-novyy"
+    "to": "zaychonok-hochet-domoy"
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-dobryh-snov-shmyak-skotton-rob",
-    "title": "Книжки-картинки (мягкая обложка). Добрых снов, Шмяк!",
+    "title": "Добрых снов, Шмяк!",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-dobryh-snov-shmyak-skotton-rob",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-dobryh-snov-shmyak"
+    "to": "dobryh-snov-shmyak"
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-shmyak-i-novyy-malysh-skotton-rob",
-    "title": "Книжки-картинки (мягкая обложка). Шмяк и новый малыш",
+    "title": "Шмяк и новый малыш",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-shmyak-i-novyy-malysh-skotton-rob",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-shmyak-i-novyy-malysh"
+    "to": "shmyak-i-novyy-malysh"
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-kotenok-shmyak-luchshiy-podarok-dlya-mamy-i-papy-skotton-rob",
-    "title": "Книжки-картинки (мягкая обложка). Котенок Шмяк. Лучший подарок для мамы и папы",
+    "title": "Котенок Шмяк. Лучший подарок для мамы и папы",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-kotenok-shmyak-luchshiy-podarok-dlya-mamy-i-papy-skotton-rob",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-kotenok-shmyak-luchshiy-podarok-dlya"
-  },
-  {
-    "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-kotenok-shmyak-shkolnyy-spektakl-skotton-rob",
-    "title": "Книжки-картинки (мягкая обложка). Котенок Шмяк. Школьный спектакль",
-    "from": "clever-knizhki-kartinki-myagkaya-oblozhka-kotenok-shmyak-shkolnyy-spektakl-skotton-rob",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-kotenok-shmyak-shkolnyy-spektakl"
+    "to": "kotenok-shmyak-luchshiy-podarok-dlya-mamy-i-papy"
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-shmyak-i-letnie-kanikuly-skotton-rob",
-    "title": "Книжки-картинки (мягкая обложка). Шмяк и летние каникулы",
+    "title": "Шмяк и летние каникулы",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-shmyak-i-letnie-kanikuly-skotton-rob",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-shmyak-i-letnie-kanikuly"
-  },
-  {
-    "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-kotenok-shmyak-i-bibliotechnaya-knizhka-skotton-rob",
-    "title": "Книжки-картинки (мягкая обложка). Котенок Шмяк и библиотечная книжка",
-    "from": "clever-knizhki-kartinki-myagkaya-oblozhka-kotenok-shmyak-i-bibliotechnaya-knizhka-skotton-rob",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-kotenok-shmyak-i-bibliotechnaya"
+    "to": "shmyak-i-letnie-kanikuly"
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-kotenok-shmyak-prezident-skotton-rob",
-    "title": "Книжки-картинки (мягкая обложка). Котенок Шмяк — президент",
+    "title": "Котенок Шмяк — президент",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-kotenok-shmyak-prezident-skotton-rob",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-kotenok-shmyak-prezident"
+    "to": "kotenok-shmyak-prezident"
   },
   {
     "id": "curated-clever-kurochka-ryaba-skazka-panoramka-ushinskiy-konstantin",
@@ -7783,15 +7525,9 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-kotenok-shmyak-i-bolshaya-tykva-skotton-rob",
-    "title": "Книжки-картинки (мягкая обложка). Котенок Шмяк и большая тыква",
+    "title": "Котенок Шмяк и большая тыква",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-kotenok-shmyak-i-bolshaya-tykva-skotton-rob",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-kotenok-shmyak-i-bolshaya-tykva"
-  },
-  {
-    "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-s-novym-godom-shmyak-skotton-rob",
-    "title": "Книжки-картинки (мягкая обложка). С Новым годом, Шмяк!",
-    "from": "clever-knizhki-kartinki-myagkaya-oblozhka-s-novym-godom-shmyak-skotton-rob",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-s-novym-godom-shmyak"
+    "to": "kotenok-shmyak-i-bolshaya-tykva"
   },
   {
     "id": "curated-clever-drakosha-skazhi-pravdu-drakosha-shults-byanka",
@@ -7813,51 +7549,45 @@
   },
   {
     "id": "curated-clever-bolshaya-skazochnaya-seriya-babushkiny-skazki-8-skazok-dlya-chteniya-pered-snom-amo-karin-mari",
-    "title": "Большая сказочная серия. Бабушкины сказки. 8 сказок для чтения перед сном",
+    "title": "Бабушкины сказки. 8 сказок для чтения перед сном",
     "from": "clever-bolshaya-skazochnaya-seriya-babushkiny-skazki-8-skazok-dlya-chteniya-pered-snom-amo-karin-mari",
-    "to": "bolshaya-skazochnaya-seriya-babushkiny-skazki-8-skazok-dlya-chteniya"
+    "to": "babushkiny-skazki-8-skazok-dlya-chteniya-pered-snom"
   },
   {
     "id": "curated-clever-bolshaya-skazochnaya-seriya-lyubimye-skazki-pro-zhivotnyh-uleva-elena",
-    "title": "Большая сказочная серия. Любимые сказки про животных",
+    "title": "Любимые сказки про животных",
     "from": "clever-bolshaya-skazochnaya-seriya-lyubimye-skazki-pro-zhivotnyh-uleva-elena",
-    "to": "bolshaya-skazochnaya-seriya-lyubimye-skazki-pro-zhivotnyh"
+    "to": "lyubimye-skazki-pro-zhivotnyh"
   },
   {
     "id": "curated-clever-bolshaya-skazochnaya-seriya-vokrug-sveta-v-novyy-god-uleva-elena",
-    "title": "Большая сказочная серия. Вокруг света в Новый год",
+    "title": "Вокруг света в Новый год",
     "from": "clever-bolshaya-skazochnaya-seriya-vokrug-sveta-v-novyy-god-uleva-elena",
-    "to": "bolshaya-skazochnaya-seriya-vokrug-sveta-v-novyy-god"
+    "to": "vokrug-sveta-v-novyy-god"
   },
   {
     "id": "curated-clever-knizhki-kartinki-kroshka-vendi-i-dom-na-dereve-podarochnoe-izdanie-richardson-stiv",
-    "title": "Книжки-картинки. Крошка Венди и дом на дереве. Подарочное издание",
+    "title": "Крошка Венди и дом на дереве. Подарочное издание",
     "from": "clever-knizhki-kartinki-kroshka-vendi-i-dom-na-dereve-podarochnoe-izdanie-richardson-stiv",
-    "to": "knizhki-kartinki-kroshka-vendi-i-dom-na-dereve-podarochnoe-izdanie"
-  },
-  {
-    "id": "curated-clever-knizhki-kartinki-zima-prishla-malysh-tri-istorii-chapmen-dzheyn",
-    "title": "Книжки-картинки. Зима пришла, малыш! Три истории",
-    "from": "clever-knizhki-kartinki-zima-prishla-malysh-tri-istorii-chapmen-dzheyn",
-    "to": "knizhki-kartinki-zima-prishla-malysh-tri-istorii"
+    "to": "kroshka-vendi-i-dom-na-dereve-podarochnoe-izdanie"
   },
   {
     "id": "curated-clever-knizhki-kartinki-s-novym-godom-malysh-tri-istorii-chapmen-dzheyn",
-    "title": "Книжки-картинки. С Новым годом, малыш! Три истории",
+    "title": "С Новым годом, малыш! Три истории",
     "from": "clever-knizhki-kartinki-s-novym-godom-malysh-tri-istorii-chapmen-dzheyn",
-    "to": "knizhki-kartinki-s-novym-godom-malysh-tri-istorii"
+    "to": "s-novym-godom-malysh-tri-istorii"
   },
   {
     "id": "curated-clever-clever-chtenie-lavanda-blu-priklyucheniya-v-volshebnom-lesu-richardson-stiv",
-    "title": "CLEVER-чтение. Лаванда Блу. Приключения в волшебном лесу",
+    "title": "Лаванда Блу. Приключения в волшебном лесу",
     "from": "clever-clever-chtenie-lavanda-blu-priklyucheniya-v-volshebnom-lesu-richardson-stiv",
-    "to": "clever-chtenie-lavanda-blu-priklyucheniya-v-volshebnom-lesu"
+    "to": "lavanda-blu-priklyucheniya-v-volshebnom-lesu"
   },
   {
     "id": "curated-clever-bolshaya-skazochnaya-seriya-bolshaya-kniga-poleznyh-skazok-uleva-elena",
-    "title": "Большая сказочная серия. Большая книга полезных сказок",
+    "title": "Большая книга полезных сказок",
     "from": "clever-bolshaya-skazochnaya-seriya-bolshaya-kniga-poleznyh-skazok-uleva-elena",
-    "to": "bolshaya-skazochnaya-seriya-bolshaya-kniga-poleznyh-skazok"
+    "to": "bolshaya-kniga-poleznyh-skazok"
   },
   {
     "id": "curated-clever-dobryh-snov-shmyak-knizhka-s-nakleykami-skotton-rob",
@@ -7957,9 +7687,9 @@
   },
   {
     "id": "curated-clever-bolshaya-skazochnaya-seriya-zodiakalnye-skazki-mify-i-legendy-uleva-elena",
-    "title": "Большая сказочная серия. Зодиакальные сказки. Мифы и легенды",
+    "title": "Зодиакальные сказки. Мифы и легенды",
     "from": "clever-bolshaya-skazochnaya-seriya-zodiakalnye-skazki-mify-i-legendy-uleva-elena",
-    "to": "bolshaya-skazochnaya-seriya-zodiakalnye-skazki-mify-i-legendy"
+    "to": "zodiakalnye-skazki-mify-i-legendy"
   },
   {
     "id": "curated-clever-sunduchok-semeynyh-skazok-sestrenka-menya-lyubit-uleva-elena",
@@ -7993,9 +7723,9 @@
   },
   {
     "id": "curated-clever-clever-chtenie-kak-shurochka-i-murochka-vyhuhol-iskali-dorochenkova-marina",
-    "title": "CLEVER-чтение. Как Шурочка и Мурочка выхухоль искали",
+    "title": "Как Шурочка и Мурочка выхухоль искали",
     "from": "clever-clever-chtenie-kak-shurochka-i-murochka-vyhuhol-iskali-dorochenkova-marina",
-    "to": "clever-chtenie-kak-shurochka-i-murochka-vyhuhol-iskali"
+    "to": "kak-shurochka-i-murochka-vyhuhol-iskali"
   },
   {
     "id": "curated-clever-sunduchok-semeynyh-skazok-masterskaya-dedushki-uchim-tsveta-i-schitaem-do-5-dzhuliano-larissa",
@@ -8017,21 +7747,21 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-ezhik-igor-nedovolen-raytmeyer-andrea",
-    "title": "Книжки-картинки. Ежик Игорь недоволен",
+    "title": "Ежик Игорь недоволен",
     "from": "clever-knizhki-kartinki-ezhik-igor-nedovolen-raytmeyer-andrea",
-    "to": "knizhki-kartinki-ezhik-igor-nedovolen"
+    "to": "ezhik-igor-nedovolen"
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-skazhi-pravdu-drakosha-shults-byanka",
-    "title": "Книжки-картинки (мягкая обложка). Скажи правду, Дракоша!",
+    "title": "Скажи правду, Дракоша!",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-skazhi-pravdu-drakosha-shults-byanka",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-skazhi-pravdu-drakosha"
+    "to": "skazhi-pravdu-drakosha"
   },
   {
     "id": "curated-clever-bolshaya-skazochnaya-seriya-semeynye-skazki-razvivaem-emotsionalnyy-intellekt-uleva-elena",
-    "title": "Большая сказочная серия. Семейные сказки. Развиваем эмоциональный интеллект",
+    "title": "Семейные сказки. Развиваем эмоциональный интеллект",
     "from": "clever-bolshaya-skazochnaya-seriya-semeynye-skazki-razvivaem-emotsionalnyy-intellekt-uleva-elena",
-    "to": "bolshaya-skazochnaya-seriya-semeynye-skazki-razvivaem-emotsionalnyy"
+    "to": "semeynye-skazki-razvivaem-emotsionalnyy-intellekt"
   },
   {
     "id": "curated-clever-pomogayuschie-skazki-uchus-druzhit-skazki-uleva-elena",
@@ -8047,15 +7777,15 @@
   },
   {
     "id": "curated-clever-bolshaya-skazochnaya-seriya-skazki-pro-dobrye-dela-uleva-elena",
-    "title": "Большая сказочная серия. Сказки про добрые дела",
+    "title": "Сказки про добрые дела",
     "from": "clever-bolshaya-skazochnaya-seriya-skazki-pro-dobrye-dela-uleva-elena",
-    "to": "bolshaya-skazochnaya-seriya-skazki-pro-dobrye-dela"
+    "to": "skazki-pro-dobrye-dela"
   },
   {
     "id": "curated-clever-knizhki-kartinki-sunduchok-semeynyh-skazok-ya-lyublyu-tebya-zaychonok-valahanovich-kseniya",
-    "title": "Книжки-картинки. Сундучок семейных сказок. Я люблю тебя, зайчонок!",
+    "title": "Сундучок семейных сказок. Я люблю тебя, зайчонок!",
     "from": "clever-knizhki-kartinki-sunduchok-semeynyh-skazok-ya-lyublyu-tebya-zaychonok-valahanovich-kseniya",
-    "to": "knizhki-kartinki-sunduchok-semeynyh-skazok-ya-lyublyu-tebya-zaychonok"
+    "to": "sunduchok-semeynyh-skazok-ya-lyublyu-tebya-zaychonok"
   },
   {
     "id": "curated-clever-lyuboznatelnyy-malysh-zveryata-v-lesu-uleva-elena",
@@ -8065,9 +7795,9 @@
   },
   {
     "id": "curated-clever-clever-chtenie-priklyucheniya-v-gusinyh-lapkah-snesar-andrey",
-    "title": "CLEVER-чтение. Приключения в Гусиных Лапках",
+    "title": "Приключения в Гусиных Лапках",
     "from": "clever-clever-chtenie-priklyucheniya-v-gusinyh-lapkah-snesar-andrey",
-    "to": "clever-chtenie-priklyucheniya-v-gusinyh-lapkah"
+    "to": "priklyucheniya-v-gusinyh-lapkah"
   },
   {
     "id": "curated-clever-chik-i-briki-knizhki-kartonki-snegovik-sheffler-aksel",
@@ -8083,9 +7813,9 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-lyublyu-tebya-moy-ezhik-maurik-van-ron",
-    "title": "Книжки-картинки. Люблю тебя, мой ёжик",
+    "title": "Люблю тебя, мой ёжик",
     "from": "clever-knizhki-kartinki-lyublyu-tebya-moy-ezhik-maurik-van-ron",
-    "to": "knizhki-kartinki-lyublyu-tebya-moy-ezhik"
+    "to": "lyublyu-tebya-moy-ezhik"
   },
   {
     "id": "curated-clever-igraem-uchimsya-razvivaemsya-kiki-pora-na-gorshok-berg-van-den-ester",
@@ -8101,27 +7831,27 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-ya-ne-vorchunya-smolmen-stiv",
-    "title": "Книжки-картинки. Я не ворчунья!",
+    "title": "Я не ворчунья!",
     "from": "clever-knizhki-kartinki-ya-ne-vorchunya-smolmen-stiv",
-    "to": "knizhki-kartinki-ya-ne-vorchunya"
+    "to": "ya-ne-vorchunya"
   },
   {
     "id": "curated-clever-knizhki-kartinki-vot-ty-kakoy-novyy-god-hau-kerstin",
-    "title": "Книжки-картинки. Вот ты какой, Новый год!",
+    "title": "Вот ты какой, Новый год!",
     "from": "clever-knizhki-kartinki-vot-ty-kakoy-novyy-god-hau-kerstin",
-    "to": "knizhki-kartinki-vot-ty-kakoy-novyy-god"
+    "to": "vot-ty-kakoy-novyy-god"
   },
   {
     "id": "curated-clever-knizhki-kartinki-begemotik-zlitsya-keri-dzhemma",
-    "title": "Книжки-картинки. Бегемотик злится",
+    "title": "Бегемотик злится",
     "from": "clever-knizhki-kartinki-begemotik-zlitsya-keri-dzhemma",
-    "to": "knizhki-kartinki-begemotik-zlitsya"
+    "to": "begemotik-zlitsya"
   },
   {
     "id": "curated-clever-knizhki-kartinki-obezyanka-grustit-keri-dzhemma",
-    "title": "Книжки-картинки. Обезьянка грустит",
+    "title": "Обезьянка грустит",
     "from": "clever-knizhki-kartinki-obezyanka-grustit-keri-dzhemma",
-    "to": "knizhki-kartinki-obezyanka-grustit"
+    "to": "obezyanka-grustit"
   },
   {
     "id": "curated-clever-pomogayuschie-skazki-u-menya-vse-poluchitsya-uleva-elena",
@@ -8131,63 +7861,63 @@
   },
   {
     "id": "curated-clever-clever-chtenie-sekret-v-chemodane-vesova-yuliya",
-    "title": "CLEVER-чтение. Секрет в чемодане",
+    "title": "Секрет в чемодане",
     "from": "clever-clever-chtenie-sekret-v-chemodane-vesova-yuliya",
-    "to": "clever-chtenie-sekret-v-chemodane"
+    "to": "sekret-v-chemodane"
   },
   {
     "id": "curated-clever-knizhki-kartinki-modnyy-ded-moroz-rusinova-evgeniya",
-    "title": "Книжки-картинки. Модный Дед Мороз",
+    "title": "Модный Дед Мороз",
     "from": "clever-knizhki-kartinki-modnyy-ded-moroz-rusinova-evgeniya",
-    "to": "knizhki-kartinki-modnyy-ded-moroz"
+    "to": "modnyy-ded-moroz"
   },
   {
     "id": "curated-clever-knizhki-kartinki-kak-mishka-vstrechal-novyy-god-auer-margit",
-    "title": "Книжки-картинки. Как мишка встречал Новый год",
+    "title": "Как мишка встречал Новый год",
     "from": "clever-knizhki-kartinki-kak-mishka-vstrechal-novyy-god-auer-margit",
-    "to": "knizhki-kartinki-kak-mishka-vstrechal-novyy-god"
+    "to": "kak-mishka-vstrechal-novyy-god"
   },
   {
     "id": "curated-clever-knizhki-kartinki-novogodnyaya-putanitsa-shyutts-hochil-a",
-    "title": "Книжки-картинки. Новогодняя путаница",
+    "title": "Новогодняя путаница",
     "from": "clever-knizhki-kartinki-novogodnyaya-putanitsa-shyutts-hochil-a",
-    "to": "knizhki-kartinki-novogodnyaya-putanitsa"
+    "to": "novogodnyaya-putanitsa"
   },
   {
     "id": "curated-clever-knizhki-kartinki-novyy-dom-na-novyy-god-fisher-ulrika",
-    "title": "Книжки-картинки. Новый дом на новый год",
+    "title": "Новый дом на новый год",
     "from": "clever-knizhki-kartinki-novyy-dom-na-novyy-god-fisher-ulrika",
-    "to": "knizhki-kartinki-novyy-dom-na-novyy-god"
+    "to": "novyy-dom-na-novyy-god"
   },
   {
     "id": "curated-clever-knizhki-kartinki-tvoya-lyubov-vsegda-so-mnoy-feldman-elena",
-    "title": "Книжки-картинки. Твоя любовь всегда со мной",
+    "title": "Твоя любовь всегда со мной",
     "from": "clever-knizhki-kartinki-tvoya-lyubov-vsegda-so-mnoy-feldman-elena",
-    "to": "knizhki-kartinki-tvoya-lyubov-vsegda-so-mnoy"
+    "to": "tvoya-lyubov-vsegda-so-mnoy"
   },
   {
     "id": "curated-clever-knizhki-kartinki-ya-lyublyu-tebya-bolshe-chem-novyy-god-hetti-elli",
-    "title": "Книжки-картинки. Я люблю тебя больше, чем Новый год",
+    "title": "Я люблю тебя больше, чем Новый год",
     "from": "clever-knizhki-kartinki-ya-lyublyu-tebya-bolshe-chem-novyy-god-hetti-elli",
-    "to": "knizhki-kartinki-ya-lyublyu-tebya-bolshe-chem-novyy-god"
+    "to": "ya-lyublyu-tebya-bolshe-chem-novyy-god"
   },
   {
     "id": "curated-clever-bolshaya-skazochnaya-seriya-novogodnyaya-kniga-skazok-uleva-elena",
-    "title": "Большая сказочная серия. Новогодняя книга сказок",
+    "title": "Новогодняя книга сказок",
     "from": "clever-bolshaya-skazochnaya-seriya-novogodnyaya-kniga-skazok-uleva-elena",
-    "to": "bolshaya-skazochnaya-seriya-novogodnyaya-kniga-skazok"
+    "to": "novogodnyaya-kniga-skazok"
   },
   {
     "id": "curated-clever-clever-chtenie-poverit-v-chudo-ili-kak-spasti-deda-moroza-lyutikova-anastasiya",
-    "title": "CLEVER-чтение. Поверить в чудо, или Как спасти Деда Мороза",
+    "title": "Поверить в чудо, или Как спасти Деда Мороза",
     "from": "clever-clever-chtenie-poverit-v-chudo-ili-kak-spasti-deda-moroza-lyutikova-anastasiya",
-    "to": "clever-chtenie-poverit-v-chudo-ili-kak-spasti-deda-moroza"
+    "to": "poverit-v-chudo-ili-kak-spasti-deda-moroza"
   },
   {
     "id": "curated-clever-clever-chtenie-priklyucheniya-v-kanun-rozhdestva-mann-miriam",
-    "title": "CLEVER-чтение. Приключения в канун Рождества",
+    "title": "Приключения в канун Рождества",
     "from": "clever-clever-chtenie-priklyucheniya-v-kanun-rozhdestva-mann-miriam",
-    "to": "clever-chtenie-priklyucheniya-v-kanun-rozhdestva"
+    "to": "priklyucheniya-v-kanun-rozhdestva"
   },
   {
     "id": "curated-clever-kolya-i-masiandr-stroyat-lift-martova-nelli",
@@ -8197,27 +7927,27 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-malyshka-pyshka-i-testotryasenie-rusinova-evgeniya",
-    "title": "Книжки-картинки. Малышка Пышка и тестотрясение",
+    "title": "Малышка Пышка и тестотрясение",
     "from": "clever-knizhki-kartinki-malyshka-pyshka-i-testotryasenie-rusinova-evgeniya",
-    "to": "knizhki-kartinki-malyshka-pyshka-i-testotryasenie"
+    "to": "malyshka-pyshka-i-testotryasenie"
   },
   {
     "id": "curated-clever-knizhki-kartinki-surikat-uchit-horoshie-manery-keri-dzhemma",
-    "title": "Книжки-картинки. Сурикат учит хорошие манеры",
+    "title": "Сурикат учит хорошие манеры",
     "from": "clever-knizhki-kartinki-surikat-uchit-horoshie-manery-keri-dzhemma",
-    "to": "knizhki-kartinki-surikat-uchit-horoshie-manery"
+    "to": "surikat-uchit-horoshie-manery"
   },
   {
     "id": "curated-clever-bolshaya-skazochnaya-seriya-dedushkiny-skazki-9-skazok-dlya-chteniya-pered-snom-amo-karin-mari",
-    "title": "Большая сказочная серия. Дедушкины сказки. 9 сказок для чтения перед сном",
+    "title": "Дедушкины сказки. 9 сказок для чтения перед сном",
     "from": "clever-bolshaya-skazochnaya-seriya-dedushkiny-skazki-9-skazok-dlya-chteniya-pered-snom-amo-karin-mari",
-    "to": "bolshaya-skazochnaya-seriya-dedushkiny-skazki-9-skazok-dlya-chteniya"
+    "to": "dedushkiny-skazki-9-skazok-dlya-chteniya-pered-snom"
   },
   {
     "id": "curated-clever-clever-chtenie-odnazhdy-v-lesu-sbornik-stihotvoreniy-valahanovich-kseniya",
-    "title": "CLEVER-чтение. Однажды в лесу. Сборник стихотворений",
+    "title": "Однажды в лесу. Сборник стихотворений",
     "from": "clever-clever-chtenie-odnazhdy-v-lesu-sbornik-stihotvoreniy-valahanovich-kseniya",
-    "to": "clever-chtenie-odnazhdy-v-lesu-sbornik-stihotvoreniy"
+    "to": "odnazhdy-v-lesu-sbornik-stihotvoreniy"
   },
   {
     "id": "curated-clever-kolya-i-masiandr-pervyy-sneg-martova-nelli",
@@ -8227,9 +7957,9 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-ya-uzhe-bolshaya-stigall-hezer-pirs",
-    "title": "Книжки-картинки. Я уже большая!",
+    "title": "Я уже большая!",
     "from": "clever-knizhki-kartinki-ya-uzhe-bolshaya-stigall-hezer-pirs",
-    "to": "knizhki-kartinki-ya-uzhe-bolshaya"
+    "to": "ya-uzhe-bolshaya"
   },
   {
     "id": "curated-clever-lyuboznatelnyy-malysh-chto-byvaet-osenyu-uleva-elena",
@@ -8251,9 +7981,9 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-chernichka-i-festival-fonarikov-kampello-dzhuditta",
-    "title": "Книжки-картинки. Черничка и фестиваль фонариков",
+    "title": "Черничка и фестиваль фонариков",
     "from": "clever-knizhki-kartinki-chernichka-i-festival-fonarikov-kampello-dzhuditta",
-    "to": "knizhki-kartinki-chernichka-i-festival-fonarikov"
+    "to": "chernichka-i-festival-fonarikov"
   },
   {
     "id": "curated-clever-malenkiy-musorovoz-malysh-musorovoz-ischet-druga-vesova-yuliya",
@@ -8262,22 +7992,16 @@
     "to": "malenkiy-musorovoz-malysh-musorovoz-ischet-druga"
   },
   {
-    "id": "curated-clever-knizhki-kartinki-ne-hochu-ne-budu-spat-ottenshleger-madlen",
-    "title": "Книжки-картинки. Не хочу, не буду спать!",
-    "from": "clever-knizhki-kartinki-ne-hochu-ne-budu-spat-ottenshleger-madlen",
-    "to": "knizhki-kartinki-ne-hochu-ne-budu-spat"
-  },
-  {
     "id": "curated-clever-knizhki-kartinki-samyy-smelyy-hameleon-raytmeyer-andrea",
-    "title": "Книжки-картинки. Самый смелый хамелеон",
+    "title": "Самый смелый хамелеон",
     "from": "clever-knizhki-kartinki-samyy-smelyy-hameleon-raytmeyer-andrea",
-    "to": "knizhki-kartinki-samyy-smelyy-hameleon"
+    "to": "samyy-smelyy-hameleon"
   },
   {
     "id": "curated-clever-bolshaya-skazochnaya-seriya-skazki-dlya-vnuchat-7-skazok-dlya-chteniya-pered-snom-amo-karin-mari",
-    "title": "Большая сказочная серия. Сказки для внучат. 7 сказок для чтения перед сном",
+    "title": "Сказки для внучат. 7 сказок для чтения перед сном",
     "from": "clever-bolshaya-skazochnaya-seriya-skazki-dlya-vnuchat-7-skazok-dlya-chteniya-pered-snom-amo-karin-mari",
-    "to": "bolshaya-skazochnaya-seriya-skazki-dlya-vnuchat-7-skazok-dlya-chteniya"
+    "to": "skazki-dlya-vnuchat-7-skazok-dlya-chteniya-pered-snom"
   },
   {
     "id": "curated-clever-moya-mama-samaya-luchshaya-uleva-elena",
@@ -8286,16 +8010,10 @@
     "to": "moya-mama-samaya-luchshaya"
   },
   {
-    "id": "curated-clever-knizhki-kartinki-davay-na-spor-brauze-katalina",
-    "title": "Книжки-картинки. Давай на спор!",
-    "from": "clever-knizhki-kartinki-davay-na-spor-brauze-katalina",
-    "to": "knizhki-kartinki-davay-na-spor"
-  },
-  {
     "id": "curated-clever-bolshaya-skazochnaya-seriya-skazki-pro-detskiy-sad-spravlyaemsya-s-kaprizami-i-isterikoy-uleva-elena",
-    "title": "Большая сказочная серия. Сказки про детский сад. Справляемся с капризами и истерикой",
+    "title": "Сказки про детский сад. Справляемся с капризами и истерикой",
     "from": "clever-bolshaya-skazochnaya-seriya-skazki-pro-detskiy-sad-spravlyaemsya-s-kaprizami-i-isterikoy-uleva-elena",
-    "to": "bolshaya-skazochnaya-seriya-skazki-pro-detskiy-sad-spravlyaemsya-s"
+    "to": "skazki-pro-detskiy-sad-spravlyaemsya-s-kaprizami-i-isterikoy"
   },
   {
     "id": "curated-clever-skazka-na-noch-spokoynoy-nochi-ferma-mendes-nataliya",
@@ -8311,9 +8029,9 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-samyy-luchshiy-drug-braumert-melani",
-    "title": "Книжки-картинки. Самый лучший друг",
+    "title": "Самый лучший друг",
     "from": "clever-knizhki-kartinki-samyy-luchshiy-drug-braumert-melani",
-    "to": "knizhki-kartinki-samyy-luchshiy-drug"
+    "to": "samyy-luchshiy-drug"
   },
   {
     "id": "curated-clever-kniga-perevertysh-bratik-menya-lyubit-sestrenka-menya-lyubit-uleva-elena",
@@ -8353,51 +8071,51 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-yarche-zvezd-moya-lyubov-hart-ouen",
-    "title": "Книжки-картинки. Ярче звезд моя любовь",
+    "title": "Ярче звезд моя любовь",
     "from": "clever-knizhki-kartinki-yarche-zvezd-moya-lyubov-hart-ouen",
-    "to": "knizhki-kartinki-yarche-zvezd-moya-lyubov"
+    "to": "yarche-zvezd-moya-lyubov"
   },
   {
     "id": "curated-clever-knizhki-kartinki-moya-lyubov-k-tebe-beskonechna-hepvort-ameliya",
-    "title": "Книжки-картинки. Моя любовь к тебе бесконечна",
+    "title": "Моя любовь к тебе бесконечна",
     "from": "clever-knizhki-kartinki-moya-lyubov-k-tebe-beskonechna-hepvort-ameliya",
-    "to": "knizhki-kartinki-moya-lyubov-k-tebe-beskonechna"
+    "to": "moya-lyubov-k-tebe-beskonechna"
   },
   {
     "id": "curated-clever-knizhki-kartinki-lyublyu-tebya-do-luny-i-obratno-hepvort-ameliya",
-    "title": "Книжки-картинки. Люблю тебя до Луны и обратно",
+    "title": "Люблю тебя до Луны и обратно",
     "from": "clever-knizhki-kartinki-lyublyu-tebya-do-luny-i-obratno-hepvort-ameliya",
-    "to": "knizhki-kartinki-lyublyu-tebya-do-luny-i-obratno"
+    "to": "lyublyu-tebya-do-luny-i-obratno"
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-tolko-ne-sup-salzano-tammi",
-    "title": "Книжки-картинки (мягкая обложка). Только не суп!",
+    "title": "Только не суп!",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-tolko-ne-sup-salzano-tammi",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-tolko-ne-sup"
+    "to": "tolko-ne-sup"
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-buka-i-schenok-salzano-tammi",
-    "title": "Книжки-картинки (мягкая обложка). Бука и щенок",
+    "title": "Бука и щенок",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-buka-i-schenok-salzano-tammi",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-buka-i-schenok"
+    "to": "buka-i-schenok"
   },
   {
     "id": "curated-clever-knizhki-kartinki-kuda-ischezla-rechka-raytmeyer-andrea",
-    "title": "Книжки-картинки. Куда исчезла речка?",
+    "title": "Куда исчезла речка?",
     "from": "clever-knizhki-kartinki-kuda-ischezla-rechka-raytmeyer-andrea",
-    "to": "knizhki-kartinki-kuda-ischezla-rechka"
+    "to": "kuda-ischezla-rechka"
   },
   {
     "id": "curated-clever-knizhki-kartinki-kogda-zakonchitsya-dozhd-hart-ouen",
-    "title": "Книжки-картинки. Когда закончится дождь",
+    "title": "Когда закончится дождь",
     "from": "clever-knizhki-kartinki-kogda-zakonchitsya-dozhd-hart-ouen",
-    "to": "knizhki-kartinki-kogda-zakonchitsya-dozhd"
+    "to": "kogda-zakonchitsya-dozhd"
   },
   {
     "id": "curated-clever-knizhki-kartinki-sladkih-snov-malyshka-myshka-shenvald-sofi",
-    "title": "Книжки-картинки. Сладких снов, малышка мышка!",
+    "title": "Сладких снов, малышка мышка!",
     "from": "clever-knizhki-kartinki-sladkih-snov-malyshka-myshka-shenvald-sofi",
-    "to": "knizhki-kartinki-sladkih-snov-malyshka-myshka"
+    "to": "sladkih-snov-malyshka-myshka"
   },
   {
     "id": "curated-clever-cemeynye-skazki-papiny-skazki-dlya-chteniya-pered-snom-uleva-elena",
@@ -8424,28 +8142,10 @@
     "to": "kotenok-shmyak-istorii-priklyucheniy"
   },
   {
-    "id": "curated-clever-knizhki-kartinki-slishkom-mnogo-kotov-finn-maura",
-    "title": "Книжки-картинки. Слишком много котов",
-    "from": "clever-knizhki-kartinki-slishkom-mnogo-kotov-finn-maura",
-    "to": "knizhki-kartinki-slishkom-mnogo-kotov"
-  },
-  {
-    "id": "curated-clever-kotenok-shmyak-kotenok-shmyak-i-sestrenka-plyusha-skotton-rob",
-    "title": "Котенок Шмяк. Котенок Шмяк и сестрёнка Плюша",
-    "from": "clever-kotenok-shmyak-kotenok-shmyak-i-sestrenka-plyusha-skotton-rob",
-    "to": "kotenok-shmyak-kotenok-shmyak-i-sestrenka-plyusha"
-  },
-  {
     "id": "curated-clever-knizhki-kartinki-slonenok-idet-v-detskiy-sad-simbirskaya-yuliya",
-    "title": "Книжки-картинки. Слоненок идет в детский сад",
+    "title": "Слоненок идет в детский сад",
     "from": "clever-knizhki-kartinki-slonenok-idet-v-detskiy-sad-simbirskaya-yuliya",
-    "to": "knizhki-kartinki-slonenok-idet-v-detskiy-sad"
-  },
-  {
-    "id": "curated-clever-knizhki-kartinki-maks-i-lunnyy-bob-skotton-rob",
-    "title": "Книжки-картинки. Макс и Лунный Боб",
-    "from": "clever-knizhki-kartinki-maks-i-lunnyy-bob-skotton-rob",
-    "to": "knizhki-kartinki-maks-i-lunnyy-bob"
+    "to": "slonenok-idet-v-detskiy-sad"
   },
   {
     "id": "curated-clever-kotenok-shmyak-kotenok-shmyak-na-fabrike-morozhenogo-skotton-rob",
@@ -8479,27 +8179,15 @@
   },
   {
     "id": "curated-clever-kotenok-shmyak-myagkaya-oblozhka-kotenok-shmyak-pechet-tort-skotton-rob",
-    "title": "Котенок Шмяк (мягкая обложка). Котенок Шмяк печет торт",
+    "title": "Котенок Шмяк. Котенок Шмяк печет торт",
     "from": "clever-kotenok-shmyak-myagkaya-oblozhka-kotenok-shmyak-pechet-tort-skotton-rob",
-    "to": "kotenok-shmyak-myagkaya-oblozhka-kotenok-shmyak-pechet-tort"
-  },
-  {
-    "id": "curated-clever-kotenok-shmyak-myagkaya-oblozhka-paday-snezhok-skotton-rob",
-    "title": "Котенок Шмяк (мягкая обложка). Падай, снежок!",
-    "from": "clever-kotenok-shmyak-myagkaya-oblozhka-paday-snezhok-skotton-rob",
-    "to": "kotenok-shmyak-myagkaya-oblozhka-paday-snezhok"
-  },
-  {
-    "id": "curated-clever-kotenok-shmyak-myagkaya-oblozhka-kotenok-shmyak-na-fabrike-morozhenogo-skotton-rob",
-    "title": "Котенок Шмяк (мягкая обложка). Котенок Шмяк на фабрике мороженого",
-    "from": "clever-kotenok-shmyak-myagkaya-oblozhka-kotenok-shmyak-na-fabrike-morozhenogo-skotton-rob",
-    "to": "kotenok-shmyak-myagkaya-oblozhka-kotenok-shmyak-na-fabrike-morozhenogo"
+    "to": "kotenok-shmyak-kotenok-shmyak-pechet-tort"
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-chto-delayut-mama-i-papa-kogda-ya-splyu-voytsehovskiy-boris",
-    "title": "Книжки-картинки (мягкая обложка). Что делают мама и папа, когда я сплю?",
+    "title": "Что делают мама и папа, когда я сплю?",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-chto-delayut-mama-i-papa-kogda-ya-splyu-voytsehovskiy-boris",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-chto-delayut-mama-i-papa-kogda-ya"
+    "to": "chto-delayut-mama-i-papa-kogda-ya-splyu"
   },
   {
     "id": "curated-clever-shokoladus-sekret-volshebnogo-kakao-fogel-mayya",
@@ -8508,22 +8196,10 @@
     "to": "shokoladus-sekret-volshebnogo-kakao"
   },
   {
-    "id": "curated-clever-kotenok-shmyak-myagkaya-oblozhka-prazdnichnye-istorii-skotton-rob",
-    "title": "Котенок Шмяк (мягкая обложка). Праздничные истории",
-    "from": "clever-kotenok-shmyak-myagkaya-oblozhka-prazdnichnye-istorii-skotton-rob",
-    "to": "kotenok-shmyak-myagkaya-oblozhka-prazdnichnye-istorii"
-  },
-  {
     "id": "curated-clever-kotenok-shmyak-myagkaya-oblozhka-kotenok-shmyak-i-sestrenka-plyusha-skotton-rob",
-    "title": "Котенок Шмяк (мягкая обложка). Котенок Шмяк и сестрёнка Плюша",
+    "title": "Котенок Шмяк. Котенок Шмяк и сестрёнка Плюша",
     "from": "clever-kotenok-shmyak-myagkaya-oblozhka-kotenok-shmyak-i-sestrenka-plyusha-skotton-rob",
-    "to": "kotenok-shmyak-myagkaya-oblozhka-kotenok-shmyak-i-sestrenka-plyusha"
-  },
-  {
-    "id": "curated-clever-kotenok-shmyak-myagkaya-oblozhka-istorii-priklyucheniy-skotton-rob",
-    "title": "Котенок Шмяк (мягкая обложка). Истории приключений",
-    "from": "clever-kotenok-shmyak-myagkaya-oblozhka-istorii-priklyucheniy-skotton-rob",
-    "to": "kotenok-shmyak-myagkaya-oblozhka-istorii-priklyucheniy"
+    "to": "kotenok-shmyak-kotenok-shmyak-i-sestrenka-plyusha"
   },
   {
     "id": "curated-clever-kotenok-shmyak-idet-k-doktoru-knizhka-s-nakleykami-skotton-rob",
@@ -8533,9 +8209,9 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-ya-lyublyu-tebya-malysh-tri-istorii-chapmen-dzheyn",
-    "title": "Книжки-картинки (мягкая обложка). Я люблю тебя, малыш! Три истории",
+    "title": "Я люблю тебя, малыш! Три истории",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-ya-lyublyu-tebya-malysh-tri-istorii-chapmen-dzheyn",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-ya-lyublyu-tebya-malysh-tri-istorii"
+    "to": "ya-lyublyu-tebya-malysh-tri-istorii"
   },
   {
     "id": "curated-clever-shmyak-slasti-ili-napasti-knizhka-s-nakleykami-skotton-rob",
@@ -8563,9 +8239,9 @@
   },
   {
     "id": "curated-clever-bolshaya-skazochnaya-seriya-bolshaya-kniga-skazok-pro-zhivotnyh-uleva-elena",
-    "title": "Большая сказочная серия. Большая книга сказок про животных",
+    "title": "Большая книга сказок про животных",
     "from": "clever-bolshaya-skazochnaya-seriya-bolshaya-kniga-skazok-pro-zhivotnyh-uleva-elena",
-    "to": "bolshaya-skazochnaya-seriya-bolshaya-kniga-skazok-pro-zhivotnyh"
+    "to": "bolshaya-kniga-skazok-pro-zhivotnyh"
   },
   {
     "id": "curated-clever-shmyak-govorit-spasibo-knizhka-s-nakleykami-skotton-rob",
@@ -8580,16 +8256,10 @@
     "to": "s-lyubovyu-shmyak-knizhka-s-nakleykami"
   },
   {
-    "id": "curated-clever-knizhki-kartinki-s-nakleykami-kotenok-shmyak-i-bolshaya-tykva-skotton-rob",
-    "title": "Книжки-картинки с наклейками. Котенок Шмяк и большая тыква",
-    "from": "clever-knizhki-kartinki-s-nakleykami-kotenok-shmyak-i-bolshaya-tykva-skotton-rob",
-    "to": "knizhki-kartinki-s-nakleykami-kotenok-shmyak-i-bolshaya-tykva"
-  },
-  {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-davay-delitsya-drakosha-shults-byanka",
-    "title": "Книжки-картинки (мягкая обложка). Давай делиться, Дракоша!",
+    "title": "Давай делиться, Дракоша!",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-davay-delitsya-drakosha-shults-byanka",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-davay-delitsya-drakosha"
+    "to": "davay-delitsya-drakosha"
   },
   {
     "id": "curated-clever-drakosha-davay-delitsya-drakosha-shults-byanka",
@@ -8599,15 +8269,15 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-buka-i-schenok-perepoloh-v-sobachey-shkole-salzano-tammi",
-    "title": "Книжки-картинки. Бука и щенок. Переполох в собачьей школе",
+    "title": "Бука и щенок. Переполох в собачьей школе",
     "from": "clever-knizhki-kartinki-buka-i-schenok-perepoloh-v-sobachey-shkole-salzano-tammi",
-    "to": "knizhki-kartinki-buka-i-schenok-perepoloh-v-sobachey-shkole"
+    "to": "buka-i-schenok-perepoloh-v-sobachey-shkole"
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-kotastrofa-shults-byanka",
-    "title": "Книжки-картинки (мягкая обложка). КОТастрофа",
+    "title": "КОТастрофа",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-kotastrofa-shults-byanka",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-kotastrofa"
+    "to": "kotastrofa"
   },
   {
     "id": "curated-clever-clever-komiks-drakony-nalsary-drakoniy-ostrov-delval-mari-elen-ertel-per",
@@ -8617,75 +8287,69 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-samaya-sonnaya-knizhka-feldman-elena",
-    "title": "Книжки-картинки (мягкая обложка). Самая сонная книжка",
+    "title": "Самая сонная книжка",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-samaya-sonnaya-knizhka-feldman-elena",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-samaya-sonnaya-knizhka"
+    "to": "samaya-sonnaya-knizhka"
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-slishkom-mnogo-kotov-finn-maura",
-    "title": "Книжки-картинки (мягкая обложка). Слишком много котов",
+    "title": "Слишком много котов",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-slishkom-mnogo-kotov-finn-maura",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-slishkom-mnogo-kotov"
-  },
-  {
-    "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-malyshka-pyshka-i-testotryasenie-rusinova-evgeniya",
-    "title": "Книжки-картинки (мягкая обложка). Малышка Пышка и тестотрясение",
-    "from": "clever-knizhki-kartinki-myagkaya-oblozhka-malyshka-pyshka-i-testotryasenie-rusinova-evgeniya",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-malyshka-pyshka-i-testotryasenie"
+    "to": "slishkom-mnogo-kotov"
   },
   {
     "id": "curated-clever-clever-chtenie-priklyucheniya-shurochki-i-murochki-myagkaya-oblozhka-dorochenkova-marina",
-    "title": "CLEVER-чтение. Приключения Шурочки и Мурочки (мягкая обложка)",
+    "title": "Приключения Шурочки и Мурочки",
     "from": "clever-clever-chtenie-priklyucheniya-shurochki-i-murochki-myagkaya-oblozhka-dorochenkova-marina",
-    "to": "clever-chtenie-priklyucheniya-shurochki-i-murochki-myagkaya-oblozhka"
+    "to": "priklyucheniya-shurochki-i-murochki"
   },
   {
     "id": "curated-clever-clever-chtenie-kak-shurochka-i-murochka-iskali-vyhuhol-myagkaya-oblozhka-dorochenkova-marina",
-    "title": "CLEVER-чтение. Как Шурочка и Мурочка искали выхухоль (мягкая обложка)",
+    "title": "Как Шурочка и Мурочка искали выхухоль",
     "from": "clever-clever-chtenie-kak-shurochka-i-murochka-iskali-vyhuhol-myagkaya-oblozhka-dorochenkova-marina",
-    "to": "clever-chtenie-kak-shurochka-i-murochka-iskali-vyhuhol-myagkaya-oblozhka"
+    "to": "kak-shurochka-i-murochka-iskali-vyhuhol"
   },
   {
     "id": "curated-clever-knizhki-kartinki-s-nakleykami-shmyak-i-letnie-kanikuly-knizhka-s-nakleykami-skotton-rob",
-    "title": "Книжки-картинки с наклейками. Шмяк и летние каникулы. Книжка с наклейками",
+    "title": "Шмяк и летние каникулы. Книжка с наклейками",
     "from": "clever-knizhki-kartinki-s-nakleykami-shmyak-i-letnie-kanikuly-knizhka-s-nakleykami-skotton-rob",
-    "to": "knizhki-kartinki-s-nakleykami-shmyak-i-letnie-kanikuly-knizhka-s"
+    "to": "shmyak-i-letnie-kanikuly-knizhka-s-nakleykami"
   },
   {
     "id": "curated-clever-knizhki-kartinki-s-nakleykami-shmyak-uchitsya-plavat-knizhka-s-nakleykami-skotton-rob",
-    "title": "Книжки-картинки с наклейками. Шмяк учится плавать. Книжка с наклейками",
+    "title": "Шмяк учится плавать. Книжка с наклейками",
     "from": "clever-knizhki-kartinki-s-nakleykami-shmyak-uchitsya-plavat-knizhka-s-nakleykami-skotton-rob",
-    "to": "knizhki-kartinki-s-nakleykami-shmyak-uchitsya-plavat-knizhka-s"
+    "to": "shmyak-uchitsya-plavat-knizhka-s-nakleykami"
   },
   {
     "id": "curated-clever-knizhki-kartinki-s-nakleykami-shmyak-i-pingviny-knizhka-s-nakleykami-skotton-rob",
-    "title": "Книжки-картинки с наклейками. Шмяк и пингвины. Книжка с наклейками",
+    "title": "Шмяк и пингвины. Книжка с наклейками",
     "from": "clever-knizhki-kartinki-s-nakleykami-shmyak-i-pingviny-knizhka-s-nakleykami-skotton-rob",
-    "to": "knizhki-kartinki-s-nakleykami-shmyak-i-pingviny-knizhka-s-nakleykami"
+    "to": "shmyak-i-pingviny-knizhka-s-nakleykami"
   },
   {
     "id": "curated-clever-knizhki-kartinki-s-nakleykami-kotenok-shmyak-i-bibliotechnaya-knizhka-knizhka-s-nakleykami-skotton-rob",
-    "title": "Книжки-картинки с наклейками. Котенок Шмяк и библиотечная книжка. Книжка с наклейками",
+    "title": "Котенок Шмяк и библиотечная книжка. Книжка с наклейками",
     "from": "clever-knizhki-kartinki-s-nakleykami-kotenok-shmyak-i-bibliotechnaya-knizhka-knizhka-s-nakleykami-skotton-rob",
-    "to": "knizhki-kartinki-s-nakleykami-kotenok-shmyak-i-bibliotechnaya-knizhka"
+    "to": "kotenok-shmyak-i-bibliotechnaya-knizhka-knizhka-s-nakleykami"
   },
   {
     "id": "curated-clever-knizhki-kartinki-s-nakleykami-shmyak-i-rybki-knizhka-s-nakleykami-skotton-rob",
-    "title": "Книжки-картинки с наклейками. Шмяк и рыбки. Книжка с наклейками",
+    "title": "Шмяк и рыбки. Книжка с наклейками",
     "from": "clever-knizhki-kartinki-s-nakleykami-shmyak-i-rybki-knizhka-s-nakleykami-skotton-rob",
-    "to": "knizhki-kartinki-s-nakleykami-shmyak-i-rybki-knizhka-s-nakleykami"
+    "to": "shmyak-i-rybki-knizhka-s-nakleykami"
   },
   {
     "id": "curated-clever-knizhki-kartinki-s-nakleykami-kotenok-shmyak-prezident-knizhka-s-nakleykami-skotton-rob",
-    "title": "Книжки-картинки с наклейками. Котёнок Шмяк — президент. Книжка с наклейками",
+    "title": "Котёнок Шмяк — президент. Книжка с наклейками",
     "from": "clever-knizhki-kartinki-s-nakleykami-kotenok-shmyak-prezident-knizhka-s-nakleykami-skotton-rob",
-    "to": "knizhki-kartinki-s-nakleykami-kotenok-shmyak-prezident-knizhka-s"
+    "to": "kotenok-shmyak-prezident-knizhka-s-nakleykami"
   },
   {
     "id": "curated-clever-knizhki-kartinki-s-nakleykami-s-novym-godom-shmyak-knizhka-s-nakleykami-skotton-rob",
-    "title": "Книжки-картинки с наклейками. С Новым годом, Шмяк! Книжка с наклейками",
+    "title": "С Новым годом, Шмяк! Книжка с наклейками",
     "from": "clever-knizhki-kartinki-s-nakleykami-s-novym-godom-shmyak-knizhka-s-nakleykami-skotton-rob",
-    "to": "knizhki-kartinki-s-nakleykami-s-novym-godom-shmyak-knizhka-s-nakleykami"
+    "to": "s-novym-godom-shmyak-knizhka-s-nakleykami"
   },
   {
     "id": "curated-clever-lyubimye-skazki-glavnye-skazki-malysha-ushinskiy-konstantin",
@@ -8695,57 +8359,33 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-zima-prishla-malysh-tri-istorii-chapmen-dzheyn",
-    "title": "Книжки-картинки (мягкая обложка). Зима пришла, малыш! Три истории",
+    "title": "Зима пришла, малыш! Три истории",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-zima-prishla-malysh-tri-istorii-chapmen-dzheyn",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-zima-prishla-malysh-tri-istorii"
+    "to": "zima-prishla-malysh-tri-istorii"
   },
   {
     "id": "curated-clever-clever-chtenie-poverit-v-chudo-ili-kak-spasti-novyy-god-lyutikova-anastasiya",
-    "title": "CLEVER-чтение. Поверить в чудо, или как спасти Новый год",
+    "title": "Поверить в чудо, или как спасти Новый год",
     "from": "clever-clever-chtenie-poverit-v-chudo-ili-kak-spasti-novyy-god-lyutikova-anastasiya",
-    "to": "clever-chtenie-poverit-v-chudo-ili-kak-spasti-novyy-god"
+    "to": "poverit-v-chudo-ili-kak-spasti-novyy-god"
   },
   {
     "id": "curated-clever-clever-chtenie-novyy-god-v-kedrovom-lesu-advent-kalendar-v-skazkah-hachaturova-anastasiya",
-    "title": "CLEVER-чтение. Новый год в кедровом лесу. Адвент-календарь в сказках",
+    "title": "Новый год в кедровом лесу. Адвент-календарь в сказках",
     "from": "clever-clever-chtenie-novyy-god-v-kedrovom-lesu-advent-kalendar-v-skazkah-hachaturova-anastasiya",
-    "to": "clever-chtenie-novyy-god-v-kedrovom-lesu-advent-kalendar-v-skazkah"
-  },
-  {
-    "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-s-novym-godom-malysh-tri-istorii-chapmen-dzheyn",
-    "title": "Книжки-картинки (мягкая обложка). С Новым годом, малыш! Три истории",
-    "from": "clever-knizhki-kartinki-myagkaya-oblozhka-s-novym-godom-malysh-tri-istorii-chapmen-dzheyn",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-s-novym-godom-malysh-tri-istorii"
+    "to": "novyy-god-v-kedrovom-lesu-advent-kalendar-v-skazkah"
   },
   {
     "id": "curated-clever-bolshaya-skazochnaya-seriya-dedushkiny-skazki-na-novyy-god-amo-karin-mari",
-    "title": "Большая сказочная серия. Дедушкины сказки на Новый год",
+    "title": "Дедушкины сказки на Новый год",
     "from": "clever-bolshaya-skazochnaya-seriya-dedushkiny-skazki-na-novyy-god-amo-karin-mari",
-    "to": "bolshaya-skazochnaya-seriya-dedushkiny-skazki-na-novyy-god"
+    "to": "dedushkiny-skazki-na-novyy-god"
   },
   {
     "id": "curated-clever-knizhki-kartinki-bolshoy-malenkiy-drug-maurik-van-ron",
-    "title": "Книжки-картинки. Большой маленький друг",
+    "title": "Большой маленький друг",
     "from": "clever-knizhki-kartinki-bolshoy-malenkiy-drug-maurik-van-ron",
-    "to": "knizhki-kartinki-bolshoy-malenkiy-drug"
-  },
-  {
-    "id": "curated-clever-priklyucheniya-ezhulki-kak-ezhulka-i-ego-druzya-poverili-v-novogodnee-chudo-batler-m-kristina",
-    "title": "Приключения Ежульки. Как Ежулька и его друзья поверили в новогоднее чудо",
-    "from": "clever-priklyucheniya-ezhulki-kak-ezhulka-i-ego-druzya-poverili-v-novogodnee-chudo-batler-m-kristina",
-    "to": "priklyucheniya-ezhulki-kak-ezhulka-i-ego-druzya-poverili-v-novogodnee"
-  },
-  {
-    "id": "curated-clever-priklyucheniya-ezhulki-kak-ezhulka-i-ego-druzya-chut-novyy-god-ne-propustili-batler-m-kristina",
-    "title": "Приключения Ежульки. Как Ежулька и его друзья чуть Новый год не пропустили",
-    "from": "clever-priklyucheniya-ezhulki-kak-ezhulka-i-ego-druzya-chut-novyy-god-ne-propustili-batler-m-kristina",
-    "to": "priklyucheniya-ezhulki-kak-ezhulka-i-ego-druzya-chut-novyy-god-ne"
-  },
-  {
-    "id": "curated-clever-priklyucheniya-ezhulki-chto-stryaslos-pod-novyy-god-batler-m-kristina",
-    "title": "Приключения Ежульки. Что стряслось под Новый год?",
-    "from": "clever-priklyucheniya-ezhulki-chto-stryaslos-pod-novyy-god-batler-m-kristina",
-    "to": "priklyucheniya-ezhulki-chto-stryaslos-pod-novyy-god"
+    "to": "bolshoy-malenkiy-drug"
   },
   {
     "id": "curated-clever-priklyucheniya-ezhulki-kak-ezhulka-i-ego-druzya-spasli-novyy-god-batler-m-kristina",
@@ -8754,22 +8394,10 @@
     "to": "priklyucheniya-ezhulki-kak-ezhulka-i-ego-druzya-spasli-novyy-god"
   },
   {
-    "id": "curated-clever-priklyucheniya-ezhulki-kak-ezhulka-i-ego-druzya-pomogli-dedu-morozu-batler-m-kristina",
-    "title": "Приключения Ежульки. Как Ежулька и его друзья помогли Деду Морозу",
-    "from": "clever-priklyucheniya-ezhulki-kak-ezhulka-i-ego-druzya-pomogli-dedu-morozu-batler-m-kristina",
-    "to": "priklyucheniya-ezhulki-kak-ezhulka-i-ego-druzya-pomogli-dedu-morozu"
-  },
-  {
-    "id": "curated-clever-knizhki-kartinki-luchshaya-skazka-na-noch-dlya-zaychonka-korderoy-treysi",
-    "title": "Книжки-картинки. Лучшая сказка на ночь для Зайчонка",
-    "from": "clever-knizhki-kartinki-luchshaya-skazka-na-noch-dlya-zaychonka-korderoy-treysi",
-    "to": "knizhki-kartinki-luchshaya-skazka-na-noch-dlya-zaychonka"
-  },
-  {
     "id": "curated-clever-knizhki-kartinki-bratets-lis-i-volshebnyy-talisman-pryun-tibo",
-    "title": "Книжки-картинки. Братец лис и волшебный талисман",
+    "title": "Братец лис и волшебный талисман",
     "from": "clever-knizhki-kartinki-bratets-lis-i-volshebnyy-talisman-pryun-tibo",
-    "to": "knizhki-kartinki-bratets-lis-i-volshebnyy-talisman"
+    "to": "bratets-lis-i-volshebnyy-talisman"
   },
   {
     "id": "curated-clever-malenkiy-gruzovichok-gruzovichok-spasaet-novyy-god-uleva-elena",
@@ -8779,45 +8407,33 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-volshebnoe-pismo-dedu-morozu-uleva-elena",
-    "title": "Книжки-картинки. Волшебное письмо Деду Морозу",
+    "title": "Волшебное письмо Деду Морозу",
     "from": "clever-knizhki-kartinki-volshebnoe-pismo-dedu-morozu-uleva-elena",
-    "to": "knizhki-kartinki-volshebnoe-pismo-dedu-morozu"
+    "to": "volshebnoe-pismo-dedu-morozu"
   },
   {
     "id": "curated-clever-knizhki-kartinki-v-strane-snezhnyh-chudes-fridman-kler",
-    "title": "Книжки-картинки. В стране снежных чудес",
+    "title": "В стране снежных чудес",
     "from": "clever-knizhki-kartinki-v-strane-snezhnyh-chudes-fridman-kler",
-    "to": "knizhki-kartinki-v-strane-snezhnyh-chudes"
-  },
-  {
-    "id": "curated-clever-knizhki-kartinki-kak-medvezhonok-i-ego-druzya-nauchilis-miritsya-dzhons-stella-dzh",
-    "title": "Книжки-картинки. Как медвежонок и его друзья научились мириться",
-    "from": "clever-knizhki-kartinki-kak-medvezhonok-i-ego-druzya-nauchilis-miritsya-dzhons-stella-dzh",
-    "to": "knizhki-kartinki-kak-medvezhonok-i-ego-druzya-nauchilis-miritsya"
+    "to": "v-strane-snezhnyh-chudes"
   },
   {
     "id": "curated-clever-knizhki-kartinki-sonnye-skazki-na-novyy-god-feldman-elena",
-    "title": "Книжки-картинки. Сонные сказки на Новый год",
+    "title": "Сонные сказки на Новый год",
     "from": "clever-knizhki-kartinki-sonnye-skazki-na-novyy-god-feldman-elena",
-    "to": "knizhki-kartinki-sonnye-skazki-na-novyy-god"
-  },
-  {
-    "id": "curated-clever-knizhki-kartinki-schelkunchik-suslova-nelli-vyacheslavovna",
-    "title": "Книжки-картинки. Щелкунчик",
-    "from": "clever-knizhki-kartinki-schelkunchik-suslova-nelli-vyacheslavovna",
-    "to": "knizhki-kartinki-schelkunchik"
+    "to": "sonnye-skazki-na-novyy-god"
   },
   {
     "id": "curated-clever-priklyucheniya-ezhulki-myagkaya-oblozhka-kak-ezhulka-i-ego-druzya-poverili-v-novogodnee-chudo-batler-m-kristina",
-    "title": "Приключения Ежульки (мягкая обложка). Как Ежулька и его друзья поверили в новогоднее чудо",
+    "title": "Приключения Ежульки. Как Ежулька и его друзья поверили в новогоднее чудо",
     "from": "clever-priklyucheniya-ezhulki-myagkaya-oblozhka-kak-ezhulka-i-ego-druzya-poverili-v-novogodnee-chudo-batler-m-kristina",
-    "to": "priklyucheniya-ezhulki-myagkaya-oblozhka-kak-ezhulka-i-ego-druzya-2"
+    "to": "priklyucheniya-ezhulki-kak-ezhulka-i-ego-druzya-poverili-v-novogodnee"
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-schelkunchik-suslova-nelli-vyacheslavovna",
-    "title": "Книжки-картинки (мягкая обложка). Щелкунчик",
+    "title": "Щелкунчик",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-schelkunchik-suslova-nelli-vyacheslavovna",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-schelkunchik"
+    "to": "schelkunchik"
   },
   {
     "id": "curated-clever-skazka-na-noch-spokoynoy-nochi-pozharnaya-mashinka-mendes-nataliya",
@@ -8851,9 +8467,9 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-voshititelnyy-mister-kus-kus-feldman-elena",
-    "title": "Книжки-картинки (мягкая обложка). Восхитительный мистер Кусь-Кусь",
+    "title": "Восхитительный мистер Кусь-Кусь",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-voshititelnyy-mister-kus-kus-feldman-elena",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-voshititelnyy-mister-kus-kus"
+    "to": "voshititelnyy-mister-kus-kus"
   },
   {
     "id": "curated-clever-drakosha-zolotaya-kniga-skazok-shults-byanka",
@@ -8863,105 +8479,75 @@
   },
   {
     "id": "curated-clever-zolotaya-klassika-dlya-detey-schelkunchik-i-myshinyy-korol-gofman-ernst-teodor-amadey",
-    "title": "Золотая классика для детей. Щелкунчик и мышиный король",
+    "title": "Щелкунчик и мышиный король",
     "from": "clever-zolotaya-klassika-dlya-detey-schelkunchik-i-myshinyy-korol-gofman-ernst-teodor-amadey",
-    "to": "zolotaya-klassika-dlya-detey-schelkunchik-i-myshinyy-korol"
+    "to": "schelkunchik-i-myshinyy-korol"
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-ne-hochu-ne-budu-spat-ottenshleger-madlen",
-    "title": "Книжки-картинки (мягкая обложка). Не хочу, не буду спать",
+    "title": "Не хочу, не буду спать",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-ne-hochu-ne-budu-spat-ottenshleger-madlen",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-ne-hochu-ne-budu-spat"
+    "to": "ne-hochu-ne-budu-spat"
   },
   {
     "id": "curated-clever-priklyucheniya-ezhulki-myagkaya-oblozhka-kak-ezhulka-i-ego-druzya-chut-novyy-god-ne-propustili-batler-m-kristin",
-    "title": "Приключения Ежульки (мягкая обложка). Как Ежулька и его друзья чуть Новый год не пропустили",
+    "title": "Приключения Ежульки. Как Ежулька и его друзья чуть Новый год не пропустили",
     "from": "clever-priklyucheniya-ezhulki-myagkaya-oblozhka-kak-ezhulka-i-ego-druzya-chut-novyy-god-ne-propustili-batler-m-kristin",
-    "to": "priklyucheniya-ezhulki-myagkaya-oblozhka-kak-ezhulka-i-ego-druzya-chut"
+    "to": "priklyucheniya-ezhulki-kak-ezhulka-i-ego-druzya-chut-novyy-god-ne"
   },
   {
     "id": "curated-clever-priklyucheniya-ezhulki-myagkaya-oblozhka-chto-stryaslos-pod-novyy-god-batler-m-kristina",
-    "title": "Приключения Ежульки (мягкая обложка). Что стряслось под Новый год?",
+    "title": "Приключения Ежульки. Что стряслось под Новый год?",
     "from": "clever-priklyucheniya-ezhulki-myagkaya-oblozhka-chto-stryaslos-pod-novyy-god-batler-m-kristina",
-    "to": "priklyucheniya-ezhulki-myagkaya-oblozhka-chto-stryaslos-pod-novyy-god"
+    "to": "priklyucheniya-ezhulki-chto-stryaslos-pod-novyy-god"
   },
   {
     "id": "curated-clever-priklyucheniya-ezhulki-myagkaya-oblozhka-kak-ezhulka-i-ego-druzya-pomogli-dedu-morozu-batler-m-kristina",
-    "title": "Приключения Ежульки (мягкая обложка). Как Ежулька и его друзья помогли Деду Морозу",
+    "title": "Приключения Ежульки. Как Ежулька и его друзья помогли Деду Морозу",
     "from": "clever-priklyucheniya-ezhulki-myagkaya-oblozhka-kak-ezhulka-i-ego-druzya-pomogli-dedu-morozu-batler-m-kristina",
-    "to": "priklyucheniya-ezhulki-myagkaya-oblozhka-kak-ezhulka-i-ego-druzya"
-  },
-  {
-    "id": "curated-clever-priklyucheniya-ezhulki-myagkaya-oblozhka-kak-ezhulka-i-ego-druzya-spasli-novyy-god-batler-m-kristina",
-    "title": "Приключения Ежульки (мягкая обложка). Как Ежулька и его друзья спасли Новый год",
-    "from": "clever-priklyucheniya-ezhulki-myagkaya-oblozhka-kak-ezhulka-i-ego-druzya-spasli-novyy-god-batler-m-kristina",
-    "to": "priklyucheniya-ezhulki-myagkaya-oblozhka-kak-ezhulka-i-ego-druzya-3"
+    "to": "priklyucheniya-ezhulki-kak-ezhulka-i-ego-druzya-pomogli-dedu-morozu"
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-davay-na-spor-brauze-katalina",
-    "title": "Книжки-картинки (мягкая обложка). Давай на спор!",
+    "title": "Давай на спор!",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-davay-na-spor-brauze-katalina",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-davay-na-spor"
-  },
-  {
-    "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-bolshoy-malenkiy-drug-maurik-van-ron",
-    "title": "Книжки-картинки (мягкая обложка). Большой маленький друг",
-    "from": "clever-knizhki-kartinki-myagkaya-oblozhka-bolshoy-malenkiy-drug-maurik-van-ron",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-bolshoy-malenkiy-drug"
+    "to": "davay-na-spor"
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-kak-medvezhonok-i-ego-druzya-nauchilis-miritsya-dzhons-stella-dzh",
-    "title": "Книжки-картинки (мягкая обложка). Как медвежонок и его друзья научились мириться",
+    "title": "Как медвежонок и его друзья научились мириться",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-kak-medvezhonok-i-ego-druzya-nauchilis-miritsya-dzhons-stella-dzh",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-kak-medvezhonok-i-ego-druzya"
+    "to": "kak-medvezhonok-i-ego-druzya-nauchilis-miritsya"
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-luchshaya-skazka-na-noch-dlya-zaychonka-korderoy-treysi",
-    "title": "Книжки-картинки (мягкая обложка). Лучшая сказка на ночь для Зайчонка",
+    "title": "Лучшая сказка на ночь для Зайчонка",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-luchshaya-skazka-na-noch-dlya-zaychonka-korderoy-treysi",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-luchshaya-skazka-na-noch-dlya"
-  },
-  {
-    "id": "curated-clever-skazki-starogo-lesa-myagkaya-oblozhka-funduk-i-dobraya-osen-kampello-dzhuditta",
-    "title": "Сказки старого леса (мягкая обложка). Фундук и добрая осень",
-    "from": "clever-skazki-starogo-lesa-myagkaya-oblozhka-funduk-i-dobraya-osen-kampello-dzhuditta",
-    "to": "skazki-starogo-lesa-myagkaya-oblozhka-funduk-i-dobraya-osen"
-  },
-  {
-    "id": "curated-clever-skazki-starogo-lesa-myagkaya-oblozhka-progulka-po-lesu-kampello-dzhuditta",
-    "title": "Сказки старого леса (мягкая обложка). Прогулка по лесу",
-    "from": "clever-skazki-starogo-lesa-myagkaya-oblozhka-progulka-po-lesu-kampello-dzhuditta",
-    "to": "skazki-starogo-lesa-myagkaya-oblozhka-progulka-po-lesu"
-  },
-  {
-    "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-dom-gde-zhivut-knigi-bishop-poppi",
-    "title": "Книжки-картинки (мягкая обложка). Дом, где живут книги",
-    "from": "clever-knizhki-kartinki-myagkaya-oblozhka-dom-gde-zhivut-knigi-bishop-poppi",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-dom-gde-zhivut-knigi"
+    "to": "luchshaya-skazka-na-noch-dlya-zaychonka"
   },
   {
     "id": "curated-clever-priklyucheniya-ezhulki-myagkaya-oblozhka-samyy-prekryasnyy-den-batler-m-kristina",
-    "title": "Приключения Ежульки (мягкая обложка). Самый преКРЯсный день",
+    "title": "Приключения Ежульки. Самый преКРЯсный день",
     "from": "clever-priklyucheniya-ezhulki-myagkaya-oblozhka-samyy-prekryasnyy-den-batler-m-kristina",
-    "to": "priklyucheniya-ezhulki-myagkaya-oblozhka-samyy-prekryasnyy-den"
+    "to": "priklyucheniya-ezhulki-samyy-prekryasnyy-den"
   },
   {
     "id": "curated-clever-priklyucheniya-ezhulki-myagkaya-oblozhka-samaya-zvezdnaya-noch-batler-m-kristina",
-    "title": "Приключения Ежульки (мягкая обложка). Самая звёздная ночь",
+    "title": "Приключения Ежульки. Самая звёздная ночь",
     "from": "clever-priklyucheniya-ezhulki-myagkaya-oblozhka-samaya-zvezdnaya-noch-batler-m-kristina",
-    "to": "priklyucheniya-ezhulki-myagkaya-oblozhka-samaya-zvezdnaya-noch"
+    "to": "priklyucheniya-ezhulki-samaya-zvezdnaya-noch"
   },
   {
     "id": "curated-clever-bolshaya-skazochnaya-seriya-novyy-god-skazki-i-legendy-narodov-mira-uleva-elena",
-    "title": "Большая сказочная серия. Новый год. Сказки и легенды народов мира",
+    "title": "Новый год. Сказки и легенды народов мира",
     "from": "clever-bolshaya-skazochnaya-seriya-novyy-god-skazki-i-legendy-narodov-mira-uleva-elena",
-    "to": "bolshaya-skazochnaya-seriya-novyy-god-skazki-i-legendy-narodov-mira"
+    "to": "novyy-god-skazki-i-legendy-narodov-mira"
   },
   {
     "id": "curated-clever-clever-chtenie-dinozavry-detektivy-delo-kopchenoy-skumbrii-lisachenko-aleksey",
-    "title": "CLEVER-чтение. Динозавры-детективы. Дело копчёной скумбрии",
+    "title": "Динозавры-детективы. Дело копчёной скумбрии",
     "from": "clever-clever-chtenie-dinozavry-detektivy-delo-kopchenoy-skumbrii-lisachenko-aleksey",
-    "to": "clever-chtenie-dinozavry-detektivy-delo-kopchenoy-skumbrii"
+    "to": "dinozavry-detektivy-delo-kopchenoy-skumbrii"
   },
   {
     "id": "curated-clever-skazki-starogo-lesa-progulka-po-lesu-kampello-dzhuditta",
@@ -9013,9 +8599,9 @@
   },
   {
     "id": "curated-clever-bolshaya-skazochnaya-seriya-bolshaya-kniga-novogodnih-skazok-so-vsego-sveta-uleva-elena",
-    "title": "Большая сказочная серия. Большая книга новогодних сказок со всего света",
+    "title": "Большая книга новогодних сказок со всего света",
     "from": "clever-bolshaya-skazochnaya-seriya-bolshaya-kniga-novogodnih-skazok-so-vsego-sveta-uleva-elena",
-    "to": "bolshaya-skazochnaya-seriya-bolshaya-kniga-novogodnih-skazok-so-vsego"
+    "to": "bolshaya-kniga-novogodnih-skazok-so-vsego-sveta"
   },
   {
     "id": "curated-clever-myaukis-myaukis-priklyucheniya-vedminogo-kota-de-evan-alba-dominges-ksabe",
@@ -9025,33 +8611,21 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-maks-i-lunnyy-bob-skotton-rob",
-    "title": "Книжки-картинки (мягкая обложка). Макс и Лунный Боб",
+    "title": "Макс и Лунный Боб",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-maks-i-lunnyy-bob-skotton-rob",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-maks-i-lunnyy-bob"
-  },
-  {
-    "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-ty-dlya-menya-ves-mir-salzano-tammi",
-    "title": "Книжки-картинки (мягкая обложка). Ты для меня весь мир!",
-    "from": "clever-knizhki-kartinki-myagkaya-oblozhka-ty-dlya-menya-ves-mir-salzano-tammi",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-ty-dlya-menya-ves-mir"
-  },
-  {
-    "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-kak-medved-i-svinka-uchilis-delitsya-mersmeyer-ulla",
-    "title": "Книжки-картинки (мягкая обложка). Как медведь и свинка учились делиться",
-    "from": "clever-knizhki-kartinki-myagkaya-oblozhka-kak-medved-i-svinka-uchilis-delitsya-mersmeyer-ulla",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-kak-medved-i-svinka-uchilis-delitsya"
+    "to": "maks-i-lunnyy-bob"
   },
   {
     "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-kak-medved-i-svinka-podruzhilis-mersmeyer-ulla",
-    "title": "Книжки-картинки (мягкая обложка). Как медведь и свинка подружились",
+    "title": "Как медведь и свинка подружились",
     "from": "clever-knizhki-kartinki-myagkaya-oblozhka-kak-medved-i-svinka-podruzhilis-mersmeyer-ulla",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-kak-medved-i-svinka-podruzhilis"
+    "to": "kak-medved-i-svinka-podruzhilis"
   },
   {
     "id": "curated-clever-knizhki-kartinki-ezhik-sladkih-snov-uleva-elena",
-    "title": "Книжки-картинки. Ёжик, сладких снов!",
+    "title": "Ёжик, сладких снов!",
     "from": "clever-knizhki-kartinki-ezhik-sladkih-snov-uleva-elena",
-    "to": "knizhki-kartinki-ezhik-sladkih-snov"
+    "to": "ezhik-sladkih-snov"
   },
   {
     "id": "curated-clever-malenkiy-gruzovichok-gruzovichok-speshit-na-pomosch-uleva-elena",
@@ -9067,9 +8641,9 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-dom-gde-zhivut-knigi-bishop-poppi",
-    "title": "Книжки-картинки. Дом, где живут книги",
+    "title": "Дом, где живут книги",
     "from": "clever-knizhki-kartinki-dom-gde-zhivut-knigi-bishop-poppi",
-    "to": "knizhki-kartinki-dom-gde-zhivut-knigi"
+    "to": "dom-gde-zhivut-knigi"
   },
   {
     "id": "curated-clever-sunduchok-semeynyh-skazok-ya-hochu-k-mame-korderoy-treysi",
@@ -9084,22 +8658,10 @@
     "to": "sunduchok-semeynyh-skazok-ya-hochu-k-pape"
   },
   {
-    "id": "curated-clever-priklyucheniya-ezhulki-samaya-zvezdnaya-noch-batler-m-kristina",
-    "title": "Приключения Ежульки. Самая звёздная ночь",
-    "from": "clever-priklyucheniya-ezhulki-samaya-zvezdnaya-noch-batler-m-kristina",
-    "to": "priklyucheniya-ezhulki-samaya-zvezdnaya-noch"
-  },
-  {
-    "id": "curated-clever-priklyucheniya-ezhulki-samyy-prekryasnyy-den-batler-m-kristina",
-    "title": "Приключения Ежульки. Самый преКРЯсный день",
-    "from": "clever-priklyucheniya-ezhulki-samyy-prekryasnyy-den-batler-m-kristina",
-    "to": "priklyucheniya-ezhulki-samyy-prekryasnyy-den"
-  },
-  {
     "id": "curated-clever-knizhki-kartinki-vedmochka-violetta-shalosti-i-zakoldovannyy-sup-roze-barbara",
-    "title": "Книжки-картинки. Ведьмочка Виолетта, шалости и заколдованный суп",
+    "title": "Ведьмочка Виолетта, шалости и заколдованный суп",
     "from": "clever-knizhki-kartinki-vedmochka-violetta-shalosti-i-zakoldovannyy-sup-roze-barbara",
-    "to": "knizhki-kartinki-vedmochka-violetta-shalosti-i-zakoldovannyy-sup"
+    "to": "vedmochka-violetta-shalosti-i-zakoldovannyy-sup"
   },
   {
     "id": "curated-clever-strashno-interesnye-priklyucheniya-po-sledam-privideniya-koltovskova-anastasiya",
@@ -9109,45 +8671,45 @@
   },
   {
     "id": "curated-clever-bolshaya-skazochnaya-seriya-bolshaya-kniga-appetitnyh-skazok-uleva-elena",
-    "title": "Большая сказочная серия. Большая книга аппетитных сказок",
+    "title": "Большая книга аппетитных сказок",
     "from": "clever-bolshaya-skazochnaya-seriya-bolshaya-kniga-appetitnyh-skazok-uleva-elena",
-    "to": "bolshaya-skazochnaya-seriya-bolshaya-kniga-appetitnyh-skazok"
+    "to": "bolshaya-kniga-appetitnyh-skazok"
   },
   {
     "id": "curated-clever-knizhki-kartinki-schastlivaya-zvezda-batler-m-kristina",
-    "title": "Книжки-картинки. Счастливая звезда",
+    "title": "Счастливая звезда",
     "from": "clever-knizhki-kartinki-schastlivaya-zvezda-batler-m-kristina",
-    "to": "knizhki-kartinki-schastlivaya-zvezda"
+    "to": "schastlivaya-zvezda"
   },
   {
     "id": "curated-clever-knizhki-kartinki-bratets-lis-i-bolshoy-perepoloh-pryun-tibo",
-    "title": "Книжки-картинки. Братец Лис и большой переполох",
+    "title": "Братец Лис и большой переполох",
     "from": "clever-knizhki-kartinki-bratets-lis-i-bolshoy-perepoloh-pryun-tibo",
-    "to": "knizhki-kartinki-bratets-lis-i-bolshoy-perepoloh"
+    "to": "bratets-lis-i-bolshoy-perepoloh"
   },
   {
     "id": "curated-clever-knizhki-kartinki-bratets-lis-i-novyy-drug-pryun-tibo",
-    "title": "Книжки-картинки. Братец Лис и новый друг",
+    "title": "Братец Лис и новый друг",
     "from": "clever-knizhki-kartinki-bratets-lis-i-novyy-drug-pryun-tibo",
-    "to": "knizhki-kartinki-bratets-lis-i-novyy-drug"
+    "to": "bratets-lis-i-novyy-drug"
   },
   {
     "id": "curated-clever-knizhki-kartinki-sekret-hrabrogo-medvezhonka-chyu-syuzanna",
-    "title": "Книжки-картинки. Секрет храброго медвежонка",
+    "title": "Секрет храброго медвежонка",
     "from": "clever-knizhki-kartinki-sekret-hrabrogo-medvezhonka-chyu-syuzanna",
-    "to": "knizhki-kartinki-sekret-hrabrogo-medvezhonka"
+    "to": "sekret-hrabrogo-medvezhonka"
   },
   {
     "id": "curated-clever-knizhki-kartinki-ty-dlya-menya-ves-mir-salzano-tammi",
-    "title": "Книжки-картинки. Ты для меня весь мир!",
+    "title": "Ты для меня весь мир!",
     "from": "clever-knizhki-kartinki-ty-dlya-menya-ves-mir-salzano-tammi",
-    "to": "knizhki-kartinki-ty-dlya-menya-ves-mir"
+    "to": "ty-dlya-menya-ves-mir"
   },
   {
     "id": "curated-clever-knizhki-kartinki-eto-moe-kordeyroy-treysi",
-    "title": "Книжки-картинки. Это моё!",
+    "title": "Это моё!",
     "from": "clever-knizhki-kartinki-eto-moe-kordeyroy-treysi",
-    "to": "knizhki-kartinki-eto-moe"
+    "to": "eto-moe"
   },
   {
     "id": "curated-clever-istoriya-pobedy-ulitsa-mladshego-syna-kassil-lev",
@@ -9210,28 +8772,16 @@
     "to": "volshebnye-spasateli-volshebnye-spasateli-i-buhta-cherepa"
   },
   {
-    "id": "curated-clever-knizhki-kartinki-kak-medved-i-svinka-podruzhilis-mersmeyer-ulla",
-    "title": "Книжки-картинки. Как Медведь и Свинка подружились",
-    "from": "clever-knizhki-kartinki-kak-medved-i-svinka-podruzhilis-mersmeyer-ulla",
-    "to": "knizhki-kartinki-kak-medved-i-svinka-podruzhilis"
-  },
-  {
     "id": "curated-clever-knizhki-kartinki-kak-medved-i-svinka-uchilis-delitsya-mersmeyer-ulla",
-    "title": "Книжки-картинки. Как Медведь и Свинка учились делиться",
+    "title": "Как Медведь и Свинка учились делиться",
     "from": "clever-knizhki-kartinki-kak-medved-i-svinka-uchilis-delitsya-mersmeyer-ulla",
-    "to": "knizhki-kartinki-kak-medved-i-svinka-uchilis-delitsya"
+    "to": "kak-medved-i-svinka-uchilis-delitsya"
   },
   {
     "id": "curated-clever-volshebnyy-edinorog-tayna-zacharovannogo-zerkala-grimm-sandra",
     "title": "Волшебный единорог. Тайна зачарованного зеркала",
     "from": "clever-volshebnyy-edinorog-tayna-zacharovannogo-zerkala-grimm-sandra",
     "to": "volshebnyy-edinorog-tayna-zacharovannogo-zerkala"
-  },
-  {
-    "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-vedmochka-violetta-shalosti-i-zakoldovannyy-sup-roze-barbara",
-    "title": "Книжки-картинки (мягкая обложка). Ведьмочка Виолетта, шалости и заколдованный суп",
-    "from": "clever-knizhki-kartinki-myagkaya-oblozhka-vedmochka-violetta-shalosti-i-zakoldovannyy-sup-roze-barbara",
-    "to": "knizhki-kartinki-myagkaya-oblozhka-vedmochka-violetta-shalosti-i"
   },
   {
     "id": "curated-clever-malenkiy-musorovoz-malysh-musorovoz-ne-hochet-spat-vesova-yuliya",
@@ -9247,9 +8797,9 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-chudische-kapitan-i-rozovyy-kit-voytsehovskiy-boris",
-    "title": "Книжки-картинки. Чудище, капитан и розовый кит",
+    "title": "Чудище, капитан и розовый кит",
     "from": "clever-knizhki-kartinki-chudische-kapitan-i-rozovyy-kit-voytsehovskiy-boris",
-    "to": "knizhki-kartinki-chudische-kapitan-i-rozovyy-kit"
+    "to": "chudische-kapitan-i-rozovyy-kit"
   },
   {
     "id": "curated-clever-dedushka-titanik-moy-dedushka-titanik-luchshaya-komanda-falzar",
@@ -9259,9 +8809,9 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-pochemu-serdit-manul-feldman-elena",
-    "title": "Книжки-картинки. Почему сердит манул?",
+    "title": "Почему сердит манул?",
     "from": "clever-knizhki-kartinki-pochemu-serdit-manul-feldman-elena",
-    "to": "knizhki-kartinki-pochemu-serdit-manul"
+    "to": "pochemu-serdit-manul"
   },
   {
     "id": "curated-clever-serdtse-monstra-ohota-za-tenyu-byuhel-zimak",
@@ -9283,9 +8833,9 @@
   },
   {
     "id": "curated-clever-bolshaya-skazochnaya-seriya-bolshaya-kniga-skazok-pro-druzhbu-uleva-elena",
-    "title": "Большая сказочная серия. Большая книга сказок про дружбу",
+    "title": "Большая книга сказок про дружбу",
     "from": "clever-bolshaya-skazochnaya-seriya-bolshaya-kniga-skazok-pro-druzhbu-uleva-elena",
-    "to": "bolshaya-skazochnaya-seriya-bolshaya-kniga-skazok-pro-druzhbu"
+    "to": "bolshaya-kniga-skazok-pro-druzhbu"
   },
   {
     "id": "curated-clever-poleznye-skazki-skazki-pro-poleznye-privychki-minaeva-katya",
@@ -9349,9 +8899,9 @@
   },
   {
     "id": "curated-clever-clever-chtenie-supershkola-dlya-zverey-tsilgens-gerlis",
-    "title": "CLEVER-чтение. Супершкола для зверей",
+    "title": "Супершкола для зверей",
     "from": "clever-clever-chtenie-supershkola-dlya-zverey-tsilgens-gerlis",
-    "to": "clever-chtenie-supershkola-dlya-zverey"
+    "to": "supershkola-dlya-zverey"
   },
   {
     "id": "curated-clever-detskiy-detektiv-letayuschee-byuro-nahodok-nistrat-angelika",
@@ -9385,9 +8935,9 @@
   },
   {
     "id": "curated-clever-clever-chtenie-nakormi-rychaschego-medvedya-bolshaya-kniga-priklyucheniy-anny-i-papy-ottenshleger-madlen",
-    "title": "CLEVER-чтение. Накорми рычащего медведя. Большая книга приключений Анны и папы",
+    "title": "Накорми рычащего медведя. Большая книга приключений Анны и папы",
     "from": "clever-clever-chtenie-nakormi-rychaschego-medvedya-bolshaya-kniga-priklyucheniy-anny-i-papy-ottenshleger-madlen",
-    "to": "clever-chtenie-nakormi-rychaschego-medvedya-bolshaya-kniga"
+    "to": "nakormi-rychaschego-medvedya-bolshaya-kniga-priklyucheniy-anny-i-papy"
   },
   {
     "id": "curated-clever-tayny-muzeya-voskovyh-figur-delo-o-propavshey-koroleve-fogel-fon-mayya",
@@ -9397,9 +8947,9 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-pora-na-gorshok-korderoy-treysi",
-    "title": "Книжки-картинки. Пора на горшок!",
+    "title": "Пора на горшок!",
     "from": "clever-knizhki-kartinki-pora-na-gorshok-korderoy-treysi",
-    "to": "knizhki-kartinki-pora-na-gorshok"
+    "to": "pora-na-gorshok"
   },
   {
     "id": "curated-clever-komiks-sestry-kolduni-magiya-prevrascheniya-piko-tom",
@@ -9421,9 +8971,9 @@
   },
   {
     "id": "curated-clever-bolshaya-skazochnaya-seriya-bolshaya-kniga-skazok-pro-strahi-uleva-elena",
-    "title": "Большая сказочная серия. Большая книга сказок про страхи",
+    "title": "Большая книга сказок про страхи",
     "from": "clever-bolshaya-skazochnaya-seriya-bolshaya-kniga-skazok-pro-strahi-uleva-elena",
-    "to": "bolshaya-skazochnaya-seriya-bolshaya-kniga-skazok-pro-strahi"
+    "to": "bolshaya-kniga-skazok-pro-strahi"
   },
   {
     "id": "curated-clever-oblachnye-poni-tayna-zacharovannogo-zamka-roze-barbara",
@@ -9475,9 +9025,9 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-moy-lyubimyy-medvezhonok-makgi-marni",
-    "title": "Книжки-картинки. Мой любимый медвежонок",
+    "title": "Мой любимый медвежонок",
     "from": "clever-knizhki-kartinki-moy-lyubimyy-medvezhonok-makgi-marni",
-    "to": "knizhki-kartinki-moy-lyubimyy-medvezhonok"
+    "to": "moy-lyubimyy-medvezhonok"
   },
   {
     "id": "curated-clever-malenkiy-musorovoz-malysh-musorovoz-boitsya-temnoty-vesova-yuliya",
@@ -9511,15 +9061,15 @@
   },
   {
     "id": "curated-clever-clever-chtenie-dinozavry-detektivy-v-poiskah-zateryannogo-goroda-lisachenko-aleksey",
-    "title": "CLEVER-чтение. Динозавры-детективы. В поисках затерянного города",
+    "title": "Динозавры-детективы. В поисках затерянного города",
     "from": "clever-clever-chtenie-dinozavry-detektivy-v-poiskah-zateryannogo-goroda-lisachenko-aleksey",
-    "to": "clever-chtenie-dinozavry-detektivy-v-poiskah-zateryannogo-goroda"
+    "to": "dinozavry-detektivy-v-poiskah-zateryannogo-goroda"
   },
   {
     "id": "curated-clever-knizhki-kartinki-detskiy-sad-dlya-zveryat-vesova-yuliya",
-    "title": "Книжки-картинки. Детский сад для зверят",
+    "title": "Детский сад для зверят",
     "from": "clever-knizhki-kartinki-detskiy-sad-dlya-zveryat-vesova-yuliya",
-    "to": "knizhki-kartinki-detskiy-sad-dlya-zveryat"
+    "to": "detskiy-sad-dlya-zveryat"
   },
   {
     "id": "curated-clever-priklyucheniya-hameleona-ignata-hameleon-ignat-i-neveroyatnaya-grusha-uleva-elena",
@@ -9529,9 +9079,9 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-pochitay-so-mnoy-malysh-emerson-perri",
-    "title": "Книжки-картинки. Почитай со мной, малыш!",
+    "title": "Почитай со мной, малыш!",
     "from": "clever-knizhki-kartinki-pochitay-so-mnoy-malysh-emerson-perri",
-    "to": "knizhki-kartinki-pochitay-so-mnoy-malysh"
+    "to": "pochitay-so-mnoy-malysh"
   },
   {
     "id": "curated-clever-tayny-muzeya-voskovyh-figur-sekretnaya-missiya-drakuly-fogel-fon-mayya",
@@ -9541,9 +9091,9 @@
   },
   {
     "id": "curated-clever-clever-chtenie-zimnie-chudesa-v-kedrovom-lesu-hachaturova-anastasiya",
-    "title": "CLEVER-чтение. Зимние чудеса в кедровом лесу",
+    "title": "Зимние чудеса в кедровом лесу",
     "from": "clever-clever-chtenie-zimnie-chudesa-v-kedrovom-lesu-hachaturova-anastasiya",
-    "to": "clever-chtenie-zimnie-chudesa-v-kedrovom-lesu"
+    "to": "zimnie-chudesa-v-kedrovom-lesu"
   },
   {
     "id": "curated-clever-lyubimye-skazki-bolshaya-kniga-skazok-kollektiv-avtorov-emmerson-hiks-dzhenis",
@@ -9553,15 +9103,15 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-kto-zevnul-tot-proigral-shyuttse-andrea",
-    "title": "Книжки-картинки. Кто зевнул, тот проиграл!",
+    "title": "Кто зевнул, тот проиграл!",
     "from": "clever-knizhki-kartinki-kto-zevnul-tot-proigral-shyuttse-andrea",
-    "to": "knizhki-kartinki-kto-zevnul-tot-proigral"
+    "to": "kto-zevnul-tot-proigral"
   },
   {
     "id": "curated-clever-knizhki-kartinki-moe-novogodnee-chudo-maurik-van-ron",
-    "title": "Книжки-картинки. Моё новогоднее чудо",
+    "title": "Моё новогоднее чудо",
     "from": "clever-knizhki-kartinki-moe-novogodnee-chudo-maurik-van-ron",
-    "to": "knizhki-kartinki-moe-novogodnee-chudo"
+    "to": "moe-novogodnee-chudo"
   },
   {
     "id": "curated-clever-pushistye-istorii-schenok-druzhok-ischet-druzey-uleva-elena",
@@ -9583,15 +9133,15 @@
   },
   {
     "id": "curated-clever-clever-chtenie-bolshoy-perepoloh-ili-kak-dovesti-babushek-do-belogo-kaleniya-marsi-kristina",
-    "title": "CLEVER-чтение. Большой переполох, или Как довести бабушек до белого каления",
+    "title": "Большой переполох, или Как довести бабушек до белого каления",
     "from": "clever-clever-chtenie-bolshoy-perepoloh-ili-kak-dovesti-babushek-do-belogo-kaleniya-marsi-kristina",
-    "to": "clever-chtenie-bolshoy-perepoloh-ili-kak-dovesti-babushek-do-belogo"
+    "to": "bolshoy-perepoloh-ili-kak-dovesti-babushek-do-belogo-kaleniya"
   },
   {
     "id": "curated-clever-bolshaya-skazochnaya-seriya-bolshaya-kniga-volshebnyh-skazok-uleva-elena",
-    "title": "Большая сказочная серия. Большая книга волшебных сказок",
+    "title": "Большая книга волшебных сказок",
     "from": "clever-bolshaya-skazochnaya-seriya-bolshaya-kniga-volshebnyh-skazok-uleva-elena",
-    "to": "bolshaya-skazochnaya-seriya-bolshaya-kniga-volshebnyh-skazok"
+    "to": "bolshaya-kniga-volshebnyh-skazok"
   },
   {
     "id": "curated-clever-skazki-dlya-detey-moy-skazochnyy-novyy-god-rusinova-evgeniya",
@@ -9613,27 +9163,27 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-samyy-luchshiy-drug-landa-norbert",
-    "title": "Книжки-картинки. Самый лучший друг!",
+    "title": "Самый лучший друг!",
     "from": "clever-knizhki-kartinki-samyy-luchshiy-drug-landa-norbert",
-    "to": "knizhki-kartinki-samyy-luchshiy-drug-norbert"
+    "to": "samyy-luchshiy-drug-landa"
   },
   {
     "id": "curated-clever-knizhki-kartinki-kak-tyapa-i-lyapa-vstrechali-novyy-god-noydert-tsee",
-    "title": "Книжки-картинки. Как Тяпа и Ляпа встречали Новый год",
+    "title": "Как Тяпа и Ляпа встречали Новый год",
     "from": "clever-knizhki-kartinki-kak-tyapa-i-lyapa-vstrechali-novyy-god-noydert-tsee",
-    "to": "knizhki-kartinki-kak-tyapa-i-lyapa-vstrechali-novyy-god"
+    "to": "kak-tyapa-i-lyapa-vstrechali-novyy-god"
   },
   {
     "id": "curated-clever-semeynye-skazki-knizhki-kartinki-samaya-luchshaya-mama-na-svete-uleva-elena",
-    "title": "Семейные сказки. Книжки-картинки. Самая лучшая мама на свете",
+    "title": "Самая лучшая мама на свете",
     "from": "clever-semeynye-skazki-knizhki-kartinki-samaya-luchshaya-mama-na-svete-uleva-elena",
-    "to": "semeynye-skazki-knizhki-kartinki-samaya-luchshaya-mama-na-svete"
+    "to": "samaya-luchshaya-mama-na-svete"
   },
   {
     "id": "curated-clever-semeynye-skazki-knizhki-kartinki-samyy-luchshiy-papa-na-svete-uleva-elena",
-    "title": "Семейные сказки. Книжки-картинки. Самый лучший папа на свете",
+    "title": "Самый лучший папа на свете",
     "from": "clever-semeynye-skazki-knizhki-kartinki-samyy-luchshiy-papa-na-svete-uleva-elena",
-    "to": "semeynye-skazki-knizhki-kartinki-samyy-luchshiy-papa-na-svete"
+    "to": "samyy-luchshiy-papa-na-svete"
   },
   {
     "id": "curated-clever-kollektsiya-pushistyh-istoriy-gav-tri-istorii-pro-schenyat-uleva-elena",
@@ -9649,9 +9199,9 @@
   },
   {
     "id": "curated-clever-clever-chtenie-milla-i-mini-mamontenok-nahodka-na-klubnichnoy-gryadke-fabish-aleksandra",
-    "title": "CLEVER-чтение. Милла и мини-мамонтёнок. Находка на клубничной грядке",
+    "title": "Милла и мини-мамонтёнок. Находка на клубничной грядке",
     "from": "clever-clever-chtenie-milla-i-mini-mamontenok-nahodka-na-klubnichnoy-gryadke-fabish-aleksandra",
-    "to": "clever-chtenie-milla-i-mini-mamontenok-nahodka-na-klubnichnoy-gryadke"
+    "to": "milla-i-mini-mamontenok-nahodka-na-klubnichnoy-gryadke"
   },
   {
     "id": "curated-clever-semeynye-skazki-knizhki-kartonki-podarok-dlya-kotenka-uleva-elena",
@@ -9673,9 +9223,9 @@
   },
   {
     "id": "curated-clever-skazki-dlya-malyshey-knizhki-kartonki-krasnaya-shapochka-perro-sharl",
-    "title": "Сказки для малышей. Книжки-картонки. Красная Шапочка",
+    "title": "Красная Шапочка",
     "from": "clever-skazki-dlya-malyshey-knizhki-kartonki-krasnaya-shapochka-perro-sharl",
-    "to": "skazki-dlya-malyshey-knizhki-kartonki-krasnaya-shapochka"
+    "to": "krasnaya-shapochka"
   },
   {
     "id": "curated-clever-knizhki-kartonki-zima-v-lesu-lippa-henrike",
@@ -9709,9 +9259,9 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-samaya-krasivaya-elka-na-svete-zorzen-silven",
-    "title": "Книжки-картинки. Самая красивая ёлка на свете",
+    "title": "Самая красивая ёлка на свете",
     "from": "clever-knizhki-kartinki-samaya-krasivaya-elka-na-svete-zorzen-silven",
-    "to": "knizhki-kartinki-samaya-krasivaya-elka-na-svete"
+    "to": "samaya-krasivaya-elka-na-svete"
   },
   {
     "id": "curated-clever-stihi-dlya-malyshey-novyy-god-v-lyubimoy-skazke-sbornik-stihov-maslina-mariya",
@@ -9733,9 +9283,9 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-vorchlivyy-medved-i-novyy-god-mauder-katarina",
-    "title": "Книжки-картинки. Ворчливый медведь и Новый год",
+    "title": "Ворчливый медведь и Новый год",
     "from": "clever-knizhki-kartinki-vorchlivyy-medved-i-novyy-god-mauder-katarina",
-    "to": "knizhki-kartinki-vorchlivyy-medved-i-novyy-god"
+    "to": "vorchlivyy-medved-i-novyy-god"
   },
   {
     "id": "curated-clever-malenkiy-musorovoz-sborniki-skazok-malysh-musorovoz-veselye-priklyucheniya-vesova-yuliya",
@@ -9751,9 +9301,9 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-samaya-luchshaya-elochka-chapmen-dzheyn",
-    "title": "Книжки-картинки. Самая лучшая ёлочка",
+    "title": "Самая лучшая ёлочка",
     "from": "clever-knizhki-kartinki-samaya-luchshaya-elochka-chapmen-dzheyn",
-    "to": "knizhki-kartinki-samaya-luchshaya-elochka"
+    "to": "samaya-luchshaya-elochka"
   },
   {
     "id": "curated-clever-skazki-dlya-vnuchat-babushkiny-skazki-na-novyy-god-amo-karin-mari",
@@ -9769,9 +9319,9 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-emma-i-kot-istoriya-odnoy-druzhby-krosbi-feyroll-mardzhori",
-    "title": "Книжки-картинки. Эмма и кот. История одной дружбы",
+    "title": "Эмма и кот. История одной дружбы",
     "from": "clever-knizhki-kartinki-emma-i-kot-istoriya-odnoy-druzhby-krosbi-feyroll-mardzhori",
-    "to": "knizhki-kartinki-emma-i-kot-istoriya-odnoy-druzhby"
+    "to": "emma-i-kot-istoriya-odnoy-druzhby"
   },
   {
     "id": "curated-clever-skazki-volshebnogo-lesa-novogodnie-skazki-uleva-elena",
@@ -9841,21 +9391,21 @@
   },
   {
     "id": "curated-clever-semeynye-skazki-knizhki-kartinki-samyy-luchshiy-dedushka-na-svete-uleva-elena",
-    "title": "Семейные сказки. Книжки-картинки. Самый лучший дедушка на свете",
+    "title": "Самый лучший дедушка на свете",
     "from": "clever-semeynye-skazki-knizhki-kartinki-samyy-luchshiy-dedushka-na-svete-uleva-elena",
-    "to": "semeynye-skazki-knizhki-kartinki-samyy-luchshiy-dedushka-na-svete"
+    "to": "samyy-luchshiy-dedushka-na-svete"
   },
   {
     "id": "curated-clever-semeynye-skazki-knizhki-kartinki-samaya-luchshaya-babushka-na-svete-uleva-elena",
-    "title": "Семейные сказки. Книжки-картинки. Самая лучшая бабушка на свете",
+    "title": "Самая лучшая бабушка на свете",
     "from": "clever-semeynye-skazki-knizhki-kartinki-samaya-luchshaya-babushka-na-svete-uleva-elena",
-    "to": "semeynye-skazki-knizhki-kartinki-samaya-luchshaya-babushka-na-svete"
+    "to": "samaya-luchshaya-babushka-na-svete"
   },
   {
     "id": "curated-clever-semeynye-skazki-knizhki-kartinki-mama-vsegda-ryadom-uleva-elena",
-    "title": "Семейные сказки. Книжки-картинки. Мама всегда рядом",
+    "title": "Мама всегда рядом",
     "from": "clever-semeynye-skazki-knizhki-kartinki-mama-vsegda-ryadom-uleva-elena",
-    "to": "semeynye-skazki-knizhki-kartinki-mama-vsegda-ryadom"
+    "to": "mama-vsegda-ryadom"
   },
   {
     "id": "curated-clever-skazki-obnimashki-skazki-o-druzhnoy-seme-uleva-elena",
@@ -9877,9 +9427,9 @@
   },
   {
     "id": "curated-clever-clever-chtenie-doktor-medus-i-sekret-pterozavra-annette-hertsog",
-    "title": "CLEVER-чтение. Доктор Мёдус и секрет птерозавра",
+    "title": "Доктор Мёдус и секрет птерозавра",
     "from": "clever-clever-chtenie-doktor-medus-i-sekret-pterozavra-annette-hertsog",
-    "to": "clever-chtenie-doktor-medus-i-sekret-pterozavra"
+    "to": "doktor-medus-i-sekret-pterozavra"
   },
   {
     "id": "curated-clever-ya-rastu-vmeste-s-maksom-maks-idet-na-gorshok-tilman-kristian",
@@ -9895,15 +9445,15 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-kto-sel-moe-pechene-astner-lyusi",
-    "title": "Книжки-картинки. Кто съел моё печенье?",
+    "title": "Кто съел моё печенье?",
     "from": "clever-knizhki-kartinki-kto-sel-moe-pechene-astner-lyusi",
-    "to": "knizhki-kartinki-kto-sel-moe-pechene"
+    "to": "kto-sel-moe-pechene"
   },
   {
     "id": "curated-clever-knizhki-kartinki-ya-vsegda-budu-ryadom-s-toboy-konroy-kelli",
-    "title": "Книжки-картинки. Я всегда буду рядом с тобой",
+    "title": "Я всегда буду рядом с тобой",
     "from": "clever-knizhki-kartinki-ya-vsegda-budu-ryadom-s-toboy-konroy-kelli",
-    "to": "knizhki-kartinki-ya-vsegda-budu-ryadom-s-toboy"
+    "to": "ya-vsegda-budu-ryadom-s-toboy"
   },
   {
     "id": "curated-clever-ya-rastu-vmeste-s-maksom-maks-idet-v-detskiy-sad-tilman-kristian",
@@ -9913,15 +9463,15 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-sonnyy-avtobus-nyuson-karl",
-    "title": "Книжки-картинки. Сонный автобус",
+    "title": "Сонный автобус",
     "from": "clever-knizhki-kartinki-sonnyy-avtobus-nyuson-karl",
-    "to": "knizhki-kartinki-sonnyy-avtobus"
+    "to": "sonnyy-avtobus"
   },
   {
     "id": "curated-clever-knizhki-kartinki-sladkih-snov-moy-malysh-dzhordan-leyk-dzhoy",
-    "title": "Книжки-картинки. Сладких снов, мой малыш!",
+    "title": "Сладких снов, мой малыш!",
     "from": "clever-knizhki-kartinki-sladkih-snov-moy-malysh-dzhordan-leyk-dzhoy",
-    "to": "knizhki-kartinki-sladkih-snov-moy-malysh"
+    "to": "sladkih-snov-moy-malysh"
   },
   {
     "id": "curated-clever-divnomorskie-syschiki-tayna-ischeznuvshey-statuetki-belyaeva-marina",
@@ -9949,27 +9499,27 @@
   },
   {
     "id": "curated-clever-skazki-dlya-malyshey-knizhki-kartonki-tri-medvedya-kollektiv-avtorov",
-    "title": "Сказки для малышей. Книжки-картонки. Три медведя",
+    "title": "Три медведя",
     "from": "clever-skazki-dlya-malyshey-knizhki-kartonki-tri-medvedya-kollektiv-avtorov",
-    "to": "skazki-dlya-malyshey-knizhki-kartonki-tri-medvedya"
+    "to": "tri-medvedya"
   },
   {
     "id": "curated-clever-knizhki-kartinki-moy-papa-luchshiy-v-mire-richchi-elison",
-    "title": "Книжки-картинки. Мой папа лучший в мире",
+    "title": "Мой папа лучший в мире",
     "from": "clever-knizhki-kartinki-moy-papa-luchshiy-v-mire-richchi-elison",
-    "to": "knizhki-kartinki-moy-papa-luchshiy-v-mire"
+    "to": "moy-papa-luchshiy-v-mire"
   },
   {
     "id": "curated-clever-knizhki-kartinki-moya-babushka-luchshaya-v-mire-richchi-elison",
-    "title": "Книжки-картинки. Моя бабушка лучшая в мире",
+    "title": "Моя бабушка лучшая в мире",
     "from": "clever-knizhki-kartinki-moya-babushka-luchshaya-v-mire-richchi-elison",
-    "to": "knizhki-kartinki-moya-babushka-luchshaya-v-mire"
+    "to": "moya-babushka-luchshaya-v-mire"
   },
   {
     "id": "curated-clever-knizhki-kartinki-moy-dedushka-luchshiy-v-mire-richchi-elison",
-    "title": "Книжки-картинки. Мой дедушка лучший в мире",
+    "title": "Мой дедушка лучший в мире",
     "from": "clever-knizhki-kartinki-moy-dedushka-luchshiy-v-mire-richchi-elison",
-    "to": "knizhki-kartinki-moy-dedushka-luchshiy-v-mire"
+    "to": "moy-dedushka-luchshiy-v-mire"
   },
   {
     "id": "curated-clever-samostoyatelnyy-malysh-myshonok-misha-idet-na-gorshok-uleva-elena",
@@ -10015,21 +9565,15 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-moya-mama-luchshaya-v-mire-richchi-elison",
-    "title": "Книжки-картинки. Моя мама лучшая в мире",
+    "title": "Моя мама лучшая в мире",
     "from": "clever-knizhki-kartinki-moya-mama-luchshaya-v-mire-richchi-elison",
-    "to": "knizhki-kartinki-moya-mama-luchshaya-v-mire"
+    "to": "moya-mama-luchshaya-v-mire"
   },
   {
     "id": "curated-clever-traktor-leonard-traktor-leonard-i-zagadochnyy-gost-kolb-suza",
     "title": "Трактор Леонард. Трактор Леонард и загадочный гость",
     "from": "clever-traktor-leonard-traktor-leonard-i-zagadochnyy-gost-kolb-suza",
     "to": "traktor-leonard-traktor-leonard-i-zagadochnyy-gost"
-  },
-  {
-    "id": "curated-clever-skazki-dlya-malyshey-knizhki-kartonki-zolushka-perro-sharl",
-    "title": "Сказки для малышей. Книжки-картонки. Золушка",
-    "from": "clever-skazki-dlya-malyshey-knizhki-kartonki-zolushka-perro-sharl",
-    "to": "skazki-dlya-malyshey-knizhki-kartonki-zolushka"
   },
   {
     "id": "curated-clever-knizhki-kartonki-malysh-musorovoz-ne-hochet-spat-vesova-yuliya",
@@ -10045,9 +9589,9 @@
   },
   {
     "id": "curated-clever-skazki-dlya-malyshey-knizhki-kartonki-kot-v-sapogah-perro-sh",
-    "title": "Сказки для малышей. Книжки-картонки. Кот в сапогах",
+    "title": "Кот в сапогах",
     "from": "clever-skazki-dlya-malyshey-knizhki-kartonki-kot-v-sapogah-perro-sh",
-    "to": "skazki-dlya-malyshey-knizhki-kartonki-kot-v-sapogah"
+    "to": "kot-v-sapogah-perro"
   },
   {
     "id": "curated-clever-sonnye-skazki-pro-mashinki-knizhki-kartonki-bayu-bay-traktor-uleva-elena",
@@ -10093,9 +9637,9 @@
   },
   {
     "id": "curated-clever-bolshaya-skazochnaya-seriya-bolshaya-kniga-skazok-na-noch-pro-mashinki-uleva-elena",
-    "title": "Большая сказочная серия. Большая книга сказок на ночь про машинки",
+    "title": "Большая книга сказок на ночь про машинки",
     "from": "clever-bolshaya-skazochnaya-seriya-bolshaya-kniga-skazok-na-noch-pro-mashinki-uleva-elena",
-    "to": "bolshaya-skazochnaya-seriya-bolshaya-kniga-skazok-na-noch-pro-mashinki"
+    "to": "bolshaya-kniga-skazok-na-noch-pro-mashinki"
   },
   {
     "id": "curated-clever-peregrin-kvinn-portal-mezhdu-mirami-bond-esh",
@@ -10123,9 +9667,9 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-volshebnye-skazki-starogo-filina-amrayn-annet",
-    "title": "Книжки-картинки. Волшебные сказки старого филина",
+    "title": "Волшебные сказки старого филина",
     "from": "clever-knizhki-kartinki-volshebnye-skazki-starogo-filina-amrayn-annet",
-    "to": "knizhki-kartinki-volshebnye-skazki-starogo-filina"
+    "to": "volshebnye-skazki-starogo-filina"
   },
   {
     "id": "curated-clever-ohotniki-na-monstrov-tayna-starinnogo-shkafa-fuks-lyusiya",
@@ -10135,15 +9679,15 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-vazhnyy-den-malyshki-myshki-shenvald-sofi",
-    "title": "Книжки-картинки. Важный день малышки Мышки",
+    "title": "Важный день малышки Мышки",
     "from": "clever-knizhki-kartinki-vazhnyy-den-malyshki-myshki-shenvald-sofi",
-    "to": "knizhki-kartinki-vazhnyy-den-malyshki-myshki"
+    "to": "vazhnyy-den-malyshki-myshki"
   },
   {
     "id": "curated-clever-knizhki-kartinki-kazhdyy-iz-nas-chudo-chapmen-dzheyn",
-    "title": "Книжки-картинки. Каждый из нас чудо!",
+    "title": "Каждый из нас чудо!",
     "from": "clever-knizhki-kartinki-kazhdyy-iz-nas-chudo-chapmen-dzheyn",
-    "to": "knizhki-kartinki-kazhdyy-iz-nas-chudo"
+    "to": "kazhdyy-iz-nas-chudo"
   },
   {
     "id": "curated-clever-skazki-pro-vremena-goda-bolshaya-kniga-skazok-pro-vremena-goda-uleva-elena",
@@ -10159,27 +9703,27 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-krotik-i-sekret-druzhby-chapmen-dzheyn",
-    "title": "Книжки-картинки. Кротик и секрет дружбы",
+    "title": "Кротик и секрет дружбы",
     "from": "clever-knizhki-kartinki-krotik-i-sekret-druzhby-chapmen-dzheyn",
-    "to": "knizhki-kartinki-krotik-i-sekret-druzhby"
+    "to": "krotik-i-sekret-druzhby"
   },
   {
     "id": "curated-clever-bolshaya-skazochnaya-seriya-bolshaya-kniga-skazok-na-noch-uleva-elena",
-    "title": "Большая сказочная серия. Большая книга сказок на ночь",
+    "title": "Большая книга сказок на ночь",
     "from": "clever-bolshaya-skazochnaya-seriya-bolshaya-kniga-skazok-na-noch-uleva-elena",
-    "to": "bolshaya-skazochnaya-seriya-bolshaya-kniga-skazok-na-noch"
+    "to": "bolshaya-kniga-skazok-na-noch"
   },
   {
     "id": "curated-clever-semeynye-skazki-knizhki-kartinki-mamino-serdechko-uleva-elena",
-    "title": "Семейные сказки. Книжки-картинки. Мамино сердечко",
+    "title": "Мамино сердечко",
     "from": "clever-semeynye-skazki-knizhki-kartinki-mamino-serdechko-uleva-elena",
-    "to": "semeynye-skazki-knizhki-kartinki-mamino-serdechko"
+    "to": "mamino-serdechko"
   },
   {
     "id": "curated-clever-semeynye-skazki-knizhki-kartinki-uyutnye-skazki-dlya-chteniya-pered-snom-uleva-elena",
-    "title": "Семейные сказки. Книжки-картинки. Уютные сказки для чтения перед сном",
+    "title": "Уютные сказки для чтения перед сном",
     "from": "clever-semeynye-skazki-knizhki-kartinki-uyutnye-skazki-dlya-chteniya-pered-snom-uleva-elena",
-    "to": "semeynye-skazki-knizhki-kartinki-uyutnye-skazki-dlya-chteniya-pered-snom"
+    "to": "uyutnye-skazki-dlya-chteniya-pered-snom"
   },
   {
     "id": "curated-clever-priklyucheniya-tosi-bosi-tosya-bosya-i-tainstvennyy-nikto-vesova-yuliya",
@@ -10195,9 +9739,9 @@
   },
   {
     "id": "curated-clever-bolshaya-skazochnaya-seriya-bolshaya-kniga-stihov-pro-mashinki-uleva-elena",
-    "title": "Большая сказочная серия. Большая книга стихов про машинки",
+    "title": "Большая книга стихов про машинки",
     "from": "clever-bolshaya-skazochnaya-seriya-bolshaya-kniga-stihov-pro-mashinki-uleva-elena",
-    "to": "bolshaya-skazochnaya-seriya-bolshaya-kniga-stihov-pro-mashinki"
+    "to": "bolshaya-kniga-stihov-pro-mashinki"
   },
   {
     "id": "curated-clever-ledi-detektiv-mod-uest-zagadochnoe-delo-lorda-kreygberi-finch-maks",
@@ -10213,9 +9757,9 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-esli-vse-idet-ne-tak-chapmen-dzheyn",
-    "title": "Книжки-картинки. Если всё идёт не так",
+    "title": "Если всё идёт не так",
     "from": "clever-knizhki-kartinki-esli-vse-idet-ne-tak-chapmen-dzheyn",
-    "to": "knizhki-kartinki-esli-vse-idet-ne-tak"
+    "to": "esli-vse-idet-ne-tak"
   },
   {
     "id": "curated-clever-skazki-dlya-vnuchat-lesnye-dedushkiny-skazki-amo-karin-mari",
@@ -10225,21 +9769,21 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-zasypatelnye-skazki-na-kazhdyy-den-feldman-elena",
-    "title": "Книжки-картинки. Засыпательные сказки на каждый день",
+    "title": "Засыпательные сказки на каждый день",
     "from": "clever-knizhki-kartinki-zasypatelnye-skazki-na-kazhdyy-den-feldman-elena",
-    "to": "knizhki-kartinki-zasypatelnye-skazki-na-kazhdyy-den"
+    "to": "zasypatelnye-skazki-na-kazhdyy-den"
   },
   {
     "id": "curated-clever-zolotaya-klassika-dlya-detey-zolotoy-klyuchik-ili-priklyucheniya-buratino-tolstoy-aleksey",
-    "title": "Золотая классика для детей. Золотой ключик, или Приключения Буратино",
+    "title": "Золотой ключик, или Приключения Буратино",
     "from": "clever-zolotaya-klassika-dlya-detey-zolotoy-klyuchik-ili-priklyucheniya-buratino-tolstoy-aleksey",
-    "to": "zolotaya-klassika-dlya-detey-zolotoy-klyuchik-ili-priklyucheniya"
+    "to": "zolotoy-klyuchik-ili-priklyucheniya-buratino"
   },
   {
     "id": "curated-clever-knizhki-kartinki-slishkom-mnogo-sobak-finn-maura",
-    "title": "Книжки-картинки. Слишком много собак",
+    "title": "Слишком много собак",
     "from": "clever-knizhki-kartinki-slishkom-mnogo-sobak-finn-maura",
-    "to": "knizhki-kartinki-slishkom-mnogo-sobak"
+    "to": "slishkom-mnogo-sobak"
   },
   {
     "id": "curated-clever-priklyucheniya-traktorenka-traktorenok-chinit-koleso-uleva-elena",
@@ -10249,9 +9793,9 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-samaya-smelaya-kapibara-marmon-utiha",
-    "title": "Книжки-картинки. Самая смелая капибара",
+    "title": "Самая смелая капибара",
     "from": "clever-knizhki-kartinki-samaya-smelaya-kapibara-marmon-utiha",
-    "to": "knizhki-kartinki-samaya-smelaya-kapibara"
+    "to": "samaya-smelaya-kapibara"
   },
   {
     "id": "curated-clever-skazki-pro-vremena-goda-bolshaya-kniga-skazok-pro-prirodu-uleva-elena",
@@ -10297,9 +9841,9 @@
   },
   {
     "id": "curated-clever-bolshaya-skazochnaya-seriya-bolshaya-kniga-priklyucheniy-mashinok-uleva-elena",
-    "title": "Большая сказочная серия. Большая книга приключений машинок",
+    "title": "Большая книга приключений машинок",
     "from": "clever-bolshaya-skazochnaya-seriya-bolshaya-kniga-priklyucheniy-mashinok-uleva-elena",
-    "to": "bolshaya-skazochnaya-seriya-bolshaya-kniga-priklyucheniy-mashinok"
+    "to": "bolshaya-kniga-priklyucheniy-mashinok"
   },
   {
     "id": "curated-clever-ya-rastu-vmeste-s-maksom-maks-prazdnuet-den-rozhdeniya-tilman-kristian",
@@ -10309,9 +9853,9 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-kto-takoy-opossum-bolmann-sabina",
-    "title": "Книжки-картинки. Кто такой опоссум?",
+    "title": "Кто такой опоссум?",
     "from": "clever-knizhki-kartinki-kto-takoy-opossum-bolmann-sabina",
-    "to": "knizhki-kartinki-kto-takoy-opossum"
+    "to": "kto-takoy-opossum"
   },
   {
     "id": "curated-clever-bolshaya-kniga-pomogayuschih-skazok-uleva-elena",
@@ -10410,12 +9954,6 @@
     "to": "shkodus-i-druzya-polnyy-dom-kotov"
   },
   {
-    "id": "curated-clever-biblioteka-priklyucheniy-robinzon-kruzo-defo-daniel",
-    "title": "Библиотека приключений. Робинзон Крузо",
-    "from": "clever-biblioteka-priklyucheniy-robinzon-kruzo-defo-daniel",
-    "to": "biblioteka-priklyucheniy-robinzon-kruzo"
-  },
-  {
     "id": "curated-clever-selestina-balerina-propavshaya-tufelka-baryusso-gvenael",
     "title": "Селестина-балерина. Пропавшая туфелька",
     "from": "clever-selestina-balerina-propavshaya-tufelka-baryusso-gvenael",
@@ -10477,21 +10015,21 @@
   },
   {
     "id": "curated-clever-clever-chtenie-malenkaya-sonya-pervyy-den-v-lesnoy-shkole-bolmann-sabina",
-    "title": "CLEVER-чтение. Маленькая соня. Первый день в Лесной школе",
+    "title": "Маленькая соня. Первый день в Лесной школе",
     "from": "clever-clever-chtenie-malenkaya-sonya-pervyy-den-v-lesnoy-shkole-bolmann-sabina",
-    "to": "clever-chtenie-malenkaya-sonya-pervyy-den-v-lesnoy-shkole"
+    "to": "malenkaya-sonya-pervyy-den-v-lesnoy-shkole"
   },
   {
     "id": "curated-clever-clever-chtenie-shurochka-i-murochka-bolshaya-ekspeditsiya-lyuboznatelnyh-bloshek-dorochenkova-marina",
-    "title": "CLEVER-чтение. Шурочка и Мурочка. Большая экспедиция любознательных блошек",
+    "title": "Шурочка и Мурочка. Большая экспедиция любознательных блошек",
     "from": "clever-clever-chtenie-shurochka-i-murochka-bolshaya-ekspeditsiya-lyuboznatelnyh-bloshek-dorochenkova-marina",
-    "to": "clever-chtenie-shurochka-i-murochka-bolshaya-ekspeditsiya"
+    "to": "shurochka-i-murochka-bolshaya-ekspeditsiya-lyuboznatelnyh-bloshek"
   },
   {
     "id": "curated-clever-semeynye-skazki-knizhki-kartinki-papa-vsegda-ryadom-uleva-elena",
-    "title": "Семейные сказки. Книжки-картинки. Папа всегда рядом",
+    "title": "Папа всегда рядом",
     "from": "clever-semeynye-skazki-knizhki-kartinki-papa-vsegda-ryadom-uleva-elena",
-    "to": "semeynye-skazki-knizhki-kartinki-papa-vsegda-ryadom"
+    "to": "papa-vsegda-ryadom"
   },
   {
     "id": "curated-clever-stihi-dlya-malyshey-papa-mama-ya-sbornik-stihotvoreniy-vesova-yuliya",
@@ -10501,9 +10039,9 @@
   },
   {
     "id": "curated-clever-zolotaya-klassika-dlya-detey-snezhnaya-koroleva-andersen-hans-kristian",
-    "title": "Золотая классика для детей. Снежная королева",
+    "title": "Снежная королева",
     "from": "clever-zolotaya-klassika-dlya-detey-snezhnaya-koroleva-andersen-hans-kristian",
-    "to": "zolotaya-klassika-dlya-detey-snezhnaya-koroleva"
+    "to": "snezhnaya-koroleva"
   },
   {
     "id": "curated-clever-shokoladus-perets-piff-paff-fogel-mayya",
@@ -10543,9 +10081,9 @@
   },
   {
     "id": "curated-clever-knizhki-kartinki-etti-petti-i-uyutnyy-besporyadok-lemenkyuler-lissa",
-    "title": "Книжки-картинки. Этти Петти и уютный беспорядок",
+    "title": "Этти Петти и уютный беспорядок",
     "from": "clever-knizhki-kartinki-etti-petti-i-uyutnyy-besporyadok-lemenkyuler-lissa",
-    "to": "knizhki-kartinki-etti-petti-i-uyutnyy-besporyadok"
+    "to": "etti-petti-i-uyutnyy-besporyadok"
   },
   {
     "id": "curated-clever-zasypatelnye-skazki-pro-mashinki-bayu-bay-pozharnaya-mashinka-uleva-elena",
@@ -10573,9 +10111,9 @@
   },
   {
     "id": "curated-clever-bolshaya-skazochnaya-seriya-bolshaya-kniga-skazok-pro-igrushki-uleva-elena",
-    "title": "Большая сказочная серия. Большая книга сказок про игрушки",
+    "title": "Большая книга сказок про игрушки",
     "from": "clever-bolshaya-skazochnaya-seriya-bolshaya-kniga-skazok-pro-igrushki-uleva-elena",
-    "to": "bolshaya-skazochnaya-seriya-bolshaya-kniga-skazok-pro-igrushki"
+    "to": "bolshaya-kniga-skazok-pro-igrushki"
   },
   {
     "id": "curated-clever-chuk-i-gek-povesti-i-rasskazy-dlya-detey-gaydar-arkadiy",
@@ -10597,33 +10135,33 @@
   },
   {
     "id": "curated-clever-zolotaya-klassika-dlya-detey-skazki-sharlya-perro-perro-sharl",
-    "title": "Золотая классика для детей. Сказки Шарля Перро",
+    "title": "Сказки Шарля Перро",
     "from": "clever-zolotaya-klassika-dlya-detey-skazki-sharlya-perro-perro-sharl",
-    "to": "zolotaya-klassika-dlya-detey-skazki-sharlya-perro"
+    "to": "skazki-sharlya-perro"
   },
   {
     "id": "curated-clever-bolshaya-skazochnaya-seriya-myagkaya-oblozhka-bolshaya-kniga-skazok-pro-druzhbu-uleva-elena",
-    "title": "Большая сказочная серия (мягкая обложка). Большая книга сказок про дружбу",
+    "title": "Большая сказочная серия. Большая книга сказок про дружбу",
     "from": "clever-bolshaya-skazochnaya-seriya-myagkaya-oblozhka-bolshaya-kniga-skazok-pro-druzhbu-uleva-elena",
-    "to": "bolshaya-skazochnaya-seriya-myagkaya-oblozhka-bolshaya-kniga-skazok-pro"
+    "to": "bolshaya-skazochnaya-seriya-bolshaya-kniga-skazok-pro-druzhbu"
   },
   {
     "id": "curated-clever-bolshaya-skazochnaya-seriya-myagkaya-oblozhka-bolshaya-kniga-skazok-pro-zhivotnyh-uleva-elena",
-    "title": "Большая сказочная серия (мягкая обложка). Большая книга сказок про животных",
+    "title": "Большая сказочная серия. Большая книга сказок про животных",
     "from": "clever-bolshaya-skazochnaya-seriya-myagkaya-oblozhka-bolshaya-kniga-skazok-pro-zhivotnyh-uleva-elena",
-    "to": "bolshaya-skazochnaya-seriya-myagkaya-oblozhka-bolshaya-kniga-skazok-pro-2"
+    "to": "bolshaya-skazochnaya-seriya-bolshaya-kniga-skazok-pro-zhivotnyh"
   },
   {
     "id": "curated-clever-bolshaya-skazochnaya-seriya-myagkaya-oblozhka-bolshaya-kniga-skazok-na-noch-pro-mashinki-uleva-elena",
-    "title": "Большая сказочная серия (мягкая обложка). Большая книга сказок на ночь про машинки",
+    "title": "Большая сказочная серия. Большая книга сказок на ночь про машинки",
     "from": "clever-bolshaya-skazochnaya-seriya-myagkaya-oblozhka-bolshaya-kniga-skazok-na-noch-pro-mashinki-uleva-elena",
-    "to": "bolshaya-skazochnaya-seriya-myagkaya-oblozhka-bolshaya-kniga-skazok-na"
+    "to": "bolshaya-skazochnaya-seriya-bolshaya-kniga-skazok-na-noch-pro-mashinki"
   },
   {
     "id": "curated-clever-biblioteka-priklyucheniy-myagkaya-oblozhka-robinzon-kruzo-defo-daniel",
-    "title": "Библиотека приключений (мягкая обложка). Робинзон Крузо",
+    "title": "Робинзон Крузо",
     "from": "clever-biblioteka-priklyucheniy-myagkaya-oblozhka-robinzon-kruzo-defo-daniel",
-    "to": "biblioteka-priklyucheniy-myagkaya-oblozhka-robinzon-kruzo"
+    "to": "robinzon-kruzo"
   },
   {
     "id": "curated-clever-semeyka-grimsbeyn-ohotniki-na-vedm-rirdon-dzhoan",
@@ -10675,9 +10213,9 @@
   },
   {
     "id": "curated-clever-bolshaya-skazochnaya-seriya-bolshaya-kniga-maminyh-skazok-uleva-elena",
-    "title": "Большая сказочная серия. Большая книга маминых сказок",
+    "title": "Большая книга маминых сказок",
     "from": "clever-bolshaya-skazochnaya-seriya-bolshaya-kniga-maminyh-skazok-uleva-elena",
-    "to": "bolshaya-skazochnaya-seriya-bolshaya-kniga-maminyh-skazok"
+    "to": "bolshaya-kniga-maminyh-skazok"
   },
   {
     "id": "curated-clever-mishka-tishka-i-horoshie-manery-uleva-elena",
@@ -10687,15 +10225,15 @@
   },
   {
     "id": "curated-clever-bolshaya-skazochnaya-seriya-bolshaya-kniga-skazok-pro-detskiy-sad-uleva-elena",
-    "title": "Большая сказочная серия. Большая книга сказок про детский сад",
+    "title": "Большая книга сказок про детский сад",
     "from": "clever-bolshaya-skazochnaya-seriya-bolshaya-kniga-skazok-pro-detskiy-sad-uleva-elena",
-    "to": "bolshaya-skazochnaya-seriya-bolshaya-kniga-skazok-pro-detskiy-sad"
+    "to": "bolshaya-kniga-skazok-pro-detskiy-sad"
   },
   {
     "id": "curated-clever-semeynye-skazki-knizhki-kartinki-myagkaya-oblozhka-mama-vsegda-ryadom-uleva-elena",
-    "title": "Семейные сказки. Книжки-картинки (мягкая обложка). Мама всегда рядом",
+    "title": "Семейные сказки. Книжки-картинки. Мама всегда рядом",
     "from": "clever-semeynye-skazki-knizhki-kartinki-myagkaya-oblozhka-mama-vsegda-ryadom-uleva-elena",
-    "to": "semeynye-skazki-knizhki-kartinki-myagkaya-oblozhka-mama-vsegda-ryadom"
+    "to": "semeynye-skazki-knizhki-kartinki-mama-vsegda-ryadom"
   },
   {
     "id": "curated-clever-dachnyy-detektiv-tayna-staroy-yabloni-kirillova-olga",
@@ -10717,9 +10255,9 @@
   },
   {
     "id": "curated-clever-biblioteka-priklyucheniy-ostrov-sokrovisch-stivenson-robert-lyuis",
-    "title": "Библиотека приключений. Остров сокровищ",
+    "title": "Остров сокровищ",
     "from": "clever-biblioteka-priklyucheniy-ostrov-sokrovisch-stivenson-robert-lyuis",
-    "to": "biblioteka-priklyucheniy-ostrov-sokrovisch"
+    "to": "ostrov-sokrovisch"
   },
   {
     "id": "curated-clever-lovtsy-monstrov-prizrak-mrachnogo-doma-richchi-alessandro",
@@ -10812,12 +10350,6 @@
     "to": "greys-prodelki-ozornoy-printsessy"
   },
   {
-    "id": "curated-mif-malenkiy-prints-illyustratsii-ha-chang-tahtag-the-little-prince",
-    "title": "Маленький принц (иллюстрации Ха Чанг — Tahtag)",
-    "from": "mif-malenkiy-prints-illyustratsii-ha-chang-tahtag-the-little-prince",
-    "to": "malenkiy-prints-illyustratsii-ha-chang-tahtag"
-  },
-  {
     "id": "curated-mif-sny-bongo-sny-bongo",
     "title": "Сны Бонго",
     "from": "mif-sny-bongo-sny-bongo",
@@ -10828,12 +10360,6 @@
     "title": "Девочка с Лисьим Хвостом. Том 1",
     "from": "mif-devochka-s-lisim-hvostom-tom-1-the-majestic-fox-tail-vol-1",
     "to": "devochka-s-lisim-hvostom-tom-1"
-  },
-  {
-    "id": "curated-mif-alisa-v-strane-chudes-illyustratsii-ha-chang-tahtag-alice-s-adventures-in-wonderland",
-    "title": "Алиса в Стране чудес (иллюстрации Ха Чанг — Tahtag)",
-    "from": "mif-alisa-v-strane-chudes-illyustratsii-ha-chang-tahtag-alice-s-adventures-in-wonderland",
-    "to": "alisa-v-strane-chudes-illyustratsii-ha-chang-tahtag"
   },
   {
     "id": "curated-mif-emil-i-margo-beskonechnoe-chaepitie-kniga-dlya-pervogo-chteniya-emile-et-margot-letrange-majordome-vol-3-novel",
@@ -11148,12 +10674,6 @@
     "to": "timur-i-ego-komanda-vneklassnoe-chtenie"
   },
   {
-    "id": "curated-mif-snezhnaya-koroleva-illyustratsii-oksany-viktorovoy-sneznaia-koroleva-2",
-    "title": "Снежная королева (иллюстрации Оксаны Викторовой)",
-    "from": "mif-snezhnaya-koroleva-illyustratsii-oksany-viktorovoy-sneznaia-koroleva-2",
-    "to": "snezhnaya-koroleva-illyustratsii-oksany-viktorovoy"
-  },
-  {
     "id": "curated-mif-biblioteka-kota-mortimera-propavsaia-biblioteka",
     "title": "Библиотека кота Мортимера",
     "from": "mif-biblioteka-kota-mortimera-propavsaia-biblioteka",
@@ -11218,12 +10738,6 @@
     "title": "Девочка с лисьим хвостом. Том 4",
     "from": "mif-devochka-s-lisim-hvostom-tom-4-devocka-s-lisim-xvostom-tom-4",
     "to": "devochka-s-lisim-hvostom-tom-4"
-  },
-  {
-    "id": "curated-mif-dikiy-robot-paperback-dikii-robot-paperback",
-    "title": "Дикий робот (Paperback)",
-    "from": "mif-dikiy-robot-paperback-dikii-robot-paperback",
-    "to": "dikiy-robot-paperback"
   },
   {
     "id": "curated-mif-alisa-v-strane-snov-odnazhdy-v-skazke-the-magical-alice",
@@ -12325,9 +11839,9 @@
   },
   {
     "id": "curated-eksmo-skazki-dyadyushki-rimusa-il-i-petelinoy-beg-u-n-u-t-itd1318613",
-    "title": "Сказки дядюшки Римуса (ил. И. Петелиной)",
+    "title": "Сказки дядюшки Римуса",
     "from": "eksmo-skazki-dyadyushki-rimusa-il-i-petelinoy-beg-u-n-u-t-itd1318613",
-    "to": "skazki-dyadyushki-rimusa-il-i-petelinoy"
+    "to": "skazki-dyadyushki-rimusa"
   },
   {
     "id": "curated-eksmo-volshebnik-izumrudnogo-goroda-il-a-vlasovoy-1-volshebnik-izumrudnogo-goroda-il-a-vlasovoy-itd871002",
@@ -12594,12 +12108,6 @@
     "to": "pravitel-podzemnogo-tsarstva"
   },
   {
-    "id": "curated-eksmo-snezhnaya-koroleva-il-martiny-peluzo-snezhnaya-koroleva-il-martiny-peluzo-itd1441025",
-    "title": "Снежная королева (ил. Мартины Пелузо)",
-    "from": "eksmo-snezhnaya-koroleva-il-martiny-peluzo-snezhnaya-koroleva-il-martiny-peluzo-itd1441025",
-    "to": "snezhnaya-koroleva-il-martiny-peluzo"
-  },
-  {
     "id": "curated-eksmo-santa-klaus-i-ego-priklyucheniya-il-mirti-zhizn-i-priklyucheniya-santa-klausa-il-mirti-u-n-itd1441050",
     "title": "Санта-Клаус и его приключения (ил. Мирти)",
     "from": "eksmo-santa-klaus-i-ego-priklyucheniya-il-mirti-zhizn-i-priklyucheniya-santa-klausa-il-mirti-u-n-itd1441050",
@@ -12738,12 +12246,6 @@
     "to": "robin-i-skarlett-taynye-knigi-magov"
   },
   {
-    "id": "curated-eksmo-malenkiy-prints-ris-avtora-v-superoblozhke-malenkiy-prints-ris-avtora-itd86829",
-    "title": "Маленький принц (рис. автора) (в суперобложке)",
-    "from": "eksmo-malenkiy-prints-ris-avtora-v-superoblozhke-malenkiy-prints-ris-avtora-itd86829",
-    "to": "malenkiy-prints-ris-avtora-v-superoblozhke"
-  },
-  {
     "id": "curated-eksmo-deti-morya-sekrety-golubogo-rifa-5-deti-morya-5-u-n-itd1231493",
     "title": "Дети моря. Секреты «Голубого рифа» (#5)",
     "from": "eksmo-deti-morya-sekrety-golubogo-rifa-5-deti-morya-5-u-n-itd1231493",
@@ -12796,12 +12298,6 @@
     "title": "Что такое хорошо? Стихи детям (ил. Е. Кузнецовой)",
     "from": "eksmo-chto-takoe-horosho-stihi-detyam-il-e-kuznetsovoy-anime-prestuplenie-i-nakazanie-u-n-u-t-itd1388961",
     "to": "chto-takoe-horosho-stihi-detyam-il-e-kuznetsovoy"
-  },
-  {
-    "id": "curated-eksmo-priklyucheniya-barona-myunhgauzena-il-n-ustinova-priklyucheniya-barona-myunkhauzena-il-n-ustinova-u-n-itd1360832",
-    "title": "Приключения барона Мюнхгаузена (ил. Н. Устинова)",
-    "from": "eksmo-priklyucheniya-barona-myunhgauzena-il-n-ustinova-priklyucheniya-barona-myunkhauzena-il-n-ustinova-u-n-itd1360832",
-    "to": "priklyucheniya-barona-myunhgauzena-il-n-ustinova"
   },
   {
     "id": "curated-eksmo-deti-morya-tayna-kita-oborotnya-4-deti-morya-4-u-n-itd1231367",
@@ -12868,12 +12364,6 @@
     "title": "Хроники Нарнии (ил. П. Бэйнс) (син.)",
     "from": "eksmo-hroniki-narnii-il-p-beyns-sin-khroniki-narnii-itd1050930",
     "to": "hroniki-narnii-il-p-beyns-sin"
-  },
-  {
-    "id": "curated-eksmo-konek-gorbunok-il-i-egunova-konek-gorbunok-il-i-egunova-itd826953",
-    "title": "Конек-горбунок (ил. И. Егунова)",
-    "from": "eksmo-konek-gorbunok-il-i-egunova-konek-gorbunok-il-i-egunova-itd826953",
-    "to": "konek-gorbunok-il-i-egunova"
   },
   {
     "id": "curated-eksmo-chudovische-istoriya-nevozmozhnoy-lyubvi-chudovishche-istoriya-nevozmozhnoy-lyubvi-itd310188",
@@ -13009,9 +12499,9 @@
   },
   {
     "id": "curated-eksmo-starik-hottabych-il-v-kanivtsa-starik-khottabych-430173448",
-    "title": "Старик Хоттабыч (ил. В. Канивца)",
+    "title": "Старик Хоттабыч",
     "from": "eksmo-starik-hottabych-il-v-kanivtsa-starik-khottabych-430173448",
-    "to": "starik-hottabych-il-v-kanivtsa"
+    "to": "starik-hottabych"
   },
   {
     "id": "curated-eksmo-krugosvetnoe-puteshestvie-karandasha-i-samodelkina-il-yu-yakunina-krugosvetnoe-puteshestvie-karandasha-i-samodelki",
@@ -13024,12 +12514,6 @@
     "title": "Отель с секретом (#1)",
     "from": "eksmo-otel-s-sekretom-1-otel-monstrov-1-itd1453437",
     "to": "otel-s-sekretom-1"
-  },
-  {
-    "id": "curated-eksmo-schelkunchik-i-myshinyy-korol-il-eleny-larussi-shchelkunchik-i-myshinyy-korol-il-eleny-larussi-itd1441046",
-    "title": "Щелкунчик и Мышиный король (ил. Елены Ларусси)",
-    "from": "eksmo-schelkunchik-i-myshinyy-korol-il-eleny-larussi-shchelkunchik-i-myshinyy-korol-il-eleny-larussi-itd1441046",
-    "to": "schelkunchik-i-myshinyy-korol-il-eleny-larussi"
   },
   {
     "id": "curated-eksmo-konek-gorbunok-il-a-eliseeva-konyek-gorbunok-il-a-eliseeva-u-t-itd1436456",
@@ -13282,12 +12766,6 @@
     "title": "Дареш. Долина Холодного огня (#2)",
     "from": "eksmo-daresh-dolina-holodnogo-ognya-2-daresh-2-u-n-itd1311137",
     "to": "daresh-dolina-holodnogo-ognya-2"
-  },
-  {
-    "id": "curated-eksmo-rasskazy-o-zhivotnyh-il-s-yarovogo-rasskazy-o-zhivotnykh-il-s-yarovogo-itd1311049",
-    "title": "Рассказы о животных (ил. С. Ярового)",
-    "from": "eksmo-rasskazy-o-zhivotnyh-il-s-yarovogo-rasskazy-o-zhivotnykh-il-s-yarovogo-itd1311049",
-    "to": "rasskazy-o-zhivotnyh-il-s-yarovogo"
   },
   {
     "id": "curated-eksmo-vedminy-konfety-ulitsa-monstrov-2-shayka-khellouin-itd1292598",
