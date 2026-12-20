@@ -1,0 +1,1119 @@
+{
+  "collapsedCount": 90,
+  "groups": [
+    {
+      "titleKey": "колобок",
+      "canonicalId": "nen-001",
+      "canonicalTitle": "Колобок",
+      "canonicalAuthor": "Народная сказка",
+      "collapsed": [
+        {
+          "id": "curated-alpina-deti-kolobok-book-kolobok",
+          "title": "Колобок",
+          "author": "Константин Ушинский; Екатерина Полторак"
+        }
+      ]
+    },
+    {
+      "titleKey": "красная шапочка",
+      "canonicalId": "curated-clever-skazki-dlya-malyshey-knizhki-kartonki-krasnaya-shapochka-perro-sharl",
+      "canonicalTitle": "Красная Шапочка",
+      "canonicalAuthor": "Шарль Перро",
+      "collapsed": [
+        {
+          "id": "nen-002",
+          "title": "Красная Шапочка",
+          "author": "Шарль Перро"
+        }
+      ]
+    },
+    {
+      "titleKey": "золушка",
+      "canonicalId": "nen-003",
+      "canonicalTitle": "Золушка",
+      "canonicalAuthor": "Шарль Перро",
+      "collapsed": [
+        {
+          "id": "curated-clever-skazki-dlya-malyshey-knizhki-kartonki-zolushka-perro-sharl",
+          "title": "Золушка",
+          "author": "Шарль Перро"
+        }
+      ]
+    },
+    {
+      "titleKey": "три поросенка",
+      "canonicalId": "nen-005",
+      "canonicalTitle": "Три поросёнка",
+      "canonicalAuthor": "Английская народная сказка; версия Джозефа Джейкобса",
+      "collapsed": [
+        {
+          "id": "ol-ol10339227w",
+          "title": "Три поросёнка",
+          "author": "Сергей Владимирович Михалков"
+        },
+        {
+          "id": "ol-ol20015192w",
+          "title": "Три поросенка",
+          "author": "Е. Смирнова"
+        },
+        {
+          "id": "ol-ol28758462w",
+          "title": "Три поросёнка",
+          "author": "Эрик Булатов"
+        }
+      ]
+    },
+    {
+      "titleKey": "джейн лиса и я",
+      "canonicalId": "nen-017",
+      "canonicalTitle": "Джейн, лиса и я",
+      "canonicalAuthor": "Фанни Бритт",
+      "collapsed": [
+        {
+          "id": "curated-whitecrow-dzheyn-lisa-i-ya-jane-lisa-i-ya",
+          "title": "Джейн, лиса и я",
+          "author": "Изабель Арсено; Фанни Бритт"
+        }
+      ]
+    },
+    {
+      "titleKey": "котенок шмяк",
+      "canonicalId": "nen-bv2-005",
+      "canonicalTitle": "Котёнок Шмяк",
+      "canonicalAuthor": "Роб Скоттон",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-kotenok-shmyak-skotton-rob",
+          "title": "Котенок Шмяк",
+          "author": "Роб Скоттон"
+        }
+      ]
+    },
+    {
+      "titleKey": "золотой ключик или приключения буратино",
+      "canonicalId": "curated-clever-zolotaya-klassika-dlya-detey-zolotoy-klyuchik-ili-priklyucheniya-buratino-tolstoy-aleksey",
+      "canonicalTitle": "Золотой ключик, или Приключения Буратино",
+      "canonicalAuthor": "Алексей Толстой",
+      "collapsed": [
+        {
+          "id": "nen-bv2-055",
+          "title": "Золотой ключик, или Приключения Буратино",
+          "author": "Алексей Толстой"
+        }
+      ]
+    },
+    {
+      "titleKey": "старик хоттабыч",
+      "canonicalId": "curated-eksmo-starik-hottabych-il-v-kanivtsa-starik-khottabych-430173448",
+      "canonicalTitle": "Старик Хоттабыч",
+      "canonicalAuthor": "Л. Лагин",
+      "collapsed": [
+        {
+          "id": "nen-bv2-075",
+          "title": "Старик Хоттабыч",
+          "author": "Лазарь Лагин"
+        }
+      ]
+    },
+    {
+      "titleKey": "сказки дядюшки римуса",
+      "canonicalId": "curated-eksmo-skazki-dyadyushki-rimusa-il-i-petelinoy-beg-u-n-u-t-itd1318613",
+      "canonicalTitle": "Сказки дядюшки Римуса",
+      "canonicalAuthor": "Джоэль Харрис",
+      "collapsed": [
+        {
+          "id": "nen-bv2-078",
+          "title": "Сказки дядюшки Римуса",
+          "author": "Джоэль Чандлер Харрис"
+        }
+      ]
+    },
+    {
+      "titleKey": "маленький принц",
+      "canonicalId": "curated-mif-malenkiy-prints-malenkii-princ",
+      "canonicalTitle": "Маленький принц",
+      "canonicalAuthor": "Антуан де Сент-Экзюпери",
+      "collapsed": [
+        {
+          "id": "nen-bv2-097",
+          "title": "Маленький принц",
+          "author": "Антуан де Сент-Экзюпери"
+        },
+        {
+          "id": "curated-eksmo-malenkiy-prints-ris-avtora-v-superoblozhke-malenkiy-prints-ris-avtora-itd86829",
+          "title": "Маленький принц (рис. автора)",
+          "author": "Антуан де Сент-Экзюпери"
+        },
+        {
+          "id": "curated-mif-malenkiy-prints-illyustratsii-ha-chang-tahtag-the-little-prince",
+          "title": "Маленький принц (иллюстрации Ха Чанг — Tahtag)",
+          "author": "Нора Галь"
+        }
+      ]
+    },
+    {
+      "titleKey": "тим талер или проданный смех",
+      "canonicalId": "nen-bv2-106",
+      "canonicalTitle": "Тим Талер, или Проданный смех",
+      "canonicalAuthor": "Джеймс Крюс",
+      "collapsed": [
+        {
+          "id": "curated-kompasgid-tim-taler-ili-prodannyy-smeh-illyustratsii-niki-golts-2-e-izd-tim-taler-ili-prodannyj-smeh-s-illyustratsiej-ni",
+          "title": "Тим Талер, или Проданный смех (иллюстрации Ники Гольц)",
+          "author": "Джеймс Крюс"
+        }
+      ]
+    },
+    {
+      "titleKey": "остров сокровищ",
+      "canonicalId": "curated-clever-biblioteka-priklyucheniy-ostrov-sokrovisch-stivenson-robert-lyuis",
+      "canonicalTitle": "Остров сокровищ",
+      "canonicalAuthor": "Роберт Льюис Стивенсон",
+      "collapsed": [
+        {
+          "id": "nen-bv2-111",
+          "title": "Остров сокровищ",
+          "author": "Роберт Льюис Стивенсон"
+        }
+      ]
+    },
+    {
+      "titleKey": "дикий робот",
+      "canonicalId": "nen-bv2-127",
+      "canonicalTitle": "Дикий робот",
+      "canonicalAuthor": "Питер Браун",
+      "collapsed": [
+        {
+          "id": "curated-mif-dikiy-robot-paperback-dikii-robot-paperback",
+          "title": "Дикий робот",
+          "author": "Питер Браун"
+        }
+      ]
+    },
+    {
+      "titleKey": "сказки",
+      "canonicalId": "curated-alpina-deti-skazki-book-skazki-10-klassicheskikh-istoriy",
+      "canonicalTitle": "Сказки",
+      "canonicalAuthor": "Ольга Капица; Константин Ушинский; Алексей Толстой",
+      "collapsed": [
+        {
+          "id": "curated-alpina-deti-skazki-book-skazki-10-klassicheskikh-istoriy-dlya-semeynogo-chteniya",
+          "title": "Сказки",
+          "author": "Александр Афанасьев; Алексей Толстой"
+        },
+        {
+          "id": "ol-ol20004004w",
+          "title": "Сказки",
+          "author": "Константин Дмитриевич Ушинский"
+        }
+      ]
+    },
+    {
+      "titleKey": "ежик в тумане",
+      "canonicalId": "ol-ol42201958w",
+      "canonicalTitle": "Ёжик в тумане",
+      "canonicalAuthor": "Юрий Норштейн",
+      "collapsed": [
+        {
+          "id": "ol-ol13727593w",
+          "title": "Ёжик в тумане",
+          "author": "Сергей Козлов"
+        }
+      ]
+    },
+    {
+      "titleKey": "рассказы о животных",
+      "canonicalId": "ol-ol19938773w",
+      "canonicalTitle": "Рассказы о животных",
+      "canonicalAuthor": "Михаил Михайлович Пришвин",
+      "collapsed": [
+        {
+          "id": "curated-eksmo-rasskazy-o-zhivotnyh-il-s-yarovogo-rasskazy-o-zhivotnykh-il-s-yarovogo-itd1311049",
+          "title": "Рассказы о животных (ил. С. Ярового)",
+          "author": "Михаил Пришвин"
+        }
+      ]
+    },
+    {
+      "titleKey": "заюшкина избушка",
+      "canonicalId": "curated-alpina-deti-zayushkina-izbushka-book-zayushkina-izbushka",
+      "canonicalTitle": "Заюшкина избушка",
+      "canonicalAuthor": "Ольга Капица; Татьяна Серова",
+      "collapsed": [
+        {
+          "id": "ol-ol19734610w",
+          "title": "Заюшкина избушка",
+          "author": "Н. И. Котятова; Т. В. Баринова"
+        }
+      ]
+    },
+    {
+      "titleKey": "белеет парус одинокий",
+      "canonicalId": "curated-mif-beleet-parus-odinokiy-beleet-parus-odinokii",
+      "canonicalTitle": "Белеет парус одинокий",
+      "canonicalAuthor": "Валентин Катаев",
+      "collapsed": [
+        {
+          "id": "ol-ol62648w",
+          "title": "Белеет парус одинокий",
+          "author": "Валентин Петрович Катаев"
+        }
+      ]
+    },
+    {
+      "titleKey": "волк и козлята",
+      "canonicalId": "ol-ol20030854w",
+      "canonicalTitle": "Волк и козлята",
+      "canonicalAuthor": "А. Н. Афанасьев",
+      "collapsed": [
+        {
+          "id": "ol-ol19734609w",
+          "title": "Волк и козлята",
+          "author": "Н. И. Котятова; Т. В. Баринова"
+        }
+      ]
+    },
+    {
+      "titleKey": "три медведя",
+      "canonicalId": "curated-clever-skazki-dlya-malyshey-knizhki-kartonki-tri-medvedya-kollektiv-avtorov",
+      "canonicalTitle": "Три медведя",
+      "canonicalAuthor": "Коллектив авторов",
+      "collapsed": [
+        {
+          "id": "curated-melik-pashaev-tri-medvedya-tri-medvedya-2",
+          "title": "Три медведя",
+          "author": "Лев Толстой"
+        },
+        {
+          "id": "ol-ol19734608w",
+          "title": "Три медведя",
+          "author": "Н. И. Котятова; Т. В. Баринова"
+        }
+      ]
+    },
+    {
+      "titleKey": "петя и потап",
+      "canonicalId": "curated-melik-pashaev-petya-i-potap-petya-i-potap",
+      "canonicalTitle": "Петя и Потап",
+      "canonicalAuthor": "Виктор Чижиков",
+      "collapsed": [
+        {
+          "id": "ol-ol13714296w",
+          "title": "Петя и Потап",
+          "author": "В. Чижиков"
+        }
+      ]
+    },
+    {
+      "titleKey": "город солнца книга 4 сердце мглы",
+      "canonicalId": "curated-kompasgid-gorod-solntsa-kniga-4-serdtse-mgly-2-e-izd-gorod-solntsa-kniga-4-serdtse-mgly-2-e-izd",
+      "canonicalTitle": "Город Солнца. Книга 4. Сердце мглы",
+      "canonicalAuthor": "Евгений Рудашевский",
+      "collapsed": [
+        {
+          "id": "curated-kompasgid-gorod-solntsa-kniga-4-serdtse-mgly-gorod-solntsa-kniga-4-serdtse-mgly",
+          "title": "Город Солнца. Книга 4. Сердце мглы",
+          "author": "Евгений Рудашевский"
+        }
+      ]
+    },
+    {
+      "titleKey": "шмяк учится плавать",
+      "canonicalId": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-shmyak-uchitsya-plavat-skotton-rob",
+      "canonicalTitle": "Шмяк учится плавать",
+      "canonicalAuthor": "Роб Скоттон",
+      "collapsed": [
+        {
+          "id": "curated-clever-shmyak-uchitsya-plavat-skotton-rob",
+          "title": "Шмяк учится плавать",
+          "author": "Роб Скоттон"
+        }
+      ]
+    },
+    {
+      "titleKey": "с новым годом шмяк",
+      "canonicalId": "curated-clever-s-novym-godom-shmyak-skotton-rob",
+      "canonicalTitle": "С Новым годом, Шмяк!",
+      "canonicalAuthor": "Роб Скоттон",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-s-novym-godom-shmyak-skotton-rob",
+          "title": "С Новым годом, Шмяк!",
+          "author": "Роб Скоттон"
+        }
+      ]
+    },
+    {
+      "titleKey": "шмяк и пингвины",
+      "canonicalId": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-shmyak-i-pingviny-skotton-rob",
+      "canonicalTitle": "Шмяк и пингвины",
+      "canonicalAuthor": "Роб Скоттон",
+      "collapsed": [
+        {
+          "id": "curated-clever-shmyak-i-pingviny-skotton-rob",
+          "title": "Шмяк и пингвины",
+          "author": "Роб Скоттон"
+        }
+      ]
+    },
+    {
+      "titleKey": "тайный агент шмяк",
+      "canonicalId": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-taynyy-agent-shmyak-skotton-rob",
+      "canonicalTitle": "Тайный агент Шмяк",
+      "canonicalAuthor": "Роб Скоттон",
+      "collapsed": [
+        {
+          "id": "curated-clever-taynyy-agent-shmyak-skotton-rob",
+          "title": "Тайный агент Шмяк",
+          "author": "Роб Скоттон"
+        }
+      ]
+    },
+    {
+      "titleKey": "шмяк сласти или напасти",
+      "canonicalId": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-shmyak-slasti-ili-napasti-skotton-rob",
+      "canonicalTitle": "Шмяк: сласти или напасти",
+      "canonicalAuthor": "Роб Скоттон",
+      "collapsed": [
+        {
+          "id": "curated-clever-shmyak-slasti-ili-napasti-skotton-rob",
+          "title": "Шмяк: сласти или напасти",
+          "author": "Роб Скоттон"
+        }
+      ]
+    },
+    {
+      "titleKey": "шмяк говорит спасибо",
+      "canonicalId": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-shmyak-govorit-spasibo-skotton-rob",
+      "canonicalTitle": "Шмяк говорит спасибо",
+      "canonicalAuthor": "Роб Скоттон",
+      "collapsed": [
+        {
+          "id": "curated-clever-shmyak-govorit-spasibo-skotton-rob",
+          "title": "Шмяк говорит Спасибо",
+          "author": "Роб Скоттон"
+        }
+      ]
+    },
+    {
+      "titleKey": "с любовью шмяк",
+      "canonicalId": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-s-lyubovyu-shmyak-skotton-rob",
+      "canonicalTitle": "С любовью, Шмяк!",
+      "canonicalAuthor": "Роб Скоттон",
+      "collapsed": [
+        {
+          "id": "curated-clever-s-lyubovyu-shmyak-skotton-rob",
+          "title": "С любовью, Шмяк!",
+          "author": "Роб Скоттон"
+        }
+      ]
+    },
+    {
+      "titleKey": "котенок шмяк падай снежок",
+      "canonicalId": "curated-clever-kotenok-shmyak-paday-snezhok-skotton-rob",
+      "canonicalTitle": "Котёнок Шмяк. Падай, снежок!",
+      "canonicalAuthor": "Роб Скоттон",
+      "collapsed": [
+        {
+          "id": "curated-clever-kotenok-shmyak-myagkaya-oblozhka-paday-snezhok-skotton-rob",
+          "title": "Котенок Шмяк. Падай, снежок!",
+          "author": "Роб Скоттон"
+        }
+      ]
+    },
+    {
+      "titleKey": "как ворчливый барсук полюбил новый год",
+      "canonicalId": "curated-clever-kak-vorchlivyy-barsuk-polyubil-novyy-god-brayt-pol",
+      "canonicalTitle": "Как ворчливый барсук полюбил Новый год",
+      "canonicalAuthor": "Пол Брайт",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-kak-vorchlivyy-barsuk-polyubil-novyy-god-brayt-pol",
+          "title": "Как ворчливый барсук полюбил Новый год",
+          "author": "Пол Брайт"
+        }
+      ]
+    },
+    {
+      "titleKey": "с папой буря не страшна",
+      "canonicalId": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-s-papoy-burya-ne-strashna-brayt-pol",
+      "canonicalTitle": "С папой буря не страшна!",
+      "canonicalAuthor": "Пол Брайт",
+      "collapsed": [
+        {
+          "id": "curated-clever-s-papoy-burya-ne-strashna-brayt-pol",
+          "title": "С папой буря не страшна!",
+          "author": "Пол Брайт"
+        }
+      ]
+    },
+    {
+      "titleKey": "чур медведя не будить",
+      "canonicalId": "curated-clever-knizhki-kartinki-chur-medvedya-ne-budit-smolmen-stiv",
+      "canonicalTitle": "Чур, медведя не будить!",
+      "canonicalAuthor": "Стив Смолмен",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-chur-medvedya-ne-budit-smolmen-stiv",
+          "title": "Чур, медведя не будить!",
+          "author": "Стив Смолмен"
+        }
+      ]
+    },
+    {
+      "titleKey": "котенок шмяк идет к доктору",
+      "canonicalId": "curated-clever-kotenok-shmyak-idet-k-doktoru-skotton-rob",
+      "canonicalTitle": "Котенок Шмяк идет к доктору",
+      "canonicalAuthor": "Роб Скоттон",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-kotenok-shmyak-idet-k-doktoru-skotton-rob",
+          "title": "Котенок Шмяк идет к доктору",
+          "author": "Роб Скоттон"
+        }
+      ]
+    },
+    {
+      "titleKey": "любви хватит на двоих",
+      "canonicalId": "curated-clever-knizhki-kartinki-lyubvi-hvatit-na-dvoih-chapmen-dzheyn",
+      "canonicalTitle": "Любви хватит на двоих",
+      "canonicalAuthor": "Джейн Чапмен",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-lyubvi-hvatit-na-dvoih-chapmen-dzheyn",
+          "title": "Любви хватит на двоих",
+          "author": "Джейн Чапмен"
+        }
+      ]
+    },
+    {
+      "titleKey": "темной темной ночью",
+      "canonicalId": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-temnoy-temnoy-nochyu-batler-m-kristina",
+      "canonicalTitle": "Тёмной, тёмной ночью...",
+      "canonicalAuthor": "М. Кристина Батлер",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-temnoy-temnoy-nochyu-batler-m-kristina",
+          "title": "Тёмной, тёмной ночью",
+          "author": "М. Кристина Батлер"
+        }
+      ]
+    },
+    {
+      "titleKey": "котенок шмяк школьный спектакль",
+      "canonicalId": "curated-clever-kotenok-shmyak-shkolnyy-spektakl-skotton-rob",
+      "canonicalTitle": "Котенок Шмяк. Школьный спектакль",
+      "canonicalAuthor": "Роб Скоттон",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-kotenok-shmyak-shkolnyy-spektakl-skotton-rob",
+          "title": "Котенок Шмяк. Школьный спектакль",
+          "author": "Роб Скоттон"
+        }
+      ]
+    },
+    {
+      "titleKey": "котенок шмяк президент",
+      "canonicalId": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-kotenok-shmyak-prezident-skotton-rob",
+      "canonicalTitle": "Котенок Шмяк — президент",
+      "canonicalAuthor": "Роб Скоттон",
+      "collapsed": [
+        {
+          "id": "curated-clever-kotenok-shmyak-prezident-skotton-rob",
+          "title": "Котёнок Шмяк — президент",
+          "author": "Роб Скоттон"
+        }
+      ]
+    },
+    {
+      "titleKey": "котенок шмяк и библиотечная книжка",
+      "canonicalId": "curated-clever-kotenok-shmyak-i-bibliotechnaya-knizhka-skotton-rob",
+      "canonicalTitle": "Котенок Шмяк и библиотечная книжка",
+      "canonicalAuthor": "Роб Скоттон",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-kotenok-shmyak-i-bibliotechnaya-knizhka-skotton-rob",
+          "title": "Котенок Шмяк и библиотечная книжка",
+          "author": "Роб Скоттон"
+        }
+      ]
+    },
+    {
+      "titleKey": "спи дракоша баю бай",
+      "canonicalId": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-spi-drakosha-bayu-bay-shults-byanka",
+      "canonicalTitle": "Спи, Дракоша, баю-бай!",
+      "canonicalAuthor": "Бьянка Шульц",
+      "collapsed": [
+        {
+          "id": "curated-clever-spi-drakosha-bayu-bay-shults-byanka",
+          "title": "Спи, дракоша, баю-бай!",
+          "author": "Бьянка Шульц"
+        }
+      ]
+    },
+    {
+      "titleKey": "я люблю тебя всем сердцем",
+      "canonicalId": "curated-clever-knizhki-kartinki-ya-lyublyu-tebya-vsem-serdtsem-chapmen-dzheyn",
+      "canonicalTitle": "Я люблю тебя всем сердцем",
+      "canonicalAuthor": "Джейн Чапмен",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-ya-lyublyu-tebya-vsem-serdtsem-chapmen-dzheyn",
+          "title": "Я люблю тебя всем сердцем",
+          "author": "Джейн Чапмен"
+        }
+      ]
+    },
+    {
+      "titleKey": "зайчонок хочет домой",
+      "canonicalId": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-zaychonok-hochet-domoy-begeli-elizabet",
+      "canonicalTitle": "Зайчонок хочет домой",
+      "canonicalAuthor": "Элизабет Бэгели",
+      "collapsed": [
+        {
+          "id": "curated-clever-zaychonok-hochet-domoy-begeli-elizabet",
+          "title": "Зайчонок хочет домой",
+          "author": "Элизабет Бэгели"
+        }
+      ]
+    },
+    {
+      "titleKey": "хочу быть как ты",
+      "canonicalId": "curated-clever-hochu-byt-kak-ty-chapmen-dzheyn",
+      "canonicalTitle": "Хочу быть как ты!",
+      "canonicalAuthor": "Джейн Чапмен",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-hochu-byt-kak-ty-chapmen-dzheyn",
+          "title": "Хочу быть как ты!",
+          "author": "Джейн Чапмен"
+        }
+      ]
+    },
+    {
+      "titleKey": "а новый год скоро",
+      "canonicalId": "curated-clever-a-novyy-god-skoro-chapmen-dzheyn",
+      "canonicalTitle": "А Новый год скоро?",
+      "canonicalAuthor": "Джейн Чапмен",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-a-novyy-god-skoro-chapmen-dzheyn",
+          "title": "А Новый год скоро?",
+          "author": "Джейн Чапмен"
+        }
+      ]
+    },
+    {
+      "titleKey": "крошка венди и дом на дереве",
+      "canonicalId": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-kroshka-vendi-i-dom-na-dereve-richardson-stiv",
+      "canonicalTitle": "Крошка Венди и дом на дереве",
+      "canonicalAuthor": "Стив Ричардсон",
+      "collapsed": [
+        {
+          "id": "curated-clever-kroshka-vendi-i-dom-na-dereve-richardson-stiv",
+          "title": "Крошка Венди и дом на дереве",
+          "author": "Стив Ричардсон"
+        }
+      ]
+    },
+    {
+      "titleKey": "самый снежный новый год",
+      "canonicalId": "curated-clever-samyy-snezhnyy-novyy-god-chapmen-dzheyn",
+      "canonicalTitle": "Самый снежный Новый год",
+      "canonicalAuthor": "Джейн Чапмен",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-samyy-snezhnyy-novyy-god-chapmen-dzheyn",
+          "title": "Самый снежный Новый год!",
+          "author": "Джейн Чапмен"
+        }
+      ]
+    },
+    {
+      "titleKey": "я люблю тебя малыш три истории",
+      "canonicalId": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-ya-lyublyu-tebya-malysh-tri-istorii-chapmen-dzheyn",
+      "canonicalTitle": "Я люблю тебя, малыш! Три истории",
+      "canonicalAuthor": "Джейн Чапмен; Клэр Фридман",
+      "collapsed": [
+        {
+          "id": "curated-clever-ya-lyublyu-tebya-malysh-tri-istorii-chapmen-dzheyn",
+          "title": "Я люблю тебя, малыш! Три истории",
+          "author": "Джейн Чапмен; Клэр Фридман"
+        }
+      ]
+    },
+    {
+      "titleKey": "котенок шмяк и большая тыква",
+      "canonicalId": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-kotenok-shmyak-i-bolshaya-tykva-skotton-rob",
+      "canonicalTitle": "Котенок Шмяк и большая тыква",
+      "canonicalAuthor": "Роб Скоттон",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-s-nakleykami-kotenok-shmyak-i-bolshaya-tykva-skotton-rob",
+          "title": "Котенок Шмяк и большая тыква",
+          "author": "Роб Скоттон"
+        }
+      ]
+    },
+    {
+      "titleKey": "котенок шмяк праздничные истории",
+      "canonicalId": "curated-clever-kotenok-shmyak-prazdnichnye-istorii-skotton-rob",
+      "canonicalTitle": "Котенок Шмяк. Праздничные истории",
+      "canonicalAuthor": "Роб Скоттон",
+      "collapsed": [
+        {
+          "id": "curated-clever-kotenok-shmyak-myagkaya-oblozhka-prazdnichnye-istorii-skotton-rob",
+          "title": "Котенок Шмяк. Праздничные истории",
+          "author": "Роб Скоттон"
+        }
+      ]
+    },
+    {
+      "titleKey": "зима пришла малыш три истории",
+      "canonicalId": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-zima-prishla-malysh-tri-istorii-chapmen-dzheyn",
+      "canonicalTitle": "Зима пришла, малыш! Три истории",
+      "canonicalAuthor": "Джейн Чапмен",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-zima-prishla-malysh-tri-istorii-chapmen-dzheyn",
+          "title": "Зима пришла, малыш! Три истории",
+          "author": "Джейн Чапмен"
+        }
+      ]
+    },
+    {
+      "titleKey": "с новым годом малыш три истории",
+      "canonicalId": "curated-clever-knizhki-kartinki-s-novym-godom-malysh-tri-istorii-chapmen-dzheyn",
+      "canonicalTitle": "С Новым годом, малыш! Три истории",
+      "canonicalAuthor": "Джейн Чапмен",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-s-novym-godom-malysh-tri-istorii-chapmen-dzheyn",
+          "title": "С Новым годом, малыш! Три истории",
+          "author": "Джейн Чапмен"
+        }
+      ]
+    },
+    {
+      "titleKey": "малышка пышка и тестотрясение",
+      "canonicalId": "curated-clever-knizhki-kartinki-malyshka-pyshka-i-testotryasenie-rusinova-evgeniya",
+      "canonicalTitle": "Малышка Пышка и тестотрясение",
+      "canonicalAuthor": "Евгения Русинова",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-malyshka-pyshka-i-testotryasenie-rusinova-evgeniya",
+          "title": "Малышка Пышка и тестотрясение",
+          "author": "Евгения Русинова"
+        }
+      ]
+    },
+    {
+      "titleKey": "не хочу не буду спать",
+      "canonicalId": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-ne-hochu-ne-budu-spat-ottenshleger-madlen",
+      "canonicalTitle": "Не хочу, не буду спать",
+      "canonicalAuthor": "Мадлен Оттеншлегер",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-ne-hochu-ne-budu-spat-ottenshleger-madlen",
+          "title": "Не хочу, не буду спать!",
+          "author": "Мадлен Оттеншлегер"
+        }
+      ]
+    },
+    {
+      "titleKey": "давай на спор",
+      "canonicalId": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-davay-na-spor-brauze-katalina",
+      "canonicalTitle": "Давай на спор!",
+      "canonicalAuthor": "Браузе Каталина",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-davay-na-spor-brauze-katalina",
+          "title": "Давай на спор!",
+          "author": "Браузе Каталина"
+        }
+      ]
+    },
+    {
+      "titleKey": "котенок шмяк истории приключений",
+      "canonicalId": "curated-clever-kotenok-shmyak-istorii-priklyucheniy-skotton-rob",
+      "canonicalTitle": "Котенок Шмяк. Истории приключений",
+      "canonicalAuthor": "Роб Скоттон",
+      "collapsed": [
+        {
+          "id": "curated-clever-kotenok-shmyak-myagkaya-oblozhka-istorii-priklyucheniy-skotton-rob",
+          "title": "Котенок Шмяк. Истории приключений",
+          "author": "Роб Скоттон"
+        }
+      ]
+    },
+    {
+      "titleKey": "слишком много котов",
+      "canonicalId": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-slishkom-mnogo-kotov-finn-maura",
+      "canonicalTitle": "Слишком много котов",
+      "canonicalAuthor": "Маура Финн",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-slishkom-mnogo-kotov-finn-maura",
+          "title": "Слишком много котов",
+          "author": "Маура Финн"
+        }
+      ]
+    },
+    {
+      "titleKey": "котенок шмяк котенок шмяк и сестренка плюша",
+      "canonicalId": "curated-clever-kotenok-shmyak-myagkaya-oblozhka-kotenok-shmyak-i-sestrenka-plyusha-skotton-rob",
+      "canonicalTitle": "Котенок Шмяк. Котенок Шмяк и сестрёнка Плюша",
+      "canonicalAuthor": "Роб Скоттон",
+      "collapsed": [
+        {
+          "id": "curated-clever-kotenok-shmyak-kotenok-shmyak-i-sestrenka-plyusha-skotton-rob",
+          "title": "Котенок Шмяк. Котенок Шмяк и сестрёнка Плюша",
+          "author": "Роб Скоттон"
+        }
+      ]
+    },
+    {
+      "titleKey": "макс и лунный боб",
+      "canonicalId": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-maks-i-lunnyy-bob-skotton-rob",
+      "canonicalTitle": "Макс и Лунный Боб",
+      "canonicalAuthor": "Роб Скоттон",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-maks-i-lunnyy-bob-skotton-rob",
+          "title": "Макс и Лунный Боб",
+          "author": "Роб Скоттон"
+        }
+      ]
+    },
+    {
+      "titleKey": "котенок шмяк котенок шмяк на фабрике мороженого",
+      "canonicalId": "curated-clever-kotenok-shmyak-kotenok-shmyak-na-fabrike-morozhenogo-skotton-rob",
+      "canonicalTitle": "Котенок Шмяк. Котенок Шмяк на фабрике мороженого",
+      "canonicalAuthor": "Роб Скоттон",
+      "collapsed": [
+        {
+          "id": "curated-clever-kotenok-shmyak-myagkaya-oblozhka-kotenok-shmyak-na-fabrike-morozhenogo-skotton-rob",
+          "title": "Котенок Шмяк. Котенок Шмяк на фабрике мороженого",
+          "author": "Роб Скоттон"
+        }
+      ]
+    },
+    {
+      "titleKey": "большой маленький друг",
+      "canonicalId": "curated-clever-knizhki-kartinki-bolshoy-malenkiy-drug-maurik-van-ron",
+      "canonicalTitle": "Большой маленький друг",
+      "canonicalAuthor": "Рон ван Маурик",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-bolshoy-malenkiy-drug-maurik-van-ron",
+          "title": "Большой маленький друг",
+          "author": "Рон ван Маурик"
+        }
+      ]
+    },
+    {
+      "titleKey": "приключения ежульки как ежулька и его друзья поверили в новогоднее чудо",
+      "canonicalId": "curated-clever-priklyucheniya-ezhulki-myagkaya-oblozhka-kak-ezhulka-i-ego-druzya-poverili-v-novogodnee-chudo-batler-m-kristina",
+      "canonicalTitle": "Приключения Ежульки. Как Ежулька и его друзья поверили в новогоднее чудо",
+      "canonicalAuthor": "М. Кристина Батлер",
+      "collapsed": [
+        {
+          "id": "curated-clever-priklyucheniya-ezhulki-kak-ezhulka-i-ego-druzya-poverili-v-novogodnee-chudo-batler-m-kristina",
+          "title": "Приключения Ежульки. Как Ежулька и его друзья поверили в новогоднее чудо",
+          "author": "М. Кристина Батлер"
+        }
+      ]
+    },
+    {
+      "titleKey": "приключения ежульки как ежулька и его друзья чуть новый год не пропустили",
+      "canonicalId": "curated-clever-priklyucheniya-ezhulki-myagkaya-oblozhka-kak-ezhulka-i-ego-druzya-chut-novyy-god-ne-propustili-batler-m-kristin",
+      "canonicalTitle": "Приключения Ежульки. Как Ежулька и его друзья чуть Новый год не пропустили",
+      "canonicalAuthor": "М. Кристина Батлер",
+      "collapsed": [
+        {
+          "id": "curated-clever-priklyucheniya-ezhulki-kak-ezhulka-i-ego-druzya-chut-novyy-god-ne-propustili-batler-m-kristina",
+          "title": "Приключения Ежульки. Как Ежулька и его друзья чуть Новый год не пропустили",
+          "author": "М. Кристина Батлер"
+        }
+      ]
+    },
+    {
+      "titleKey": "приключения ежульки что стряслось под новый год",
+      "canonicalId": "curated-clever-priklyucheniya-ezhulki-myagkaya-oblozhka-chto-stryaslos-pod-novyy-god-batler-m-kristina",
+      "canonicalTitle": "Приключения Ежульки. Что стряслось под Новый год?",
+      "canonicalAuthor": "М. Кристина Батлер",
+      "collapsed": [
+        {
+          "id": "curated-clever-priklyucheniya-ezhulki-chto-stryaslos-pod-novyy-god-batler-m-kristina",
+          "title": "Приключения Ежульки. Что стряслось под Новый год?",
+          "author": "М. Кристина Батлер"
+        }
+      ]
+    },
+    {
+      "titleKey": "приключения ежульки как ежулька и его друзья спасли новый год",
+      "canonicalId": "curated-clever-priklyucheniya-ezhulki-kak-ezhulka-i-ego-druzya-spasli-novyy-god-batler-m-kristina",
+      "canonicalTitle": "Приключения Ежульки. Как Ежулька и его друзья спасли Новый год",
+      "canonicalAuthor": "М. Кристина Батлер",
+      "collapsed": [
+        {
+          "id": "curated-clever-priklyucheniya-ezhulki-myagkaya-oblozhka-kak-ezhulka-i-ego-druzya-spasli-novyy-god-batler-m-kristina",
+          "title": "Приключения Ежульки. Как Ежулька и его друзья спасли Новый год",
+          "author": "М. Кристина Батлер"
+        }
+      ]
+    },
+    {
+      "titleKey": "приключения ежульки как ежулька и его друзья помогли деду морозу",
+      "canonicalId": "curated-clever-priklyucheniya-ezhulki-myagkaya-oblozhka-kak-ezhulka-i-ego-druzya-pomogli-dedu-morozu-batler-m-kristina",
+      "canonicalTitle": "Приключения Ежульки. Как Ежулька и его друзья помогли Деду Морозу",
+      "canonicalAuthor": "М. Кристина Батлер",
+      "collapsed": [
+        {
+          "id": "curated-clever-priklyucheniya-ezhulki-kak-ezhulka-i-ego-druzya-pomogli-dedu-morozu-batler-m-kristina",
+          "title": "Приключения Ежульки. Как Ежулька и его друзья помогли Деду Морозу",
+          "author": "М. Кристина Батлер"
+        }
+      ]
+    },
+    {
+      "titleKey": "лучшая сказка на ночь для зайчонка",
+      "canonicalId": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-luchshaya-skazka-na-noch-dlya-zaychonka-korderoy-treysi",
+      "canonicalTitle": "Лучшая сказка на ночь для Зайчонка",
+      "canonicalAuthor": "Трейси Кордерой",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-luchshaya-skazka-na-noch-dlya-zaychonka-korderoy-treysi",
+          "title": "Лучшая сказка на ночь для Зайчонка",
+          "author": "Трейси Кордерой"
+        }
+      ]
+    },
+    {
+      "titleKey": "как медвежонок и его друзья научились мириться",
+      "canonicalId": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-kak-medvezhonok-i-ego-druzya-nauchilis-miritsya-dzhons-stella-dzh",
+      "canonicalTitle": "Как медвежонок и его друзья научились мириться",
+      "canonicalAuthor": "Стелла Дж. Джонс",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-kak-medvezhonok-i-ego-druzya-nauchilis-miritsya-dzhons-stella-dzh",
+          "title": "Как медвежонок и его друзья научились мириться",
+          "author": "Стелла Дж. Джонс"
+        }
+      ]
+    },
+    {
+      "titleKey": "щелкунчик",
+      "canonicalId": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-schelkunchik-suslova-nelli-vyacheslavovna",
+      "canonicalTitle": "Щелкунчик",
+      "canonicalAuthor": "Суслова Нелли Вячеславовна",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-schelkunchik-suslova-nelli-vyacheslavovna",
+          "title": "Щелкунчик",
+          "author": "Суслова Нелли Вячеславовна"
+        }
+      ]
+    },
+    {
+      "titleKey": "щелкунчик и мышиный король",
+      "canonicalId": "curated-clever-zolotaya-klassika-dlya-detey-schelkunchik-i-myshinyy-korol-gofman-ernst-teodor-amadey",
+      "canonicalTitle": "Щелкунчик и мышиный король",
+      "canonicalAuthor": "Эрнст Теодор Амадей Гофман",
+      "collapsed": [
+        {
+          "id": "curated-eksmo-schelkunchik-i-myshinyy-korol-il-eleny-larussi-shchelkunchik-i-myshinyy-korol-il-eleny-larussi-itd1441046",
+          "title": "Щелкунчик и Мышиный король (ил. Елены Ларусси)",
+          "author": "Эрнст Теодор Амадей Гофман"
+        }
+      ]
+    },
+    {
+      "titleKey": "сказки старого леса фундук и добрая осень",
+      "canonicalId": "curated-clever-skazki-starogo-lesa-funduk-i-dobraya-osen-kampello-dzhuditta",
+      "canonicalTitle": "Сказки старого леса. Фундук и добрая осень",
+      "canonicalAuthor": "Джудитта Кампелло",
+      "collapsed": [
+        {
+          "id": "curated-clever-skazki-starogo-lesa-myagkaya-oblozhka-funduk-i-dobraya-osen-kampello-dzhuditta",
+          "title": "Сказки старого леса. Фундук и добрая осень",
+          "author": "Джудитта Кампелло"
+        }
+      ]
+    },
+    {
+      "titleKey": "сказки старого леса прогулка по лесу",
+      "canonicalId": "curated-clever-skazki-starogo-lesa-progulka-po-lesu-kampello-dzhuditta",
+      "canonicalTitle": "Сказки старого леса. Прогулка по лесу",
+      "canonicalAuthor": "Джудитта Кампелло",
+      "collapsed": [
+        {
+          "id": "curated-clever-skazki-starogo-lesa-myagkaya-oblozhka-progulka-po-lesu-kampello-dzhuditta",
+          "title": "Сказки старого леса. Прогулка по лесу",
+          "author": "Джудитта Кампелло"
+        }
+      ]
+    },
+    {
+      "titleKey": "дом где живут книги",
+      "canonicalId": "curated-clever-knizhki-kartinki-dom-gde-zhivut-knigi-bishop-poppi",
+      "canonicalTitle": "Дом, где живут книги",
+      "canonicalAuthor": "Бишоп Поппи",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-dom-gde-zhivut-knigi-bishop-poppi",
+          "title": "Дом, где живут книги",
+          "author": "Бишоп Поппи"
+        }
+      ]
+    },
+    {
+      "titleKey": "приключения ежульки самый прекрясный день",
+      "canonicalId": "curated-clever-priklyucheniya-ezhulki-myagkaya-oblozhka-samyy-prekryasnyy-den-batler-m-kristina",
+      "canonicalTitle": "Приключения Ежульки. Самый преКРЯсный день",
+      "canonicalAuthor": "М. Кристина Батлер",
+      "collapsed": [
+        {
+          "id": "curated-clever-priklyucheniya-ezhulki-samyy-prekryasnyy-den-batler-m-kristina",
+          "title": "Приключения Ежульки. Самый преКРЯсный день",
+          "author": "М. Кристина Батлер"
+        }
+      ]
+    },
+    {
+      "titleKey": "приключения ежульки самая звездная ночь",
+      "canonicalId": "curated-clever-priklyucheniya-ezhulki-myagkaya-oblozhka-samaya-zvezdnaya-noch-batler-m-kristina",
+      "canonicalTitle": "Приключения Ежульки. Самая звёздная ночь",
+      "canonicalAuthor": "М. Кристина Батлер",
+      "collapsed": [
+        {
+          "id": "curated-clever-priklyucheniya-ezhulki-samaya-zvezdnaya-noch-batler-m-kristina",
+          "title": "Приключения Ежульки. Самая звёздная ночь",
+          "author": "М. Кристина Батлер"
+        }
+      ]
+    },
+    {
+      "titleKey": "ты для меня весь мир",
+      "canonicalId": "curated-clever-knizhki-kartinki-ty-dlya-menya-ves-mir-salzano-tammi",
+      "canonicalTitle": "Ты для меня весь мир!",
+      "canonicalAuthor": "Тамми Сальзано",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-ty-dlya-menya-ves-mir-salzano-tammi",
+          "title": "Ты для меня весь мир!",
+          "author": "Тамми Сальзано"
+        }
+      ]
+    },
+    {
+      "titleKey": "как медведь и свинка учились делиться",
+      "canonicalId": "curated-clever-knizhki-kartinki-kak-medved-i-svinka-uchilis-delitsya-mersmeyer-ulla",
+      "canonicalTitle": "Как Медведь и Свинка учились делиться",
+      "canonicalAuthor": "Улла Мерсмейер",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-kak-medved-i-svinka-uchilis-delitsya-mersmeyer-ulla",
+          "title": "Как медведь и свинка учились делиться",
+          "author": "Улла Мерсмейер"
+        }
+      ]
+    },
+    {
+      "titleKey": "как медведь и свинка подружились",
+      "canonicalId": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-kak-medved-i-svinka-podruzhilis-mersmeyer-ulla",
+      "canonicalTitle": "Как медведь и свинка подружились",
+      "canonicalAuthor": "Улла Мерсмейер",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-kak-medved-i-svinka-podruzhilis-mersmeyer-ulla",
+          "title": "Как Медведь и Свинка подружились",
+          "author": "Улла Мерсмейер"
+        }
+      ]
+    },
+    {
+      "titleKey": "ведьмочка виолетта шалости и заколдованный суп",
+      "canonicalId": "curated-clever-knizhki-kartinki-vedmochka-violetta-shalosti-i-zakoldovannyy-sup-roze-barbara",
+      "canonicalTitle": "Ведьмочка Виолетта, шалости и заколдованный суп",
+      "canonicalAuthor": "Барбара Розе",
+      "collapsed": [
+        {
+          "id": "curated-clever-knizhki-kartinki-myagkaya-oblozhka-vedmochka-violetta-shalosti-i-zakoldovannyy-sup-roze-barbara",
+          "title": "Ведьмочка Виолетта, шалости и заколдованный суп",
+          "author": "Барбара Розе"
+        }
+      ]
+    },
+    {
+      "titleKey": "робинзон крузо",
+      "canonicalId": "curated-clever-biblioteka-priklyucheniy-myagkaya-oblozhka-robinzon-kruzo-defo-daniel",
+      "canonicalTitle": "Робинзон Крузо",
+      "canonicalAuthor": "Даниель Дефо",
+      "collapsed": [
+        {
+          "id": "curated-clever-biblioteka-priklyucheniy-robinzon-kruzo-defo-daniel",
+          "title": "Робинзон Крузо",
+          "author": "Даниель Дефо"
+        }
+      ]
+    },
+    {
+      "titleKey": "снежная королева",
+      "canonicalId": "curated-clever-zolotaya-klassika-dlya-detey-snezhnaya-koroleva-andersen-hans-kristian",
+      "canonicalTitle": "Снежная королева",
+      "canonicalAuthor": "Ханс Кристиан Андерсен",
+      "collapsed": [
+        {
+          "id": "curated-eksmo-snezhnaya-koroleva-il-martiny-peluzo-snezhnaya-koroleva-il-martiny-peluzo-itd1441025",
+          "title": "Снежная королева (ил. Мартины Пелузо)",
+          "author": "Ханс Кристиан Андерсен"
+        },
+        {
+          "id": "curated-mif-snezhnaya-koroleva-illyustratsii-oksany-viktorovoy-sneznaia-koroleva-2",
+          "title": "Снежная королева (иллюстрации Оксаны Викторовой)",
+          "author": "Оксана Викторова"
+        }
+      ]
+    },
+    {
+      "titleKey": "алиса в стране чудес",
+      "canonicalId": "curated-mif-alisa-v-strane-chudes-alice-nel-paese-delle-meraviglie",
+      "canonicalTitle": "Алиса в Стране чудес",
+      "canonicalAuthor": "Льюис Кэрролл",
+      "collapsed": [
+        {
+          "id": "curated-mif-alisa-v-strane-chudes-illyustratsii-ha-chang-tahtag-alice-s-adventures-in-wonderland",
+          "title": "Алиса в Стране чудес (иллюстрации Ха Чанг — Tahtag)",
+          "author": "Льюис Кэрролл"
+        }
+      ]
+    },
+    {
+      "titleKey": "приключения барона мюнхгаузена",
+      "canonicalId": "curated-eksmo-priklyucheniya-barona-myunhgauzena-il-i-egunova-priklyucheniya-barona-myunkhgauzena-u-n-itd1294957",
+      "canonicalTitle": "Приключения барона Мюнхгаузена (ил. И. Егунова)",
+      "canonicalAuthor": "Рудольф Распе",
+      "collapsed": [
+        {
+          "id": "curated-eksmo-priklyucheniya-barona-myunhgauzena-il-n-ustinova-priklyucheniya-barona-myunkhauzena-il-n-ustinova-u-n-itd1360832",
+          "title": "Приключения барона Мюнхгаузена (ил. Н. Устинова)",
+          "author": "Рудольф Эрих Распе"
+        }
+      ]
+    },
+    {
+      "titleKey": "конек горбунок",
+      "canonicalId": "curated-eksmo-konek-gorbunok-il-a-eliseeva-konyek-gorbunok-il-a-eliseeva-u-t-itd1436456",
+      "canonicalTitle": "Конек-горбунок (ил. А. Елисеева)",
+      "canonicalAuthor": "Петр Ершов",
+      "collapsed": [
+        {
+          "id": "curated-eksmo-konek-gorbunok-il-i-egunova-konek-gorbunok-il-i-egunova-itd826953",
+          "title": "Конек-горбунок (ил. И. Егунова)",
+          "author": "П. П. Ершов"
+        }
+      ]
+    }
+  ]
+}

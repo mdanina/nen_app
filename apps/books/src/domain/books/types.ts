@@ -4,11 +4,107 @@ export type Difficulty = "easy" | "medium" | "advanced";
 export type IdentificationStatus = "provisional" | "identified";
 export type CoverKind = "local" | "external" | "placeholder";
 export type CoverRightsStatus = "licensed" | "open-license" | "public-domain" | "external-display-only" | "unverified" | "not-required";
+export type HubType = "vozrast" | "zhanr" | "tema" | "avtor" | "seriya";
+
+export interface HubLink {
+  slug: string;
+  label: string;
+  url: string;
+}
+
+export interface BookHubLinks {
+  ages: HubLink[];
+  genres: HubLink[];
+  themes: HubLink[];
+  author: HubLink | null;
+  series: HubLink | null;
+}
+
+export interface BookCollectionRef {
+  slug: string;
+  title: string;
+  description: string;
+  ageLabel?: string;
+}
+
+export interface FaqItem {
+  q: string;
+  a: string;
+}
+
+export interface HubSummary {
+  hubType: HubType;
+  slug: string;
+  label: string;
+  h1: string;
+  title: string;
+  description: string;
+  count: number;
+  totalPages: number;
+  url: string;
+}
+
+export interface HubPageData {
+  hubType: HubType;
+  slug: string;
+  label: string;
+  h1: string;
+  title: string;
+  description: string;
+  lead: string;
+  totalBooks: number;
+  totalPages: number;
+  page: number;
+  pageSize: number;
+  url: string;
+  collection: (BookCollectionRef & { url: string }) | null;
+  faq: FaqItem[];
+  relatedHubs: Array<{ label: string; url: string }>;
+  items: Book[];
+}
+
+export interface CatalogPageData {
+  page: number;
+  totalPages: number;
+  totalBooks: number;
+  pageSize: number;
+  items: Book[];
+}
+
+export interface KartaLetterSummary {
+  slug: string;
+  label: string;
+  count: number;
+  url: string;
+}
+
+export interface KartaIndexData {
+  totalBooks: number;
+  letters: KartaLetterSummary[];
+}
+
+export interface KartaLetterData {
+  slug: string;
+  label: string;
+  count: number;
+  letters: KartaLetterSummary[];
+  books: Array<{ slug: string; title: string; author: string; ageLabel: string }>;
+}
+
+export interface HubsIndexData {
+  catalog: { totalBooks: number; totalPages: number; pageSize: number };
+  karta: KartaIndexData;
+  ages: HubSummary[];
+  genres: HubSummary[];
+  themes: HubSummary[];
+  authors: HubSummary[];
+  series: HubSummary[];
+}
 
 export interface BookCoverData {
   kind: CoverKind;
   url?: string;
-  /** Путь к копии в кеше НЭН относительно корня сервиса, например /covers/ab12….jpg. */
+  /** Путь к копии в кеше НЭН относительно корня сервиса, например /covers/ab12….webp. */
   cachedPath?: string;
   rightsStatus: CoverRightsStatus;
   sourceName?: string;
@@ -73,6 +169,10 @@ export interface Book {
   sensitiveTopicsReviewed?: boolean;
   similarBookIds?: string[];
   similarBooks?: Array<{ book: Book; score: number; reasons: string[] }>;
+  hubLinks?: BookHubLinks;
+  collections?: BookCollectionRef[];
+  faq?: FaqItem[];
+  noIndex?: boolean;
   officialAgeRating?: string;
   officialAgeRatingSource?: string;
   nenRating?: number;

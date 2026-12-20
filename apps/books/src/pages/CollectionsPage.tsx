@@ -16,12 +16,20 @@ export function CollectionDetailPage({slug,books,favorites,toggleFavorite,naviga
   const fromCatalog = collection && books.length
     ? collection.bookIds.map((id) => books.find((book) => book.id === id)).filter((book): book is Book => Boolean(book))
     : [];
-  const [loadedItems, setLoadedItems] = useState<Book[] | null>(fromCatalog.length ? fromCatalog : null);
+  const hydratedCol = booksRepository.peekCollection(slug);
+  const [loadedItems, setLoadedItems] = useState<Book[] | null>(
+    fromCatalog.length ? fromCatalog : (hydratedCol?.items ?? null),
+  );
 
   useEffect(() => {
     if (!collection) return;
     if (books.length) {
       setLoadedItems(collection.bookIds.map((id) => books.find((book) => book.id === id)).filter((book): book is Book => Boolean(book)));
+      return;
+    }
+    const peeked = booksRepository.peekCollection(slug);
+    if (peeked) {
+      setLoadedItems(peeked.items);
       return;
     }
     let active = true;

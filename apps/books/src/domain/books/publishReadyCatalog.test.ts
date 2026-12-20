@@ -8,6 +8,7 @@ import nenCollectionSource from "../../../../../data/source/nen-collection-books
 import importedExclusions from "../../../../../data/source/openlibrary-books-excluded.json";
 import ambiguousReview from "../../../../../data/reports/ambiguous-review.json";
 import fictionExclusions from "../../../../../data/reports/fiction-catalog-excluded.json";
+import workDeduplication from "../../../../../data/reports/work-deduplication.json";
 import maintenanceExclusions from "../../../../../data/source/catalog-maintenance-exclusions.json";
 import { StaticBooksRepository } from "../../data/booksRepository";
 import { emptyFilters, searchBooks } from "./filters";
@@ -19,7 +20,7 @@ describe("connected Open Library catalog", () => {
   const fictionExcludedIds = new Set(fictionExclusions.map((item) => item.id));
   const includedImports = productionBooks.filter((book) => book.id.startsWith("ol-"));
 
-  it("publishes only records that survived both exclusion stages", () => {
+  it("publishes only records that survived both exclusion stages and work deduplication", () => {
     expect(productionBooks).toHaveLength(
       529
       + curatedPublisherSource.books.length
@@ -27,7 +28,8 @@ describe("connected Open Library catalog", () => {
       + curatedPriorityPublisherSource.books.length
       + curatedOfficialFictionSource.books.length
       + nenCollectionSource.books.length
-      - maintenanceExclusions.length,
+      - maintenanceExclusions.length
+      - workDeduplication.collapsedCount,
     );
     expect(productionBooks.some((book) => excludedIds.has(book.id))).toBe(false);
     expect(productionBooks.some((book) => fictionExcludedIds.has(book.id))).toBe(false);
@@ -37,10 +39,11 @@ describe("connected Open Library catalog", () => {
   });
 
   it("includes complete priority-publisher cards without duplicate routes", () => {
-    const priorityIds = new Set(curatedPriorityPublisherSource.books.map((book) => book.id));
+    const collapsedIds = new Set(workDeduplication.groups.flatMap((g) => g.collapsed.map((c) => c.id)));
+    const priorityIds = new Set(curatedPriorityPublisherSource.books.map((book) => book.id).filter((id) => !collapsedIds.has(id)));
     const published = productionBooks.filter((book) => priorityIds.has(book.id));
 
-    expect(published).toHaveLength(curatedPriorityPublisherSource.books.length);
+    expect(published).toHaveLength(priorityIds.size);
     expect(published.every((book) => (
       Boolean(book.title)
       && Boolean(book.author)

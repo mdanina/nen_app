@@ -111,6 +111,17 @@ const themeGenitive = new Map([
   ["изобретения", "изобретений"],
 ]);
 
+const moodAdjectives = new Map([
+  ["захватывающее", "динамичная"],
+  ["смешное", "остроумная"],
+  ["спокойное", "неспешная"],
+  ["таинственное", "интригующая"],
+  ["трогательное", "тёплая"],
+  ["уютное", "уютная"],
+  ["напряжённое", "напряжённая"],
+  ["познавательное", "познавательная"],
+]);
+
 function list(values) {
   const clean = [...new Set(values.filter(Boolean))];
   if (clean.length < 2) return clean[0] ?? "";
@@ -118,15 +129,28 @@ function list(values) {
 }
 
 function hash(value = "") {
-  let result = 0;
-  for (const character of value) result = (result * 31 + character.codePointAt(0)) >>> 0;
+  let result = 2166136261;
+  for (const character of value) {
+    result ^= character.codePointAt(0);
+    result = Math.imul(result, 16777619) >>> 0;
+  }
   return result;
 }
 
 function readingPhrase(mode) {
-  if (mode === "together") return "совместного чтения со взрослым";
+  if (mode === "together") return "чтения вслух со взрослым";
   if (mode === "independent") return "самостоятельного чтения";
-  return "самостоятельного или совместного чтения";
+  return "совместного и самостоятельного чтения";
+}
+
+function volumeNote(book) {
+  if (book.pages && book.pages <= 48) return `короткий формат (${book.pages} стр.)`;
+  if (book.pages && book.pages <= 140) return `удобный объём — ${book.pages} стр.`;
+  if (book.pages && book.pages > 220) return `большая книга на ${book.pages} стр. для чтения по главам`;
+  if (book.lengthCategory === "very-short") return "короткий формат на один присест";
+  if (book.lengthCategory === "short") return "история на один вечер";
+  if (book.lengthCategory === "long") return "книга на несколько вечеров";
+  return "";
 }
 
 export function formatAgeRange(ageMin, ageMax) {
@@ -156,27 +180,75 @@ function aboutPrep(phrase = "") {
 }
 
 export function isGeneratedRecommendation(value = "") {
-  return /^(?:Подойдёт читателям \d+–\d+ лет, которым (?:интересна тема|нравятся)|Подходит детям \d+–\d+ лет|Помогает поговорить с ребёнком о таких темах|Подходит детям \d+–\d+ лет для совместного знакомства)/u.test(value);
+  return /^(?:Подойдёт читателям \d+–\d+ лет|Для читателей \d+–\d+ лет|Если (?:ребёнок|подросток) любит|Подходит детям \d+–\d+ лет|Помогает поговорить с ребёнком о таких темах)/u.test(value);
 }
 
+/**
+ * Сохраняет настоящую редакционную рекомендацию (если она не шаблонная),
+ * а для остальных книг собирает разнообразную, привязанную к фактам карточки
+ * справку без повторяющихся клише-зачинов.
+ */
 export function buildBookRecommendation(book, { force = false } = {}) {
   if (!force && book.whyRecommended?.trim() && !isGeneratedRecommendation(book.whyRecommended)) {
     return book.whyRecommended.trim();
   }
 
   const age = formatAgeGenitive(book.ageMin, book.ageMax);
-  const readerWord = Number(book.ageMin) >= 12 ? "подросток" : "ребёнок";
+  const ageRange = formatAgeRange(book.ageMin, book.ageMax);
+  const isTeen = Number(book.ageMin) >= 12;
+  const isPreschool = Number(book.ageMax) <= 6;
+  const audience = isTeen ? "подросткам" : (isPreschool ? "дошкольникам" : "школьникам");
+  const primaryGenre = (book.genres ?? [])[0] ?? "история";
   const genreObject = list((book.genres ?? []).slice(0, 2).map((value) => genreObjects.get(value) ?? value));
   const genreLabel = list((book.genres ?? []).slice(0, 2));
-  const themesPrep = list((book.themes ?? []).slice(0, 3).map((value) => themePrepositional.get(value) ?? value));
-  const themesGen = list((book.themes ?? []).slice(0, 3).map((value) => themeGenitive.get(value) ?? value));
+  const themes = (book.themes ?? []).slice(0, 3);
+  const themesPrep = list(themes.map((value) => themePrepositional.get(value) ?? value));
+  const themesGen = list(themes.map((value) => themeGenitive.get(value) ?? value));
+  const firstThemePrep = themes[0] ? (themePrepositional.get(themes[0]) ?? themes[0]) : "";
   const reading = readingPhrase(book.readingMode);
-  const about = aboutPrep(themesPrep);
+  const about = themesPrep ? aboutPrep(themesPrep) : "";
+  const aboutFirst = firstThemePrep ? aboutPrep(firstThemePrep) : "";
+  const moodAdj = book.moods?.[0] ? (moodAdjectives.get(book.moods[0]) ?? "") : "";
+  const vol = volumeNote(book);
+  const publisherNote = book.publisher ? `Издание «${book.publisher}»` : "";
+  const seriesNote = book.seriesName && !/^книжки-картинки/iu.test(book.seriesName)
+    ? `Входит в серию «${book.seriesName}».`
+    : "";
+  const bedtimeTail = book.suitableForBedtime ? " Спокойный ритм хорошо подходит для чтения перед сном." : "";
 
-  const variants = [
-    `Подойдёт читателям ${age}, которые любят ${genreObject}. В книге затрагиваются темы ${themesGen}.`,
-    `Для читателей ${age} это ${genreLabel} ${about}. Книгу можно выбрать для ${reading}.`,
-    `Если ${readerWord} любит ${genreObject} и сюжеты ${about}, книга подойдёт в возрасте ${age}. Она подходит для ${reading}.`,
-  ];
-  return variants[hash(book.id) % variants.length];
+  const candidates = [];
+
+  if (book.suitableForBedtime && about) {
+    candidates.push(`Спокойное вечернее чтение на ${ageRange}: ${genreLabel} ${about}. Удобно для ${reading}.${vol ? ` Формат — ${vol}.` : ""}`);
+  }
+  if (vol && about) {
+    candidates.push(`Возрастная рекомендация — ${ageRange} (${vol}). ${moodAdj ? `${moodAdj[0].toUpperCase()}${moodAdj.slice(1)} ` : ""}${primaryGenre} ${about}, формат: ${reading}.`);
+  }
+  if (seriesNote && about) {
+    candidates.push(`${seriesNote} Хороший вариант на ${ageRange} для ${reading}, когда интересен разговор ${about}.${bedtimeTail}`);
+  }
+  if (publisherNote && about) {
+    candidates.push(`${publisherNote} рассчитано на ${ageRange}. В основе — ${genreLabel} ${about}, удобно для ${reading}.${bedtimeTail}`);
+  }
+  if (moodAdj && aboutFirst) {
+    candidates.push(`${moodAdj[0].toUpperCase()}${moodAdj.slice(1)} книга на ${ageRange}: в центре сюжета — разговор ${aboutFirst}. Подойдёт для ${reading}.${bedtimeTail}`);
+  }
+  if (themesGen) {
+    candidates.push(`Удачный выбор ${audience} ${age}, которым близки темы ${themesGen}. Формат чтения — ${reading}.${vol ? ` По объёму это ${vol}.` : ""}`);
+    candidates.push(`Книга на ${ageRange}, с которой легко обсудить вопросы ${themesGen}. Жанр — ${genreLabel}, подходит для ${reading}.`);
+    candidates.push(`Сюжет ${about} адресован ${audience} ${age} и опирается на ${genreObject}. Удобно брать для ${reading}.${bedtimeTail}`);
+    candidates.push(`На ${ageRange} книга открывает разговор ${about}. Сочетание «${genreLabel}» хорошо ложится на ${reading}.${vol ? ` ${vol[0].toUpperCase()}${vol.slice(1)}.` : ""}`);
+    candidates.push(`Рекомендуем ${audience} ${age} для ${reading}: ${genreLabel} с акцентом на темы ${themesGen}.${bedtimeTail}`);
+    candidates.push(`Хорошо работает в возрасте ${age}, когда хочется почитать ${genreObject} ${about}. Рассчитана на ${reading}.`);
+    candidates.push(`Для возраста ${ageRange} подойдёт эта ${genreLabel} ${about}, формат — ${reading}.${vol ? ` Объём — ${vol}.` : ""}`);
+    candidates.push(`Тем, кто ищет ${genreObject} на ${ageRange}, стоит обратить внимание на эту историю ${about}. Подходит для ${reading}.`);
+    candidates.push(`Оптимальный возраст — ${ageRange}: здесь соединяются ${genreLabel} и темы ${themesGen}. Можно выбрать для ${reading}.`);
+    candidates.push(`Читателям от ${book.ageMin} до ${book.ageMax} лет: ${genreLabel} ${about}. Органично подходит для ${reading}.${bedtimeTail}`);
+  } else {
+    candidates.push(`Рекомендация НЭН на ${ageRange}: ${genreLabel} для ${reading}.${vol ? ` ${vol[0].toUpperCase()}${vol.slice(1)}.` : ""}`);
+    candidates.push(`Книга адресована ${audience} ${age} — ${genreLabel}, рассчитанная на ${reading}.${bedtimeTail}`);
+  }
+
+  const h = hash(`${book.id}|${book.title}|${book.author}`);
+  return candidates[h % candidates.length].replace(/\s{2,}/g, " ").trim();
 }

@@ -22,4 +22,3 @@ data/import/staging/
 # Каталог и обложки, которые собираются командой сборки
 apps/books/public/data/
 apps/books/public/covers/
-data/generated/cover-cache.json
